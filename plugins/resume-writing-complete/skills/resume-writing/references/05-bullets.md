@@ -144,7 +144,7 @@ Weak reasons, and what the questions lead to (only the end of the bullet is show
 
 - **Never leave a skill implied.** `[R14]` Spring does not stand for Java, EC2 for AWS, FastAPI for Python, TypeScript for JavaScript, or "full stack" for the languages. Write "machine learning (ML)".
   - Why: the reader assumes that an unwritten skill is missing. Recruiters who assumed otherwise wasted managers' time. In December 2025 he called this the biggest resume rule, for everyone.
-  - Exception: multitasking is the only keyword that may be implied (October 2026).
+  - Exception: multitasking is the only keyword to imply instead of stating (October 2026). Do not write the word; write the things that were done at the same time, which shows it. The item must still be visible: in data analyst reviews of October and December 2026 he marks "multiple projects and deadlines" as missing when no bullet shows it.
 
 - **Give the role what it asks for, and nothing beside it.** `[R15]` He calls the requested items "hamburgers" and the related but unrequested ones "hot dogs".
   - Why: a related skill is not what was ordered. If the reader has to search, they assume that the item is missing.

@@ -88,6 +88,8 @@ The bands in rows 3 to 7 are for experienced people in the US who need no sponso
 | About 1 interview per 100 applications | About two bullets can be kept [R1]. The resume usually shows only 40 to 50% of what the role needs (August 2025) | Rebuild the content from the qualifications list [R12]. |
 | 150 or more applications per interview | The resume fails [R1] | Delete it and start again. |
 
+He names these figures and leaves gaps between them. For a result that falls in a gap, such as 1 interview per 120 applications, say that it lies between the two rows; the notes hold no separate verdict for it.
+
 If the person was regularly among the first 100 applicants and was still rejected, the resume is the problem [R9]. If interviews come only through contacts and none come from cold applications, that also points to a bad resume [R3].
 
 ### Worked cases (invented numbers)
