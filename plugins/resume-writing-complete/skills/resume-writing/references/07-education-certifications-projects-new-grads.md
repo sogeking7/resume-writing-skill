@@ -111,7 +111,7 @@ Tags such as `[R12]` point to the rule in the source chapter. `[S2]`, `[S3]`, `[
 
 ### Filled-in lines
 
-The heading is "Education & Certificates". Dates assume the resume is written in December 2026.
+The heading is "Education & Certificates". Dates assume the resume is written in December 2026. The lines below show which items go on the line and in what order. In his template the degree line reads "Current Degree in X from Y", with "Status - Graduated" at the right edge (`02-format-and-layout.md`, part 1).
 
 | Case | Line to write |
 |---|---|

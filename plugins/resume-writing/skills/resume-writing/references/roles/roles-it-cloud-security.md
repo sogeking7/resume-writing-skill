@@ -2,7 +2,7 @@
 - basis: 187 note items; date range: 2024-07-24 to 2026-12-10
 - Review counts below are hand tallies (approximate). "Most / some / once or twice" is relative to the number of reviews of that role.
 - Ratios such as "1 in 50" mean interviews per applications.
-- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points.
+- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points. A single numbered item under "Changes over time" is the last of a longer list.
 
 ## Contents
 

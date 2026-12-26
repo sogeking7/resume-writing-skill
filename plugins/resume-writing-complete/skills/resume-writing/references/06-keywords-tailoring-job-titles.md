@@ -353,7 +353,7 @@ Pairs he names. The left side does not prove the right side:
 - **Contract, freelance and promoted roles (latest positions).** [S3 Titles and entries]
   - Contract: label a 4–5 month role as contract if it was one (January 2026). Earlier advice went both ways.
   - Freelance in software: put it under projects, not work history, and do not say it was paid (November 2026). Earlier in 2026 he suggested listing it under a business name, or maybe as "contract". Freelance is acceptable for video editing (May 2025).
-  - Two titles at one company: combine them on one line with the senior title, and explain the timing if asked (December 2026). Earlier (2025) he used separate entries.
+  - Two titles at one company: combine them on one line with the senior title, and explain the timing if asked (17 December 2026; on that resume the newer title was about three months old, and he saw little difference between the two). Earlier: each role under the company (May to August 2025); numbered levels merged into one (July 2025); the latest title, with the promotion noted in the first bullet (December 2025). Both merges were of titles in the same line of work. For different kinds of work at one company, see `02-format-and-layout.md`, part 6.
 
 ## 9. Said once or rarely
 

@@ -1,7 +1,7 @@
 # Role requirements: engineering (non-software), science and health roles
 - basis: 60 note items from 57 videos; date range: 2024-06-27 to 2026-12-20
 - note on counts: most roles here were reviewed only once to five times, so "most reviews" often means two or three. Where a role has two reviews, "both" is used.
-- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points.
+- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points. A single numbered item under "Changes over time" is the last of a longer list.
 
 ## Contents
 

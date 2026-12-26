@@ -3,6 +3,7 @@
 This file covers how to measure whether a resume works, how many applications to send, when and where to send them, and what to think about networking, cover letters and LinkedIn.
 Read it when a person reports application and interview numbers, asks why they get no interviews, or asks how to run a job search.
 Source: chapter 09-job-search-strategy of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
+Tags: `[R4]` is rule 4 of the source chapter. `[Section 2]`, `[Section 3]` and `[Section 4, ...]` are that chapter's sections on rare points, changes over time, and differences by role, seniority or country. They are not parts of this file.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
 Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
@@ -75,7 +76,7 @@ Even a good resume fails if one of these is wrong:
 
 ### Step 6. Draw the conclusion and choose the first change
 
-The bands in rows 3 to 7 are for experienced people in the US who need no sponsorship and are not looking only for remote work, in a market with many openings [R1, R5]. For other groups, use the figures in part 4 first. For hot fields, small markets and other countries, use parts 3 and 10 first: in a hot field even a weak resume can get a good ratio [R6].
+The bands in rows 3 to 7 are for experienced people in the US who need no sponsorship and are not looking only for remote work, in a market with many openings [R1, R5]. For other groups, use the figures in part 4 first. For hot fields, small markets and other countries, use parts 3 and 9 first: in a hot field even a weak resume can get a good ratio [R6].
 
 | Result | Conclusion | Change first |
 |---|---|---|

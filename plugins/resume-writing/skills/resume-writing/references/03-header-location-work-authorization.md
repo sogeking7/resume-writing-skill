@@ -2,6 +2,7 @@
 
 This file covers everything above the education section: name, contact details, links, location, the line for people who are moving, citizenship or visa status, and languages. It also covers how a visa need or a foreign background changes the job search. Read it when you write or review a header, or when the person is moving, needs a visa, or lives or studied outside the United States (US).
 Source: chapter 03-header-location-visa of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
+Tags such as `[R6]` point to the numbered rule in the source chapter.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations. The people, phone numbers and addresses are invented. Dates assume that the person applies in January 2027.
 
 **Limits.** He is a US recruiter, not a lawyer. His statements on immigration law, cost and tax are his impressions. Never invent or guess a person's status, expiry date or sponsorship need: ask. Send legal questions to an immigration lawyer.
@@ -226,7 +227,7 @@ Use headers 6 to 8 only when every statement is true for that person. If the who
 
 - **If there is an approved I-140, state it where "US citizen" would go.** [R23]
   - Why: he says it greatly changes what a company can do, and that a company can take the person at no extra cost. Treat the cost as his impression.
-  - Earlier: one video in March 2026 said no explanation helps, even with an approved I-140. The latest (December 2026) is to state it.
+  - Earlier: on 2, 3 and 30 March 2026 he said that no explanation helps a person who needs an H-1B or an I-140, which may mean people whose petition is not approved yet. In July 2026 he counted an approved I-140 among the reasons for a summary line (`04-summary-and-skills-sections.md`, "Allowed line 3: visa"). The place where "US citizen" would go is from September 2026, and in December 2026 he again said to mention it.
   - Wrong: `H-1B visa, Raleigh, NC`. Right: `Approved I-140 | Raleigh, NC`.
   - What changed: the fact that helps the person is now visible.
 

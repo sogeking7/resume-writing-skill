@@ -1,7 +1,7 @@
 # Role requirements: business and other roles
 - basis: 215 note items from 186 videos; date range: 2024-08-10 to 2026-12-24
 - Reading note: each list is what he said the hiring team wants, as stated in that video. Review counts are hand tallies. "Ratio" means applications per interview.
-- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points.
+- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points. A single numbered item under "Changes over time" is the last of a longer list.
 
 ## Contents
 

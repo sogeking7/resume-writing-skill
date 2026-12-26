@@ -10,7 +10,8 @@ FILES = ['roles-software.md', 'roles-data-ai.md', 'roles-it-cloud-security.md', 
 DROP_H2 = ('Cross-role patterns', 'Roles reviewed only once', 'Unclear')
 NOTE = ('- Compact edition: each entry keeps the role\'s latest list. Left out here, and kept in the complete edition: '
         'the titles merged into each entry, items he named only once or twice, earlier versions of each list, '
-        'patterns across roles, roles he reviewed only once, and unclear points.')
+        'patterns across roles, roles he reviewed only once, and unclear points. '
+        'A single numbered item under "Changes over time" is the last of a longer list.')
 
 def label_of(line):
     m = re.match(r'- (?:\*\*)?([^:*]{2,80}?)(?:\*\*)?:', line)

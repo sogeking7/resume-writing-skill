@@ -3,6 +3,7 @@
 This file covers how to measure whether a resume works, how many applications to send, when and where to send them, and what to think about networking, cover letters and LinkedIn. It also has a short part on writing job postings.
 Read it when a person reports application and interview numbers, asks why they get no interviews, or asks how to run a job search.
 Source: chapter 09-job-search-strategy of the notes library (a copy is in `full/09-job-search-strategy.md`). It reflects his position as of December 2026 unless a line says otherwise.
+Tags: `[R4]` is rule 4 of the source chapter. `[Section 2]`, `[Section 3]` and `[Section 4, ...]` are that chapter's sections on rare points, changes over time, and differences by role, seniority or country. They are not parts of this file.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
 ## Contents

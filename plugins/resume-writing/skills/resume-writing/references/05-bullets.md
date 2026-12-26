@@ -137,7 +137,7 @@ Weak reasons, and what the questions lead to (only the end of the bullet is show
 
 - **Use a keyword once within a job, and again in other jobs.** `[R18]` Reword the bullets; do not copy them from job to job. Do not keep two bullets that say the same thing.
   - Why: repeats within a job do not count and waste space. Repeats across jobs show years of experience.
-  - Exceptions: "maybe twice" (October 2025); returning to a skill (September 2025); a bullet that makes no sense without the word (February 2026); cloud platforms in several places (December 2025). Microsoft Office needs showing only once on the whole resume (October 2025).
+  - Exceptions: "maybe twice" (October 2025); returning to a skill (September 2025); a bullet that makes no sense without the word (February 2026); cloud platforms in several places (December 2025). In October 2025 he said a tool like Microsoft Office needs showing once, not in every job. His later rule is that the ordinary basics appear about three times across the resume, in different jobs (September 2026; `06-keywords-tailoring-job-titles.md`, part 3).
   - Earlier: repeat the main language in two or three bullets (December 2024 to January 2025).
 
 ## 4. The first bullet, and the order of bullets

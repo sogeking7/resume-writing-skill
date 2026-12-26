@@ -272,12 +272,16 @@ What changed: the start date and coursework are gone, and the check takes one sh
   - Why: the resume is a snapshot, not a full history.
   - Applies to: individual contributors and VPs. High-level directors may show 20 to 30 years.
   - Earlier: 10 years (March 2025 and June 2026). It has been 12 since September 2026.
-- **Group several roles at one company, or several short contracts, under one entry.** `[02:R38]` For one company, give the company and dates, then each role. For short contracts or freelance work, use one entry with a summary sentence and the best bullets. Why: separate entries are hard to read, and grouping shows that you stayed. Consecutive internships on one project can also be combined.
+- **Group several roles at one company, or several short contracts, under one entry.** `[02:R38]` For one company, give the company and dates, then each role (May to August 2025). For short contracts or freelance work, use one entry with a summary sentence and the best bullets. Why: separate entries are hard to read, and grouping shows that you stayed. Consecutive internships on one project can also be combined.
+  - Later he merged titles in the same line of work: the latest title, with the promotion noted in the first bullet (December 2025), then two titles on one line with the senior title, explaining the timing if asked (17 December 2026, the latest). See `06-keywords-tailoring-job-titles.md`, part 8.
+  - Do not merge a part-time and a full-time role at one company, because all of it will look part-time (September 2025).
+  - For different kinds of work at one company, keep a line for each role, as in the 2025 notes: one title must not stand over years in which the person did another job. He has not spoken about that case since 2025, so choosing the 2025 form for it is this guide's reading.
 
 ## 7. Line-level conventions
 
 - **Give month and year for the start and end of every job and internship.** `[02:R39]` Include the year on both ends, and no day. Projects need no dates. Year only is fine for a degree or certificate.
   - Why: readers assume the shortest possible period. Missing months look like hiding, and he treats them as an almost instant rejection.
+  - Form: month names or numbers are both fine if the resume keeps one form (September 2026).
   - Exception: 15 years at the same job (second half of 2026). Earlier: about 10 years (to February 2026), and about 20 (April 2026). In May 2025 he also wanted months on projects; he dropped that in July 2025.
 
 Wrong: `Accountant at Example Foods, TX          2023 to 2024`
@@ -400,7 +404,7 @@ Do not turn these into rules. `[02:5]`
 - Excel is once named as an acceptable file type (March 2025); this may be a slip.
 - The spacing figure was hard to hear in some videos, but many others state 1.5 plainly.
 
-## Checklist
+## 11. Checklist
 
 **Format**
 - [ ] Is it the standard format, or the three bucket format for a job hopper or VP/chief-level applicant, and not a mixture?

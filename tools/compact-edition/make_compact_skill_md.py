@@ -44,7 +44,7 @@ a = t.index(old_tail_start); b = t.index(old_tail_end) + len(old_tail_end)
 assert t.count(old_tail_start) == 1 and t.count(old_tail_end) == 1
 new_tail = (
     'In the guides and role files, a date in parentheses such as "(Jun 2026)" is the month of the video in which he said it. '
-    'A tag such as `[R12]`, `[02:R12]` or `[S2 Gaps]` is the number of a rule or section in the full chapter that the guide was made from. The full chapters are not in this edition, so a tag is only a pointer for someone who has the complete edition.\n'
+    'A tag such as `[R12]`, `[02:R12]`, `[S2 Gaps]` or `[Section 4, By field]` is the number of a rule or section in the full chapter that the guide was made from, not a part of the guide itself. The full chapters are not in this edition, so a tag is only a pointer for someone who has the complete edition.\n'
     '\n'
     '## Not in this edition\n'
     '\n'

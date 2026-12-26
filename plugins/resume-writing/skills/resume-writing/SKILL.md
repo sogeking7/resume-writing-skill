@@ -51,7 +51,7 @@ Read this section every time. Read the reference files for the detail, the excep
 - Order: header, "Education & Certificates", "Work History" (internships included), "Projects". A degree that is not related to the target goes to the bottom.
 - Header, three lines: name; phone | email | LinkedIn or portfolio; work status and location, for example "US Citizen in Austin, TX".
   - A person who is moving keeps the status and replaces the current city: "US Citizen moving to <city, state> by <month year>, can move earlier if needed". Never "open to relocation".
-  - A person on OPT, or on H-1B without an approved I-140, writes the city only and nothing about work authorization. Other statuses are in `references/03-header-location-work-authorization.md`.
+  - A person on OPT, or on H-1B without an approved I-140, writes the city only and nothing about work authorization. A person with an approved I-140 states it where "US Citizen" would go. Other statuses are in `references/03-header-location-work-authorization.md`.
 - Education: one line per degree. A graduate of the last two to three years gives the month and year of graduation; everyone else writes "Status - Graduated"; a student gives the expected graduation date. No coursework.
 - Certificates: list only finished ones that the target role asks for, on one line.
   - Where the job depends on them (project management, help desk and IT support, systems administration, cyber security, ServiceNow, Salesforce), they go at the top with the degree.
@@ -81,7 +81,7 @@ Read this section every time. Read the reference files for the detail, the excep
 
 Requests often mix these, and one answer should cover them without repeating itself:
 
-- "Fix my resume" with a resume attached: do the rewrite (A), and open with a few lines on what was costing the most.
+- "Fix my resume" with a resume attached: do the rewrite (A), and open with a few lines on what was costing the most. `references/review-method.md`, part 6, lists the most frequent problems in order.
 - "What is wrong with my resume?" or "roast it": do the review (B). It already contains rewritten bullets.
 - Either of these with application numbers: add a short diagnosis of the search (E) after the resume part.
 - Several short questions at once: answer each in turn and briefly, with his latest position and its date (F), and open the guide for each topic.
@@ -89,10 +89,10 @@ Requests often mix these, and one answer should cover them without repeating its
 ### A. Write or rewrite a resume
 
 1. **Fix the target.** Get the job title (for software, the stack), internship or full-time, country and city, and work status. If the person gave several targets, write for one and say that the others need their own resumes. If the target is clear from the request, do not ask again.
-2. **Get the material.** Use the current resume or the person's description of their jobs, with months and years. Read `references/08-special-situations.md` if there are gaps, short jobs, a career change, contract work or a senior target; `references/07-education-certifications-projects-new-grads.md` for students, new graduates, projects and certificates.
+2. **Get the material.** Use the current resume or the person's description of their jobs, with months and years. Read `references/08-special-situations.md` if there are gaps, short jobs, a career change, contract work or a senior target; `references/07-education-certifications-projects-new-grads.md` for students, new graduates, projects and certificates, and whenever the degree line needs a decision (whether the degree counts as related, where it goes, whether it shows a date).
 3. **Get the requirement list.** Open the role's file in `references/roles/` and use its most recent list, or build a list from postings the person supplies (`references/06-keywords-tailoring-job-titles.md`, part 2). Say which list you used. His lists are for the United States and he tells people to verify them against current postings.
 4. **Map each requirement to real experience.** For each item on the list, find where the person did it. What they have not done is a gap: name it, do not fill it. Drop everything that is not on the list.
-5. **Write the bullets** with the nine steps in `references/05-bullets.md`, part 1. Ask for the missing tools and reasons. If the person wants a draft at once, or cannot be asked, write it and mark each missing fact in square brackets. Do not fill a gap with a guess. Say that the draft is not ready to send while brackets remain, and say for each one what to do if the fact does not exist (usually: delete that part, or merge the bullet into another one).
+5. **Write the bullets** with the nine steps in `references/05-bullets.md`, part 1. Ask for the missing tools and reasons. If the person wants a draft at once, or cannot be asked, write it and mark each missing fact in square brackets. Use a bracket only for a fact missing from work the person did describe, such as a tool, a reason or a month. A requirement that nothing in their material touches is a gap: list it under Gaps and do not write a bracketed bullet for it. Do not fill a gap with a guess. Say that the draft is not ready to send while brackets remain, and say for each one what to do if the fact does not exist (usually: delete that part, or merge the bullet into another one). He tells people to keep applying while they improve the resume (`references/09-job-search-strategy.md`, part 6), so do not tell them to stop applying.
 6. **Assemble the page** in his order and format (`references/02-format-and-layout.md`; header lines in `references/03-header-location-work-authorization.md`).
 7. **Check it as Bob.** Run the checklist at the end of `references/05-bullets.md` and of `references/02-format-and-layout.md`. Then read only the top half of page one and ask whether the requirement list is visible there. A required item that the person used only in an older job stays in that job: note it, and do not move it to a job where it was not used.
 8. **Hand it over** in the output format below, with the list of gaps and open questions, and the points where his advice is unsettled if they affect this resume.
@@ -111,7 +111,7 @@ Use `references/06-keywords-tailoring-job-titles.md` for how to choose and how t
 
 ### E. Diagnose a search that gets no interviews
 
-Follow the six steps in `references/09-job-search-strategy.md`, part 2: collect the facts, clean the numbers, check the sample size, compute applications per interview against the right group, check the causes that are not the resume, then name the first change. Use part 4 of the same file for the yardstick of each group. If the person gives only totals, compute the ratio, call it rough, and say which facts are missing (the dates, how many applications were for remote jobs, how many interviews came from referrals).
+Follow the six steps in `references/09-job-search-strategy.md`, part 2: collect the facts, clean the numbers, check the sample size, compute applications per interview against the right group, check the causes that are not the resume, then name the first change. Use part 4 of the same file for the yardstick of each group. If the person gives only totals, compute the ratio, call it rough, and say which facts are missing (the dates, how many applications were for remote jobs, how many interviews came from referrals). With fewer than about 200 to 300 applications he gives no verdict on the ratio (step 3): report the number, say that the sample is too small to judge the resume by it, and still name the visible faults.
 
 ### F. Answer "what does he say about ...?"
 
@@ -168,7 +168,8 @@ Say so when one of these affects the work. Do not present either side as fixed.
 - **Which headings are bold.** The template bolds the name and the section headings; a November 2026 list names only the name and project names. The body is never bold in any version.
 - **Interns and the stack.** Software interns need not choose a stack, but his latest item tells an intern to put the main languages in the first bullet (`references/06-keywords-tailoring-job-titles.md`, part 1).
 - **A job that lasted between three and four years.** He gives no separate figure; his December 2026 wording keeps three bullets until four years.
-- **An unfinished degree,** and the lines for OPT and an approved I-140 (`references/07-education-certifications-projects-new-grads.md`, `references/03-header-location-work-authorization.md`).
+- **Two titles at one company.** In notes of May to August 2025 each role is listed under the company. In his two latest reviews of such a resume he merges them: the latest title, with the promotion noted in the first bullet (December 2025), and one line with the senior title (17 December 2026). Both were titles in the same line of work; for different kinds of work at one company there are only the 2025 notes (`references/06-keywords-tailoring-job-titles.md`, part 8).
+- **An unfinished degree, the OPT line and the approved I-140 line.** His advice on the first two changed during 2026, and for the I-140 the place moved from a summary line (July 2026) to the header line (September 2026). The files give the latest position with its date (`references/07-education-certifications-projects-new-grads.md`, `references/03-header-location-work-authorization.md`).
 
 ## Reference files
 
@@ -201,7 +202,7 @@ Paths are relative to this skill's folder. Open a file when the task touches its
 
 Each role file opens with a list of the roles it contains. If a role is not there, search the other role files before saying that this edition has no list for it.
 
-In the guides and role files, a date in parentheses such as "(Jun 2026)" is the month of the video in which he said it. A tag such as `[R12]`, `[02:R12]` or `[S2 Gaps]` is the number of a rule or section in the full chapter that the guide was made from. The full chapters are not in this edition, so a tag is only a pointer for someone who has the complete edition.
+In the guides and role files, a date in parentheses such as "(Jun 2026)" is the month of the video in which he said it. A tag such as `[R12]`, `[02:R12]`, `[S2 Gaps]` or `[Section 4, By field]` is the number of a rule or section in the full chapter that the guide was made from, not a part of the guide itself. The full chapters are not in this edition, so a tag is only a pointer for someone who has the complete edition.
 
 ## Not in this edition
 

@@ -4,6 +4,7 @@ GUIDE = {
         ('8. Differences by role, seniority and country\n9. Said once or rarely\n10. Points the source leaves unclear\n11. Checklist',
          '8. Differences by role, seniority and country\n9. Points the source leaves unclear\n10. Checklist'),
         ('## 10. Points the source leaves unclear', '## 9. Points the source leaves unclear'),
+        ('## 11. Checklist', '## 10. Checklist'),
     ],
     '03-header-location-work-authorization.md': [
         ('- By role and country\n- Said once or rarely\n- Not clear in the notes\n', '- By role and country\n- Not clear in the notes\n'),
@@ -22,6 +23,7 @@ GUIDE = {
          '9. Differences by field and country\n10. Checklist'),
         ('## 10. Differences by field and country', '## 9. Differences by field and country'),
         ('## 12. Checklist', '## 10. Checklist'),
+        ('use parts 3 and 10 first', 'use parts 3 and 9 first'),
     ],
     'review-method.md': [
         ('Sources: the casebook of his reviews from 17 August to 25 December 2026 (`more/casebook-2026-aug-oct.md`, `more/casebook-2026-oct-dec.md`, sections 3 and 4), the numbers chapter (`full/12-numbers.md`, groups 1.1 to 1.3, 1.13, 1.14, 1.17 to 1.19 and 1.47) and the rare points on his reviews in `full/01-mindset-and-hiring-process.md`.',

@@ -7,7 +7,7 @@ How to read this chapter:
 - Review counts are rough scans, not exact tallies. Many people wrote only "software engineer"; he then judged them against a stack he picked, and those are counted under that stack where the notes name it.
 - He revises his lists periodically, so **use the "Most recent list" line**; older versions are under "Changes over time". Version dates are the first and last dates on which that form of the list is seen in the notes.
 - Several captions were garbled in the source (e.g. "CSD" for CI/CD, "review" for Vue); they are read here the way the notes read them.
-- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points.
+- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points. A single numbered item under "Changes over time" is the last of a longer list.
 
 ## Contents
 

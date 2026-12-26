@@ -3,7 +3,7 @@
 - basis: 551 note items; date range: 2024-09-24 to 2026-12-25
 - All review counts are rough (counted by scanning). Many reviewed people named two or three target roles; they are counted under the role he actually judged them against.
 - "Version" below means the list he was reading out in that period. The date boundaries are the first and last items in this file that show that list; lists overlap a little at the edges.
-- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points.
+- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points. A single numbered item under "Changes over time" is the last of a longer list.
 
 ## Contents
 
@@ -28,7 +28,7 @@
   - Senior / lead: see "Senior or lead data analyst".
   - Intern: see "Data analyst intern".
 - Changes over time:
-  7. **31 Aug 2026 to the end (most recent):** degree; industry; SQL; Python; Excel with VLOOKUP and pivot tables; Office suite (Word, PowerPoint, Outlook); data visualization (Power BI or Tableau); influencing stakeholders; explaining technical concepts to non-technical stakeholders; how you solved a problem with data; AI-assisted development tools such as Claude Code; multiple projects and deadlines. Nice to have: ETL, security clearance. R, macros and Looker are no longer read out (Aug 2026, Dec 2026).
+  7. **31 Aug 2026 to the end (most recent):** degree; industry; SQL; Python; Excel with VLOOKUP and pivot tables; Office suite (Word, PowerPoint, Outlook); data visualization (Power BI or Tableau); influencing stakeholders; explaining technical concepts to non-technical stakeholders; how you solved a problem with data; AI-assisted development tools such as Claude Code; multiple projects and deadlines. Nice to have: ETL, security clearance (read out from 31 August to 29 September 2026; the notes of later read-outs record no nice-to-have items). In reviews of October and November 2026 he calls ETL a hot dog on a data analyst resume and says data analysts should drop ETL/ELT: employers do not care about it for analysts, and it matters for data engineers (Oct 2026, Nov 2026). R, macros and Looker are no longer read out (Aug 2026, Dec 2026).
 - Role-specific advice in these items:
   - Explaining data to stakeholders, customers or clients is arguably the most important part, and it is a qualification rather than a keyword (Mar 2025). Explaining to non-technical stakeholders is "massive" and the most critical item (Nov 2026).
   - Say what the data was used for and what problem it solved, not what the data is or how you obtained it. He calls this the item most analysts miss (Oct 2025, Nov 2025, Feb 2026).

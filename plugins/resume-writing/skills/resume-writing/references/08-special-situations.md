@@ -52,7 +52,7 @@ Compact edition: the points he made only once or rarely are left out of this fil
 
 - **Give month and year for every job and every internship.** `[R22]` The day is not needed.
   - Why: Readers assume the worst when months are missing. Two year numbers can hide a job of one month, and it looks as if you are stretching your time there.
-  - Exceptions: Education, certificates and projects do not need months. A very long stay (10 or more years at one company) can go without them.
+  - Exceptions: Education, certificates and projects do not need months. A very long stay can go without them: his figure in the second half of 2026 is 15 years in the same job; earlier it was about 10 years (to February 2026) and about 20 (April 2026). See `02-format-and-layout.md`, part 7.
   - Earlier: In November 2025 he called missing months a serious yellow flag. By December 2026 it was a massive red flag.
   - Wrong: `2022 to 2023`
   - Right: `11/2022 to 02/2023`

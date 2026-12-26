@@ -34,7 +34,7 @@ Compact edition: the points he made only once or rarely are left out of this fil
 | TN visa (work status for Canadian and Mexican professionals) | One line: the visa and how a company can hire on it | No |
 | Needs H-1B sponsorship (the employer must apply for the work visa) | No | No |
 | OPT (Optional Practical Training, work permission after a US degree) | No, by his latest clear statement (August 2026) | No |
-| Approved I-140 (an employer's immigrant petition, a step towards a green card) | Unresolved: see "Visa line" | No |
+| Approved I-140 (an employer's immigrant petition, a step towards a green card) | No separate line: state it in the header, where "US citizen" would go (September 2026). See "Allowed line 3: visa" | No |
 | High-level director or above | A short, concrete one is acceptable | Sometimes acceptable |
 
 ## Summary: the default is none
@@ -111,10 +111,10 @@ Apply it by situation:
   - Why: employers who do not sponsor also skip OPT, because they know H-1B sponsorship will be needed later.
   - The most recent clear statement is from August 2026.
   - Earlier: from February 2025 to about March 2026, OPT was his main example of a visa to explain. He suggested saying that you can work for up to three years without sponsorship.
-- **Approved I-140: unresolved. Give the person both readings and do not choose silently.** `[S3]`
-  - Reading A, explaining it does not help: 2 March 2026, 30 March 2026, 29 July 2026.
-  - Reading B, it is a valid reason for the line: 2 July, 7 July and 9 July 2026.
-  - The notes from May to October 2026 that mention H-1B, OPT and I-140 together are garbled, so they do not settle the question `[S5]`.
+- **Approved I-140: state it in the header, where "US citizen" would go. A separate summary line is then not needed.** `[S3]` See `03-header-location-work-authorization.md`, rule `[R23]`.
+  - That it should be shown is steady in the notes: in place of a summary (November 2025); state it, because it changes what a company can do (June 2026); definitely show it (July 2026); near the top (7 August 2026); where "US citizen" would go (25 September 2026); mention it, because it raises your chances (3 December 2026).
+  - Where: on 2, 7, 9 and 14 July 2026 he counted it among the reasons for a summary line; the September 2026 placement is the header line. Both put one short statement at the top. This guide follows the later one. That the header line makes a second line unnecessary is this guide's reading, not his words.
+  - Unclear notes: on 2, 3 and 30 March 2026 he said that no explanation helps a person who needs an H-1B or an I-140, which may mean people whose petition is not approved yet. Two summary notes of late July 2026 name the I-140 among the excluded visas as transcribed, and one of October 2026 words the visa reason in a way that cannot be interpreted; those captions are garbled `[S5]`.
 
 Example (TN):
 
@@ -260,7 +260,7 @@ The bullets reference file has more pairs.
 - Does a relocation line give a city, a date and "can move earlier if needed"? Is it left out for fully remote roles?
 - Does a transition line name only the new field and the old field, and is the change really drastic?
 - Does a visa line say how a company can hire the person? Is there no such line for H-1B sponsorship or OPT?
-- If the person has an approved I-140, were both readings explained?
+- If the person has an approved I-140, is it stated in the header line?
 - Are there no skills, tools, competencies, soft skills or "technologies used" lists?
 - Does every skill from a deleted list appear in a bullet, or was it removed because it was unused or not needed?
 - Does each skill have a use, a reason a non-technical reader understands, and a place?
