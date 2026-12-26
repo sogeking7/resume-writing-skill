@@ -1,9 +1,11 @@
 # Job search strategy: ratios, volume, timing and where to apply
 
-This file covers how to measure whether a resume works, how many applications to send, when and where to send them, and what to think about networking, cover letters and LinkedIn. It also has a short part on writing job postings.
+This file covers how to measure whether a resume works, how many applications to send, when and where to send them, and what to think about networking, cover letters and LinkedIn.
 Read it when a person reports application and interview numbers, asks why they get no interviews, or asks how to run a job search.
-Source: chapter 09-job-search-strategy of the notes library (a copy is in `full/09-job-search-strategy.md`). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 09-job-search-strategy of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
+
+Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
 
 ## Contents
 
@@ -15,10 +17,8 @@ Examples in this file were written for this guide to illustrate his rules. They 
 6. Applying: speed, volume, places
 7. The hiring calendar
 8. People: networking, messages, cover letters, LinkedIn
-9. The market
-10. Differences by field and country
-11. For employers: writing a job posting
-12. Checklist
+9. Differences by field and country
+10. Checklist
 
 ## 1. Terms
 
@@ -163,16 +163,6 @@ His grades for the same group. The wording changes from video to video, so use t
   - Why: even an awful resume should get an occasional interview, about 1 interview per 600 applications (December 2025).
   - Earlier: he put that figure between 200 and 500 (July to October 2025).
 
-### Said once or rarely
-
-- Ask the recruiters of a big technology company what ratio to expect there (January 2025). [Section 2]
-- Follow one adviser at a time and test the advice over 50 to 100 applications. Fewer than two interviews means the advice is probably bad (March 2026). This is a smaller sample than his current rule above. [Section 2]
-- Expect at least a week or two before a new resume shows results (April 2026). Two months of searching is not long for a new graduate (July 2025). [Section 2]
-- A person with 1 interview per 25 applications should have a job well before 10 months. If not, the target may be too narrow and the volume too low (July 2025). [Section 2]
-- Formatting changes alone gave a small gain in some estimates and a doubling in another, when the content was decent (July 2025). In August 2026 he put formatting at about 30% of the grade. [Section 2]
-- Weak ratios often come from missing keywords (November and December 2024). [Section 2]
-- Someone who asks for a resume review should give the exact role, the context and an accurate ratio (September and October 2025). [Section 2]
-
 ## 4. Yardsticks for each group
 
 | Group | Figure to use | Date |
@@ -222,18 +212,6 @@ On career gaps: a gap under 2 years does not really matter. For a five-year gap 
   - They cannot find 50 roles a week, and they need experience in the same industry (February 2026).
   - Earlier: in May 2025 he gave two other views, 1 interview per 30 to 35 applications as a C minus, and 50 as acceptable.
 
-### Said once or rarely
-
-- After a long gap, consider a slightly lower role to build back up (January 2026). [Section 2]
-- Freelancing is weaker as work history because it can look like a series of short jobs (January 2026). [Section 2]
-- With a criminal record for a serious offence (a felony), search for "fair chance employer". The record is then not an automatic rejection, depending on the offence (February 2026). [Section 2]
-- Applying in another state, or needing to move, can cost more than the resume does (2025 and March 2026). He warns against moving for a job, because a layoff would leave the person in a new, expensive city (July 2026). [Section 2]
-- On-site roles outside technology centres may give experienced engineers better ratios; this was a guess (January 2025). [Section 2]
-- The resume that won internships may not win a full-time job; adjust it (March 2025). If an intern's resume already looks like that of an experienced developer, consider full-time roles (November 2024). [Section 2]
-- Chief of staff: 1 interview per 50 applications is not good (November 2025). [Section 4, By seniority]
-- Internships that are harder than usual: embedded software (probably harder than full-time roles, June 2026) and internships for Master of Business Administration students (November 2024). [Section 4, By seniority]
-- His format does not suit high-level directors or people with very many contracts (December 2025). [Section 2]
-
 ## 5. Choosing the target and preparing to apply
 
 - **First check that the job title exists and has enough openings.** [R14]
@@ -271,18 +249,6 @@ On career gaps: a gap under 2 years does not really matter. For a five-year gap 
   - If the person is torn between two targets, do both, each with its own resume.
   - Earlier: in 2024 he already asked for one role per resume. From early 2025 he added that it must not be remade for each job.
   - Example. Wrong: one resume for "warehouse supervisor or purchasing assistant", edited for each posting. Right: one resume for warehouse supervisor and one for purchasing assistant, each sent unchanged. Each reader sees only their own requirements, and the person can apply early.
-
-### Said once or rarely
-
-- Titles: try higher-level ones even if unsure, because the years required differ between companies (February 2025). Do not target level numbers such as 1, 2 or 3, because companies use them differently (August 2025). [Section 2]
-- The same title can mean different jobs, for example IT analyst or DevOps. An AI engineer is not always a machine learning engineer (2024 and December 2025). [Section 2]
-- Do not aim only at the biggest technology companies (FAANG: Facebook, Amazon, Apple, Netflix, Google). Take a mid-size offer instead of waiting (2025). The resume for them is essentially the same as any other; only the interview differs (September 2026). [Section 2]
-- For startups the strategy is the same, but show work that built something from nothing, and well-known names if there are any (March 2026). Startups like a big technology company followed by about 2 years at a startup (September 2026). [Section 2]
-- Do not apply to everything (September 2025). Check whether a degree and a number of years are required (January 2025). [Section 2]
-- Reading a posting: "strongly encouraged" means required (July 2024). A requirement stated twice suggests a past problem with it (July 2024). A posting that accepts anything is either entry level or probably wrong and will change (December 2025). An easy-apply role that stays open with few applicants probably signals a hot market (January 2026). [Section 2]
-- "Pipelining" means collecting resumes for roles expected soon. People confuse it with fake jobs (August 2024). [Section 2]
-- Being bilingual or trilingual is a big advantage where a role needs it (April 2025). [Section 2]
-- Start applying before deciding on graduate study (December 2025). Study something enjoyable with some career prospects, with as little debt as possible (September 2026). [Section 2]
 
 ## 6. Applying: speed, volume, places
 
@@ -327,19 +293,6 @@ On career gaps: a gap under 2 years does not really matter. For a five-year gap 
   - People who depend on OPT: applying before they are allowed to work may be too early (November 2026).
   - Earlier: about a month before graduation (January 2025). Until early October 2025 he doubted that companies hire 9 months ahead.
 
-### Said once or rarely
-
-- An interview needs three things: the keywords, a reason a non-specialist understands, and a place in the first 100. If one is missing, there is no interview (July 2026). [Section 2]
-- Do not use AI tools that apply to jobs in bulk (May 2026). [Section 2]
-- Distrust anyone who recommends optimising for an ATS and does not say to apply early (February 2026). No "shortlisting" trick replaces being early (September 2026). [Section 2]
-- Follow the application instructions exactly (October 2025). Explain too much rather than leave a field empty (September 2025). [Section 2]
-- State clearly whether an internship or a full-time role is wanted (July 2026). [Section 2]
-- Focus on the local area, where most jobs are (October 2025). [Section 2]
-- Agencies often give better ratios because they know the manager (February 2025). Do not depend on them while the information technology market is down (November 2024). [Section 2]
-- A contractor who wants permanent work can say so on the resume (March 2025). [Section 2]
-- He dislikes the job board Dice (April 2025). Some work-from-home admin coordinator postings are cheque scams (January 2025). [Section 2]
-- Get as many final interviews as possible. After that, most of the result is outside the person's control (February 2026). Do not overreact to one interviewer's comments (October 2025). [Section 2]
-
 ## 7. The hiring calendar
 
 - **Do not judge the resume by the end-of-year slowdown. Apply hardest from about January 12 to the end of March.** [R17]
@@ -351,12 +304,6 @@ On career gaps: a gap under 2 years does not really matter. For a five-year gap 
   - Applies to: the US. He assumes the EU is similar, is unsure about Canada, and does not know about the UK.
   - Earlier: in 2025 he placed the smaller increases in July and August, or July and September. One video (May 2025) listed November as a good month.
   - Example: a ratio of 1 interview per 45 applications in October becomes 1 interview per 180 applications in December. Wrong: rewrite the resume at once. Right: keep it, keep applying, and measure again from mid-January. The season changed, not the resume.
-
-### Said once or rarely
-
-- Graduating around March means missing much of the January to March period (September 2026). [Section 2]
-- Major holidays reduce the chances because people delay work (November 2026). [Section 2]
-- Most layoffs also happen in November and December (October 2026). [Section 2]
 
 ## 8. People: networking, messages, cover letters, LinkedIn
 
@@ -390,44 +337,7 @@ On career gaps: a gap under 2 years does not really matter. For a five-year gap 
   - A verified profile with a photo of the face helps.
   - Posting to get attention usually does not work, and showing projects on LinkedIn does not matter to employers (2026).
 
-### Said once or rarely
-
-- He has never seen a "coffee chat" (an informal talk with an employee) turn into an interview (November 2025). [R23]
-- Do not cold-message former students of the same school unless they can vouch for the person (March 2026). [R23]
-- Unrequested emails for internships are inefficient (March 2026). [R23]
-- Recruiters who look at a profile and do not follow up probably found nothing useful in the resume (December 2025). [Section 2]
-- Companies pay outside recruiters only for skills that are hard to find (July 2025). [Section 2]
-- Recruiters may contact candidates for scarce intern roles even when the resume is bad. The same resume would fail in a cold application (November 2026). [Section 2]
-- Many people charge for bad resume advice (October 2026). [Section 2]
-
-## 9. The market
-
-- **Tell the person honestly that the market is very bad, but not impossible.** [R26]
-  - Why: there are far more job seekers than jobs. He names over-hiring after COVID, layoffs, tariffs, inflation, the normal economic cycle and work moved abroad. In most fields he considers work moved abroad more important than AI. AI has mainly hit graphic design, 2D art and technical writing.
-  - He calls it a recession, and harder than any time in the last 10 years (October 2026).
-  - A bad market and a bad resume can both be true. Do not let the market excuse the resume, and do not advise leaving a field only because of it.
-  - Improvement: he expects the market to turn at some point and gives no date (October 2026). Earlier: not before 2029 to 2030 (March and April 2026).
-
-- **Use hiring and firing of recruiters as an early signal for an industry.** [R27]
-  - Why: companies cut recruiters and human resources (HR) staff first and hire them first.
-  - Mass layoffs of recruiters in the person's industry: update the resume now. Mass hiring: the market is getting better.
-  - Do not move into HR now.
-
-- **In a hot field, expect better results, and still fix a weak resume.** [R6]
-  - Why: with few applicants per opening, recruiters read longer (about 40 seconds to 2 minutes, against 10 to 15 seconds in ordinary fields) and even weak resumes get interviews. A strong resume brings better offers, more choice, and safety when the market changes.
-  - Fields: see part 10.
-
-### Said once or rarely
-
-- Update and test the resume about every 3 months, even without looking for a job, because of layoffs and changing keywords (April to July 2025). [R28]
-- Pay is about 10 to 15% lower than a couple of years before, especially in information technology (March 2025). Candidates have very little power to negotiate (May 2026). [Section 2]
-- Higher pay becomes possible at around two years of experience (August 2026). [Section 2]
-- If recruiters used to call and stopped, the market is bad (March 2025). [Section 2]
-- For new graduates, work moved abroad is a bigger threat than layoffs (January 2026). [Section 2]
-- Predictions: a shortage of mid-level software people in about 5 years (May 2026); a collapse of the AI industry "next year" (August 2026). Present these as his opinions. [Section 2]
-- Skill and getting a job are different things: the best engineer can fail and an average one can get offers (July 2026). [Section 2]
-
-## 10. Differences by field and country
+## 9. Differences by field and country
 
 ### Fields
 
@@ -488,21 +398,7 @@ Bad fields he named up to June 2026 [Section 4, By field]: software, marketing, 
 - Some US managers do not count experience from another country. On OPT, accept low offers to get US experience (April and July 2026). [Section 4, Visa status]
 - Someone on OPT whose employer sponsors them should probably stay in that job (October 2025). For questions about the process, ask people who went through sponsorship; he says he is not an expert (March 2025). [Section 4, Visa status]
 
-## 11. For employers: writing a job posting
-
-Use this part only when the person is writing a posting. It comes from reviews made in June to August 2024; the chapter has nothing later on it.
-
-- **Keep the posting short, show the pay, and put checkable qualifications near the top.** [R29]
-  - Why: most job seekers do not scroll or sort out overlapping sections, so good candidates are lost. Missing pay is a warning sign to them.
-  - Include: pay, always (California requires it by law); a brief summary and company description; qualifications in bullets under a clear heading near the top; benefits near the top; brief daily duties, even for simple jobs; on-site or remote; an easy application.
-  - Replace vague traits with something measurable. Give years for each skill instead of "proficient".
-  - Do not list what a resume cannot show, such as stamina or passion.
-  - Lead roles: say how much leadership and of what kind. State physical conditions exactly. Warn about unusual hours. Give example tools.
-  - Use little bold text and do not repeat content. Do not ask for a separate email. Slow application systems lose candidates.
-  - A long equal-opportunity statement is normal. The requisition number can go near the bottom.
-  - Example. Wrong: "Proficient in spreadsheets, highly motivated." Right: "2+ years using Excel to prepare monthly stock reports." The new line can be checked against a resume; motivation cannot.
-
-## 12. Checklist
+## 10. Checklist
 
 Numbers:
 - [ ] Are only first interviews with a human from cold applications counted?

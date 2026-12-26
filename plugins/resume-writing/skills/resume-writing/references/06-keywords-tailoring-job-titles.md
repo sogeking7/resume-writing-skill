@@ -2,7 +2,7 @@
 
 This file covers how to choose the target title, how to build the list of requirements from job postings, how much of that list a resume must show, how to word each keyword, and how to write job titles. Read it before writing or reviewing any resume, and whenever a person asks about keywords, tailoring or changing a title.
 
-Source: chapter 06-keywords-tailoring-job-titles of the notes library (a copy is in `full/06-keywords-tailoring-job-titles.md`). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 06-keywords-tailoring-job-titles of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
 
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
@@ -15,6 +15,8 @@ Terms used here:
 - **Hot dog**: anything on the resume that the target job did not ask for. The requested items are the **hamburger**.
 - **Bob**: his name for the non-technical reader.
 
+Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
+
 ## Contents
 
 - 1. Choose the target
@@ -25,7 +27,6 @@ Terms used here:
 - 6. Tailor to the title, not to each posting
 - 7. Role-specific points
 - 8. Job titles and entries
-- 9. Said once or rarely
 - Checklist
 
 ## 1. Choose the target
@@ -354,58 +355,6 @@ Pairs he names. The left side does not prove the right side:
   - Contract: label a 4–5 month role as contract if it was one (January 2026). Earlier advice went both ways.
   - Freelance in software: put it under projects, not work history, and do not say it was paid (November 2026). Earlier in 2026 he suggested listing it under a business name, or maybe as "contract". Freelance is acceptable for video editing (May 2025).
   - Two titles at one company: combine them on one line with the senior title, and explain the timing if asked (December 2026). Earlier (2025) he used separate entries.
-
-## 9. Said once or rarely
-
-Do not present these as core rules.
-
-**Tailoring**
-- Keep two versions that differ only in the degree shown, for customer service jobs that want only a high school diploma or a bachelor's (October 2024). [Rare 1]
-- Remove a degree unrelated to the target (July 2026). [Rare 2] The education file has the general rule on where such a degree goes.
-- Keep one resume with and one without COBOL (February 2025) or C#/.NET (November 2025). [Rare 3]
-- Rare technology, such as Elixir: make a resume only when such a job appears (February 2026). [Rare 4] A niche platform such as Odoo needs its own resume (October 2026). [Rare 5]
-- Small niche: target the broader title, adjust slightly and keep two resumes (November 2026). [Rare 6] One interview in 50 is a working result for a niche resume (June 2026). [Rare 8]
-- With a top secret clearance, keep versions with and without it (August 2026). [Rare 14]
-- Keep startup and non-startup versions (May 2026). Startups like signs of scale; elsewhere they can hurt (April 2026). [Rare 15]
-- Government jobs want another resume style (May 2026). [Rare 17]
-- Do not feature a technology the person wants to stop using (June 2026). [Rare 19]
-- Do not use a different stack in each project (November 2026). [Rare 23]
-- Cover the whole job, not one part of it (September 2025, February 2026). [Rare 24]
-- Keep AI to about one line on a full stack resume (February and November 2025), but show some AI use (July 2026). [Rare 26, Rare 27]
-
-**Keywords**
-- List other spoken languages near the top (2024 and 2025). [Rare 36]
-- Include multitasking, deadlines and organization (October 2024). [Rare 37]
-- Name the equipment used where employers want hands-on experience (March 2025). [Rare 41]
-- List a technology if the person would not need training in it, roughly the first 3 weeks (September 2026). [Rare 43]
-- Write both HRIS and HRMS (human resources management system) (June 2025). [Rare 45]
-- Name a certification exactly as the posting does, with its acronym in parentheses (August and November 2026). [Rare 49]
-- Make clear that GitHub Copilot is AI (October 2026). [Rare 50]
-- Managers like the word "architected" (2025). [Rare 52]
-- Do not add filler such as "for version control" (April 2026). [Rare 57]
-- Keep keywords together; do not separate them with long descriptions (October 2026). [Rare 58]
-- Spell and capitalise technology names correctly (2025). [Rare 62]
-- KPIs, Airflow, Databricks and Notion are not main keywords (2024). [Rare 65, Rare 66]
-- "Clean the data" rarely appears in postings; "analyze" does (November 2024). [Rare 67]
-- Better reasons are worth more than extra keywords (August 2026). [Rare 75]
-- Go is almost always a hot dog (November 2026). [Rare 78]
-- Do not bold keywords (2025). [Rare 84]
-- To repair a good bullet, it can be enough to add the missing tools (2024 to 2026). [Rare 82]
-- Blockchain roles need "web3" (October 2026). [S4 Blockchain] Healthcare industry roles: HIPAA and HL7, the United States health privacy law and a health data standard (September 2025). [S4 Healthcare industry]
-
-**Titles**
-- When searching for jobs, also search related titles with the same duties, such as "talent acquisition" for recruiter (August 2024, 2025), and spell out "sales development representative" (May 2025). [Rare 96, Rare 97, Rare 98]
-- Too vague as targets: "remote", "customer service", "customer success", "Gen AI", "finance", "networking", "analyst" (2024 and 2025), "account manager", "manager", "marketing" (December 2025). [Rare 102]
-- Avoid "PM" and "senior manager" (December 2024). [Rare 103] Use "front end", not "web developer" (2025 and 2026). [Rare 104]
-- For a combined title, put the target role first, on one line (December 2024, November 2025). [Rare 107]
-- For pure front-end jobs a "full stack" title can hurt (October 2025). For full stack jobs "software engineer" is better than "front end" (August 2025). [Rare 111]
-- Consider changing a title that may cause bias (April 2026). [Rare 114]
-- Do not write "fractional" (July 2025). [Rare 121] Do not write "self-employed" unless targeting startups (October 2025). [Rare 122]
-- Contract role: title at the main company, with the contract company in parentheses (July 2025). [Rare 125] Group short contracts under one employer (March 2025). [Rare 126]
-- State part-time work honestly in the title (March and September 2026). [Rare 127] Do not merge full-time and part-time roles at one company (September 2025). [Rare 128]
-
-**Unclear in the notes**
-- "Azure DevOps": it may not be read as cloud (January 2026). Later advice is to write "Azure, DevOps" as two terms. Whether the product name alone is ever acceptable is not stated. [S5 Azure DevOps]
 
 ## Checklist
 

@@ -2,13 +2,15 @@
 
 This file covers the education lines, certifications, project entries, the internship resume, and the job search of students and new graduates.
 Read it when the person is a student, an intern or a recent graduate, or when you write or check the education, certification or project part of any resume.
-Source: chapter 07-education-certs-projects-interns of the notes library (a copy is in `full/07-education-certs-projects-interns.md`). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 07-education-certs-projects-interns of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
 
 Examples in this file were written for this guide to illustrate his rules. They are not quotations. All people, schools and employers in them are invented.
 
 Tags such as `[R12]` point to the rule in the source chapter. `[S2]`, `[S3]`, `[S4]` and `[S5]` point to its sections 2 (rare points), 3 (contradictions), 4 (role, level, country) and 5 (unclear).
 
 "Bob" is his name for the non-technical person who reads the resume first.
+
+Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
 
 ## Contents
 
@@ -139,49 +141,6 @@ Right:
 
 What changed: three lines became one. The degree comes first. The start date, the old graduation date, the low GPA, the bold type and the coursework are gone, because none of them helps the reader see "has the degree".
 
-### Said once or rarely: education [S2, S5]
-
-Honors, extras and grades
-- Funding, fellowships and honors go under education, two lines at most (December 2024, April 2026). Two or three honors are fine for internships (September 2025).
-- He personally does not care about the dean's list, but does care that the person just graduated (August 2026).
-- No separate honors line for a senior person who graduated years ago (July 2026).
-- Keep a mathematics minor (January 2025, January 2026). Mathematics can sometimes replace CS (August 2026).
-- List one GPA only; two are confusing (January 2026).
-- List a test score only if a non-expert understands it (June 2026).
-- Missing a posting's minimum grade probably means immediate rejection (August 2025).
-
-Special cases
-- Transfer student: put the BS with the expected transfer above the expected graduation (April 2026). After the transfer, list one school (July 2026).
-- Enrolled in two programs: list only the relevant CS degree (October 2025). With equivalent degrees, list the most relevant one (July 2026).
-- Two master's degrees: one school line plus one bullet each, without the bachelor's (February 2026).
-- A master's, a bachelor's and a certification line can stand together (September 2026).
-- With a CS degree and a master's, delete further education kept out of pride (March 2026).
-- Degree title unusual but equal to CS: the common equivalent may be written if the person can explain it in the interview (September 2026).
-- Leave off a religious degree unless the employer is religious (December 2024).
-- Veterans: say so near the top, in a short line or within education (January 2025).
-- Career change through a new program or CS degree: put it at the very top (November and December 2024). Make the type of an online or career-change program clear (May 2026).
-- Show where a trade was learned, such as an apprenticeship (January 2026), or where a self-taught person learned (April 2026).
-- Two otherwise identical versions are possible for customer service jobs: one with only high school, one with only the bachelor's (October 2024).
-- Spoken languages are a big plus near the top (said about moving to Japan) and extra languages can stay (May 2026).
-- A working person doing a master's is not a warning sign; doing a bachelor's would have been suspect (March 2026).
-
-Dates and status words
-- Do not combine "active" with "graduated" (October 2025), and do not write "status current" (November 2026).
-- If graduation came after the start of the job, the date confuses; write "Status - Graduated" (December 2026).
-- Leave the month off after a January graduation (September 2026; he gave no clear reason).
-- Long program: list only the expected year (October 2026).
-- Dates are not needed to prove how fast a program was finished (June 2025).
-- No date for high school (October 2025). In college, leave high school material out unless perhaps top 1% (December 2025). Incoming students may keep awards and high school coursework (August 2025).
-
-Odds and advice
-- A CS degree improves the ratio by about 25: where a weak CS graduate gets 1 interview in 75, a person without the degree gets 1 in 100 (April 2025).
-- Entry-level front end with a good resume: about 1 in 20 to 25; without a bachelor's about 1 in 40 (September 2025).
-- Enough experience offsets a missing degree (October 2026). A missing degree is a life circumstance, not a resume fault (October 2026).
-- An unrelated degree holds a data analyst back somewhat (September 2026).
-- Check the posting: without the required degree and years the person may not qualify (January 2025).
-- Do not extend a degree only to look for an internship (July 2026).
-- Someone who enjoys tech should get a CS degree (May 2026).
-
 ## 3. Certifications
 
 - **Place certifications by how much the job depends on them.** [R30, R33]
@@ -230,27 +189,6 @@ Right (project manager):
 > BS Business Administration, Norvale University, Status - Graduated
 
 Why: the job depends on the PMP, so it stands above the degree.
-
-### Said once or rarely: certifications [S2]
-
-Wording
-- Name the certification exactly as the posting does (November 2026). Put the acronym in parentheses (August 2026). Spell out acronyms with two meanings, such as GCP (April 2025). Write CPA with its full name and board (May 2026).
-- Say where the certification is from (April 2025). For a PMP, say when, how and from whom, so it can be checked (March 2025).
-- Give the date of a CPA earned in the last year (June 2026).
-- Put certifications with the same expiry year on one line (October 2025). Condense many into about two bullets (January 2026).
-- Two resume versions may differ only in certifications (July 2025).
-
-Value
-- Interns: certificates are probably acceptable because they show interest, depending on the company (August 2025).
-- Changing fields: put the relevant certificate at the very top (February 2025).
-- Skills that come only from certificates need projects as well (June 2025).
-- AWS Cloud Practitioner is better than nothing but will probably matter little (April 2026).
-- A Google certificate does not matter in the US beside a bachelor's (September 2026). A data analyst certificate counts for little against graduates with the degree (September 2026). boot.dev certificates do not matter for hiring (July 2026).
-- Remove PRINCE2 if no posting mentions it, but check the region (July 2026).
-- ISO knowledge is rare: be specific and put it at the top (March 2025).
-- For someone who holds a top secret clearance, that clearance is the strongest item on the page. List it, and any compliance certifications, at the top (May 2026).
-- Show the platforms the person is expert in, such as Google or Facebook (December 2024).
-- Private investigators may be covered by a colleague's license, so a posting that requires a personal one is harder to qualify for (July 2024).
 
 ## 4. Projects
 
@@ -323,37 +261,6 @@ Right (graduate applying for data analyst jobs):
 > - Cleaned the records with pandas, Excel and Git before each update, so that a wrong time in the source did not give riders a wrong answer.
 
 Why it works: two bullets are enough. The teamwork statement is absent because this is a full-time application.
-
-### Said once or rarely: projects [S2]
-
-Choosing
-- Relevance counts, not effort; leave irrelevant projects out (July and September 2025). Scattered projects and jobs can suggest job hopping (February 2026).
-- Condense many small projects into two or three substantial ones (September 2025); elsewhere three or four at most (October 2025).
-- The first project should show everything (February 2025). The strongest teamwork project can move up (June 2026).
-- Do not lead with a mobile project unless most applications are for mobile jobs (November 2026).
-- High school projects count like college ones (December 2026), but leave out the dates and the words "high school" (October 2026).
-- Do not build or claim a project that scores resumes for an applicant tracking system (ATS, the software that stores applications). He says such systems do not work that way (May 2026).
-- New projects may not be needed; show existing experience first (May 2026). Having only projects is possible but harder (January 2026).
-- Personal passions are welcome, but the job's skills come first (March 2025).
-
-Writing
-- Say whether the work was done alone or in a team (September 2024). Write "projects", not "self-led project" (April 2026).
-- Use "built", "created" or "designed", not "led" (December 2025).
-- Put the description in a bullet, not in a heading line (October 2024). Put an award inside a bullet (April 2026).
-- Work in progress is fine (January 2026). An app that will be finished within two weeks can be listed as running (May 2026).
-- Showing that projects were finished and deadlines beaten is good (September 2025). Taking something from nothing to a first version is strong (February 2026).
-- A memorable achievement can give the manager something to talk about (December 2024).
-- Do not make the experience look larger than it is (April 2025).
-- Do not use an unusual block layout (September 2025), and do not separate projects from experience with a skills section (December 2024).
-
-Other work as projects
-- Freelance work: put it under projects and do not say it was paid, because he sees a strong prejudice against freelancers (November 2026). In September 2026 he said that a person's own paid business goes under experience. He did not reconcile the two.
-- Short contracts can share a "Projects/Contracts" section (May 2025).
-- Running a Discord community can count if the content is related (April 2026).
-- Research group work is solid; add how the person took direction and criticism (August 2025).
-- Very technical or self-taught specialist work can go under a project (August and October 2025).
-- No job history: show school or home projects, organization and attendance (June 2025). Volunteer work also counts (June 2025).
-- Projects on LinkedIn do not matter to employers (September 2026).
 
 ## 5. The internship resume
 
@@ -469,39 +376,6 @@ Right (under Projects, never paid):
 
 What changed: no inflated title, and unpaid work is in the right section.
 
-### Said once or rarely: internships [S2]
-
-Content
-- Interns should also show handling several tasks at once (May and June 2025).
-- Troubleshooting or repair work for customers is very valuable (May 2025). A company-wide customer service award is worth more than a sales percentage (August 2025).
-- Do not claim revenue as an intern (November 2026).
-- Show criticism of the person's own code by other engineers, not only following a client's wishes (October 2026).
-- Languages: preferably Java or Python, or TypeScript/JavaScript/HTML/CSS; later also C++ and C#. Go only if it is all the person knows. Add SQL, APIs, cloud and AI (November and December 2026).
-- Put the main language in one of the first sentences; for front end, JavaScript, HTML and CSS in the first line (July 2025).
-- Front end alone needs one more item such as TypeScript, React or Node (October 2026).
-- Listing SQL is a large benefit that many omit (November 2025). Cloud and Agile are optional for a software intern (April 2026).
-- A teaching assistant entry must show that it was about software development (February 2025).
-- Do not let a general software resume be only about cryptocurrency (November 2025).
-- Interns should never expect the reader to infer anything (November 2024).
-
-Layout and editing
-- Important bullets go in the top half, and an internship resume has no more than one page (November 2024, January 2025). In August 2025 he said that page length itself is not the problem.
-- Cut repeated evidence: keep one, two at most (August 2025). A dense, wordy resume hides the qualifications (September 2025).
-- After an internship, keep the same style; do not rewrite bullets to impress (January and May 2026).
-- Several internships in a row on the same project can be combined; experienced people probably do not need internships listed (August 2026).
-- An internship before college is fine (February 2026).
-
-Choosing
-- A resume that reads like an experienced developer's may suit full-time jobs better (November 2024).
-- Internships at well-known companies are a gold standard (August 2025). The resume for very large tech companies is no different; the competition is harder (February 2026).
-- Internships should be paid, though not all are (March 2025).
-- IT support students can apply to regular help desk jobs, not only internships (January 2025).
-- A second-year student is too early for full-time jobs; contract work is possible (April 2026).
-- Data applicants without a master's should target internships, not full-time jobs (March 2026).
-- Embedded internships are probably harder to get than full-time embedded jobs (June 2026).
-- Treat a quant internship as a place to learn; the sought-after full-time job is the target after graduation (September 2026).
-- Being very young and advanced can hurt (October 2026). Sociable engineers with acceptable code get interviews ahead of brilliant ones without social skills (December 2026).
-
 ## 6. The first full-time resume after graduation
 
 - **Remove the statements about teamwork, taking direction and taking criticism.** [R5] Do not describe Agile or Git as teamwork; just say the work was done in an Agile environment using Git.
@@ -516,19 +390,6 @@ Before (internship version): "Corrected REST APIs, unit tests and Git changes af
 After (Java back end, full-time version of a similar internship): "Built booking services with Java, Spring Boot, REST APIs and MySQL in an Agile environment using Git, so that passengers could reserve a seat without calling the office."
 
 What changed: the criticism statement is gone, and the sentence now carries the core of one stack.
-
-### Said once or rarely: new graduates [S2]
-
-- About two years of experience is usually the point where a person is no longer a new graduate (January 2025).
-- New graduates and senior engineers need mostly the same qualifications; only the years differ (September 2025, April 2026).
-- Method: combine 10 to 15 good postings into one list of qualifications, then show each one under a job, internship or project (November 2025).
-- "Junior" need not be in the title of a first job (February 2025).
-- Open to many IT titles: pick about three or four and base the resume on them (May 2025).
-- Schools teach everything; companies want one stack (December 2024). Some managers do not mind which stack (September 2025).
-- Build a software foundation in one stack before moving to AI. AI startups he worked for rarely hire at entry level (May 2026).
-- Write "worked with", "presented with" or "performed", not "collaborate" (March 2026).
-- Cut irrelevant bullets, but not to make room for a summary (April 2026).
-- A plain resume with much white space works (August 2026).
 
 ## 7. The search for students and new graduates
 
@@ -553,22 +414,6 @@ What changed: the criticism statement is gone, and the sentence now carries the 
   - Moving from full-time back to an internship looks odd; make the reason clear, such as a move to another country.
   - A student's short full-time job before internships looks suspicious. Call it part-time or contract only if that is true, or cut it to one line.
   - Gaps do not matter for interns. For others only gaps over two years do (August 2026).
-
-### Said once or rarely: search, pay and market [S2]
-
-- Take any first job, even at a small company, keep applying, and stay about 1 to 1.5 years (October 2024, May 2025).
-- Do not target remote jobs first; they go to people with about 3 to 5 years (March and April 2025).
-- What matters is how many others have applied, not how many days the posting is old (August 2025).
-- Adding keywords for each application costs time and puts interns behind (June 2025).
-- For full-time jobs starting in summer 2026, he advised increasing applications around February (December 2025).
-- Hiring in the US rises slightly in September and almost stops in November and December (August 2026). It is closed from about mid-November to January 12; Canada may have one or two weeks more (December 2026).
-- New graduates have almost no power to negotiate pay (June 2026). Six figures is unlikely outside very expensive areas until after about two years (August 2026).
-- Outsourcing is a larger threat to new graduates than layoffs (January 2026). Being a new graduate is a disadvantage even in a popular field (December 2025).
-- A downturn is the best time to enter tech for those who get hired and stay (May 2026).
-- Do not overreact to one interviewer's opinion (October 2025).
-- A recruiter may have 15 minutes for about 40 resumes (August 2025). A resume can show minimum qualifications, not how good someone is (June 2026).
-- Being among the first 100 applicants with a PDF, DOC or DOCX file, not an image, is enough for the ATS (September 2026).
-- Some problems are not resume problems: still being a student, a boot camp with no experience, or no degree and no experience (October 2026).
 
 ## 8. Differences by role
 

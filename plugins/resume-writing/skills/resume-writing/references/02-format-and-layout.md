@@ -2,11 +2,13 @@
 
 This file covers how the resume looks, the order of its sections and entries, how long it is, and small writing conventions (dates, commas, acronyms, tense).
 Read it before you build a resume, and when you review the layout, order or length of an existing one.
-Source: chapter 02-format-length-order of the notes library (a copy is in `full/02-format-length-order.md`), plus direct observations of his template on screen (videos of 22 October 2025 and 19 March 2026). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 02-format-length-order of the notes library (in the complete edition of the skill, not in this one), plus direct observations of his template on screen (videos of 22 October 2025 and 19 March 2026). It reflects his position as of December 2026 unless a line says otherwise.
 
 Tags: `[02:R12]` is rule 12 of the chapter. `[02:2]`, `[02:3]`, `[02:4]` and `[02:5]` are its sections on rare points, changes, role differences and unclear notes. `[on-screen template]` is what the video frames show.
 
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
+
+Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
 
 ## Contents
 
@@ -18,9 +20,8 @@ Examples in this file were written for this guide to illustrate his rules. They 
 6. Length and quantity
 7. Line-level conventions
 8. Differences by role, seniority and country
-9. Said once or rarely
-10. Points the source leaves unclear
-11. Checklist
+9. Points the source leaves unclear
+10. Checklist
 
 ## 1. The template
 
@@ -332,63 +333,7 @@ Points already given above are not repeated.
 - Month and year without a day avoids confusion between US and UK date order (April 2025).
 - International applicants: for a recent graduate, put the master's right after the visa line (July 2025). Use clean formatting and be brief; do not squeeze everything in. Even a perfect resume gets about 1 in 30 (April 2026).
 
-## 9. Said once or rarely
-
-Weak support. Use these as hints, not rules. All `[02:2]` unless tagged otherwise.
-
-**Layout and template**
-- Use sample resumes to make the format clear (November 2024). When you copy a successful resume, copy its keywords and plain wording, not its bad formatting (November 2026).
-- Never use dot or bubble skill ratings (November 2024). Do not add company logos (December 2024).
-- Google Docs is fine; Overleaf is not great (December 2025). Switching to his template takes about 5 minutes (October 2025).
-- Design for desktop readers, not phones (September 2025). The format suits recruiters and hiring managers (October 2026).
-- Do not try to attract the recruiter with an unusual format (May 2026). He divides a resume into its formatting and its content (January 2026).
-- A "summary of qualifications" resume suits some cases; otherwise use the standard one (November 2024).
-- Indent the education lines slightly, with a bullet (July 2026).
-- No QR code, except perhaps at career fairs (November 2026).
-- A cut at a page break is fine; start important material higher (November 2026; the note is marked unclear).
-- Do not place a cover letter in front of the resume (January 2025).
-- In one review he estimated about 1 in 50 to 75 with his format, because bad formatting was hiding decent bullets (June 2026).
-- For people who write job postings: put duties and qualifications in bullets (August 2024).
-
-**What the reader looks at**
-- Recruiters give most attention to the longest, current position (January 2025), and usually look only at the first three roles (March 2026). They may never reach a long job below several short ones (November 2024).
-- A longer resume is fine for the hiring manager, but the recruiter sees only the top; satisfy both (July 2025).
-- He spends 5 to 8 minutes on a review, unlike a recruiter (December 2024). A recruiter may handle about 75 open positions (March 2026).
-- A weak first sentence may end the reading (September 2026). Percentages that need calculating distract the reader from other content (July 2025). Give the most important content more space than the rest (January 2026).
-
-**Top of the page**
-- Put the title before the company name (August 2025). Put the location at the top (June 2026).
-- Put a secret security clearance, even a pending one, at the top (October 2026). Put the most valuable qualification right after the degree (October 2026).
-- GitHub and LinkedIn together in the header are fine (August 2025).
-- No "about me" unless relocating (April 2026). A summary does not really work (February 2025). If there is one, give it no "Summary" heading (January 2026) and no "TLDR" label (October 2025).
-- Two highlights are enough, and they must be the strongest bullets (May 2025). Do not announce content and then repeat it (July 2025).
-
-**Education and entries**
-- Leave out a boot camp once you have a bachelor's (February 2025). Keep only relevant degrees (October 2025). With a computer science engineering degree, drop extra or school-level computing credentials (April 2026).
-- Do not put a skills section between work and projects (December 2024). Freelance work may have its own section below professional experience (May 2026).
-- If older work shows exactly what is needed, put it above projects; the dates will show that the gap was college (September 2025).
-- An older unrelated role may go if there is enough other experience (March 2026). Consider removing a non-internship job of 4 to 5 months unless it fits a niche (March 2025). A job of under a month does not need three large bullets (July 2026).
-- Having many jobs is acceptable when every one of them is described with the target title in mind (August 2025). A person with several disadvantages needs the key skills to be obvious in the first entry (June 2025).
-- Projects above an internship that was not directly software engineering is probably right (January 2026). Move the project with the best teamwork content higher (June 2026). Shorten less relevant jobs and show the role's focus early (July 2026).
-- Eagle Scout is fine, after experience (July 2025). `[02:R28]`
-
-**Order of bullets and words**
-- Move tutoring up; it shows that you can explain things simply (October 2025).
-- For software engineering, do not list data analysis first (December 2025).
-- The first bullet gives the overall duties; side tasks go lower (February 2026). For leadership, start with a bullet that demonstrates it; the word "led" is not proof (September 2025).
-- Put the role's defining word at the start of the first job; readers will not infer it from specialist terms (February 2026).
-- Start a sentence with the keyword and how it was used; finish with the reason or result (January 2026).
-- Skills that nearly every posting asks for, such as Word and Excel, belong in the first sentence (April 2026). For one resume, computer and scheduling use came second (April 2026).
-- For developers, Git, agile, RESTful APIs and CI/CD belong in the first two or three sentences (November 2025).
-- For software engineers, aim for about six keywords in the first sentence, and no fewer than four or five (September 2026).
-- Name the more important technology first: TypeScript comes before Angular (December 2025). Group them instead of chaining them through the sentence (October 2026).
-- Name the one tool you used, without "or" (December 2026). For Java, he wrote containerization with Docker and Kubernetes in parentheses (November 2026).
-
-**Wording, numbers and dates**
-- No adjectives, emotion or grand words such as "dynamic" (2025, 2026). Split an overloaded sentence (December 2025).
-- Write numbers as digits (May 2026). Write the full year, because "4/20" can look like a day (February 2026). Month names or numbers are both fine if consistent (September 2026).
-
-## 10. Points the source leaves unclear
+## 9. Points the source leaves unclear
 
 Do not turn these into rules. `[02:5]`
 

@@ -1,10 +1,12 @@
 # Header: contact line, location, relocation and work authorization
 
 This file covers everything above the education section: name, contact details, links, location, the line for people who are moving, citizenship or visa status, and languages. It also covers how a visa need or a foreign background changes the job search. Read it when you write or review a header, or when the person is moving, needs a visa, or lives or studied outside the United States (US).
-Source: chapter 03-header-location-visa of the notes library (a copy is in `full/03-header-location-visa.md`). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 03-header-location-visa of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations. The people, phone numbers and addresses are invented. Dates assume that the person applies in January 2027.
 
 **Limits.** He is a US recruiter, not a lawyer. His statements on immigration law, cost and tax are his impressions. Never invent or guess a person's status, expiry date or sponsorship need: ask. Send legal questions to an immigration lawyer.
+
+Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
 
 ## Contents
 
@@ -19,7 +21,6 @@ Examples in this file were written for this guide to illustrate his rules. They 
 - What to expect when a visa is needed
 - Working outside the US or applying from abroad
 - By role and country
-- Said once or rarely
 - Not clear in the notes
 - Checklist
 
@@ -314,60 +315,6 @@ Use headers 6 to 8 only when every statement is true for that person. If the who
   - Lithuania: 1 in 50 is worse than in the US (October 2026).
 - **Resume language abroad:** he guessed, unsure, that people should keep versions in both languages and match the posting (May 2026). [4 Resume language abroad]
 - **Remote-only search:** 1 in 20 (September 2026), a figure he also gives for career gaps of 2 to 3 years or more. Earlier: 1 in 30 (April 2026); 1 in 40 to 1 in 100 for remote and international applicants together (March 2026); in June 2025 he added 25 to his usual 1 in 50. [3 Remote-only ratio]
-
-## Said once or rarely
-
-**Header and contact** [2 Header and contact]
-- Put PMP (Project Management Professional) after the name where the industry values it (December 2024).
-- Engineers: make the engineer type and main language clear at the top (December 2024).
-- A QR code does no harm, but he doubts it is needed (December 2024).
-- Put many links inside a portfolio, not on the resume (February 2025). List GitHub once, not per project (December 2025).
-- Keep LinkedIn, Stack Overflow and GitHub links; remove LinkedIn recommendations and skill radars (June 2025).
-- Change the LinkedIn address to the person's name so that it is short (May 2026).
-- Never include a full social security number (May 2025) or marital status in the US (October and December 2025).
-- Never include contact details of references; give a separate sheet when asked (May and October 2025).
-- Do not state nationality for US applications (December 2025). This does not fit his steady advice, before and after that date, to write "US citizen" when true [R3], which you should follow, or an August 2026 example that names Canadian citizenship in a moving line.
-- A nickname is acceptable, because studies show prejudice based on names (August 2025).
-- The only numbers a resume needs are the phone number, the graduation date if included, and employment dates (September 2026). Always include employment dates (March and August 2026).
-- A new graduate may give only the graduation year (February 2025).
-- Education takes at most two lines, or three in another video (both November 2024). Certificates take at most three, realistically one (March 2025).
-- Keep normal spacing between sections (October 2026).
-- After correct contact details, his top rule is that anything not on the resume does not exist (August 2025). Keywords are the most important thing besides contact details (June 2025). A resume for one job title is his rule two or three (January 2026).
-- Follow the application instructions exactly, or the application stops (October 2025).
-
-**Location and moving** [2 Location and relocation]
-- Near Los Angeles, consider the exact city, not "Greater Los Angeles", because commutes differ (February 2025).
-- Leaving out location to protect privacy is fine (July 2025). His later rule [R9] is to always show it.
-- Apply inside the home state first; others do much worse even if they pay for the move (May 2025). Living too far away can disqualify a person (June 2025).
-- Relocation alone can lower the ratio: he thought one 1 in 75 would have been 1 in 50 without it (March 2026).
-- Write "moving", not "relocating", and do not write "planning" (March 2026).
-- Do not say that the move depends on an offer (August 2025).
-- Returning from abroad: give the date briefly at the top without a "profile" heading (July and November 2025).
-- The moving line is the only part to change for each job (June 2026).
-- If one company receives resumes with different moving lines, it probably will not notice, and usually looks only at the first (November 2026).
-- Do not expect a relocation package (July 2026).
-- Do not write "eligible for remote" (November 2026). There is no need to justify wanting remote work, though it lowers the chances (June 2025).
-- Entry-level people are unlikely to get remote jobs, which go to people with five or more years at lower pay (January 2026).
-- A person working remotely from abroad who wants a US salary should probably list the one US location on their W2 (US wage form) and ask an accountant (March 2025).
-- US hiring stops from about 16 November to about 12 January (December 2026). This is harder still for international students (November 2025).
-
-**Visa and international** [2 Visa and international]
-- Ask people who have been through sponsorship (March 2025), and check whether the company can sponsor (September 2025).
-- "Visa support" in a posting means, 9 times in 10, a transfer for someone who already has the visa (November 2025).
-- Employer cost of an H-1B: about 10K extra (August and September 2025); about $7,500 before the recent changes (February 2026). It also has a fairly high required minimum salary (January 2025).
-- If the $100k H-1B fee does not apply to the person, say so, even in a short top summary (January 2026). This is older than the July 2026 rule to write nothing [R6]; he did not reconcile the two in the notes.
-- Older notes on OPT wording: if F-1 is written, add OPT (September 2025); saying no sponsorship is needed for three years probably means no H-1B from that employer, but gets the person further (March 2026). The rule to write nothing replaced these.
-- Explain what CPT means for the employer (October 2025), and explain J1 sponsorship (December 2024).
-- Give work authorization as a number of years and an end date, because managers want people to stay (January 2026).
-- Put a visa note at the very top or the very bottom, typically not both (August 2025). One TN case had it between education and experience (November 2025).
-- Some routes can take up to 10 years; TN is easy for Canadians (July 2026).
-- An OPT holder whose employer sponsors should probably stay there (October 2025).
-- OPT jobs expect graduation to be finished or very near (November 2026).
-- A required security clearance excludes people who cannot get one, so do not apply (July 2025). A visa may hurt in US security jobs (August 2025).
-- A visa need is harder still in human resources and recruiting jobs (January 2026).
-- Internationals need clean formatting (April 2026) and cannot rely on one or two relevant lines (February 2026).
-- Internationals in the US are often paid the minimum and worked hard; growth may come only after further visa or green card steps (September 2026).
-- Founders should list themselves by role, for example Product Manager, or put the company under projects (April 2026). A company the person owns is usually a warning sign, less so in UI/UX (user interface and user experience design) and art (January 2025).
 
 ## Not clear in the notes
 

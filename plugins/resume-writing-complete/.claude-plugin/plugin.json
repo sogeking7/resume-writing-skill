@@ -1,0 +1,13 @@
+{
+  "name": "resume-writing-complete",
+  "displayName": "Resume Writing (complete edition)",
+  "description": "The complete edition of the resume-writing skill: everything in the compact plugin plus the full topic chapters, the history of every role list, a glossary and two casebooks. Built from unofficial notes on all 801 public videos of the Headless Headhunter YouTube channel (June 2024 to December 2026). Not affiliated with the channel.",
+  "author": {
+    "name": "sogeking7",
+    "url": "https://github.com/sogeking7"
+  },
+  "homepage": "https://github.com/sogeking7/resume-writing-skill",
+  "repository": "https://github.com/sogeking7/resume-writing-skill",
+  "license": "MIT",
+  "keywords": ["resume", "cv", "job-search", "recruiting", "career"]
+}

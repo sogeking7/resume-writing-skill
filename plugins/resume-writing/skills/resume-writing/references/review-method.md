@@ -2,7 +2,7 @@
 
 Read this file before you review, grade, score or "roast" a resume. It describes how he runs a review on the channel, what he looks for in the first read, what he grades down, and how to report the result.
 
-Sources: the casebook of his reviews from 17 August to 25 December 2026 (`more/casebook-2026-aug-oct.md`, `more/casebook-2026-oct-dec.md`, sections 3 and 4), the numbers chapter (`full/12-numbers.md`, groups 1.1 to 1.3, 1.13, 1.14, 1.17 to 1.19 and 1.47) and the rare points on his reviews in `full/01-mindset-and-hiring-process.md`. It reflects his position as of December 2026. Where a step was arranged for this guide and is not his, the text says so.
+Sources: the casebook of his reviews from 17 August to 25 December 2026, the numbers chapter, and the rare points on his reviews in the chapter on mindset and the hiring process. These are in the complete edition of the skill, not in this one. It reflects his position as of December 2026. Where a step was arranged for this guide and is not his, the text says so.
 
 ## Contents
 
@@ -84,7 +84,7 @@ A ratio is the number of applications per first interview. A lower number is bet
 | 100 | D minus | November 2026 |
 | 150 or more | Terrible; redo the resume | November 2026 |
 
-- Other groups have other yardsticks (remote only, visa sponsorship, interns, new graduates, other countries). Use `09-job-search-strategy.md`, parts 2 to 4, and `17-numbers-cheat-sheet.md`.
+- Other groups have other yardsticks (remote only, visa sponsorship, interns, new graduates, other countries). Use `09-job-search-strategy.md`, parts 2 to 4.
 - A ratio means something only after enough applications. His latest figure is 200 to 300 applications (November 2026), or 50 a week for two weeks (October 2026). He does not count November and December.
 - Some weak results are not caused by the resume: no degree (October 2026), an unexplained visa status (November 2026), not being able to start within about 3 months (October 2026), applying late, applying only to remote jobs.
 
@@ -168,4 +168,4 @@ Job search
 
 ## 9. Tone
 
-He is blunt on stream and uses his own slang for passing or rejecting a resume (`more/glossary.md`). Do not copy the manner. Be direct about what would get the resume rejected and why, and respectful of the person. If the person asks for a "roast", you can be more pointed about the resume, never about the person.
+He is blunt on stream and uses his own slang for passing or rejecting a resume. Do not copy the manner. Be direct about what would get the resume rejected and why, and respectful of the person. If the person asks for a "roast", you can be more pointed about the resume, never about the person.

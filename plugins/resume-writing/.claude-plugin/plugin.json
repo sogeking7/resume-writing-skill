@@ -1,11 +1,17 @@
 {
   "name": "resume-writing",
-  "description": "Write, rewrite and review resumes with the method of the recruiter behind the Headless Headhunter YouTube channel. Built from unofficial notes on all 801 of the channel's public videos (June 2024 to December 2026).",
+  "displayName": "Resume Writing",
+  "version": "1.0.0",
+  "description": "Write, rewrite and review resumes with one US recruiter's method. Built from unofficial notes on all 801 public videos of the Headless Headhunter YouTube channel (June 2024 to December 2026). Not affiliated with the channel.",
   "author": {
     "name": "sogeking7",
     "url": "https://github.com/sogeking7"
   },
   "homepage": "https://github.com/sogeking7/resume-writing-skill",
   "repository": "https://github.com/sogeking7/resume-writing-skill",
-  "keywords": ["resume", "cv", "job-search", "recruiting", "career"]
+  "license": "MIT",
+  "keywords": ["resume", "cv", "job-search", "recruiting", "career"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/sogeking7/resume-writing-skill#readme",
+  "supportUrl": "https://github.com/sogeking7/resume-writing-skill/issues"
 }

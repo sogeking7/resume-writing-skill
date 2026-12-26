@@ -1,7 +1,7 @@
 # Writing the bullets: qualifications, the reason it mattered, numbers and wording
 
 This file covers the bullets under jobs, internships and projects: how to build one, how many to write, which words and numbers to use. Read it whenever you write, rewrite or review a bullet.
-Source: chapter 05-experience-bullets-impact-metrics of the notes library (a copy is in `full/05-experience-bullets-impact-metrics.md`). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 05-experience-bullets-impact-metrics of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations. The facts in them are invented: never put an example's fact or number on a real resume.
 
 **Tags:** `[R12]` is rule 12 of the chapter. `[2 Numbers]`, `[3 User counts]` and `[4 Sales]` point to its sections on rare points, changes over time and role differences.
@@ -11,6 +11,8 @@ Examples in this file were written for this guide to illustrate his rules. They 
 - **The why:** the last part of a qualification, the effect of the work on the company.
 - **Bob:** his name for the reader: a recruiter or hiring manager who is not technical and has about 20 seconds.
 - **Stack:** the set of languages and tools used to build something.
+
+Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
 
 ## Contents
 
@@ -106,22 +108,6 @@ Weak reasons, and what the questions lead to (only the end of the bullet is show
   - Conditions: it must be true. The name of an internal award means nothing without an explanation.
   - Later limits: most support is from 2024 and 2025. In 2026 he says not to add star ratings to a finished sentence and to leave out awards used as boasts.
 
-**Said once or rarely** `[2 The why]`
-- Give one good reason per bullet; two weaken each other (July and November 2026).
-- "Allowed me to meet all deadlines" is better than "under strict deadlines" (April 2026). Show that deadlines were met, not that they were managed (June 2026).
-- These are not reasons: replacing a legacy system (September 2026), the team avoiding overtime (December 2026), aligning project goals (April 2026), explaining something to managers (November 2026).
-- Code review or giving feedback is the keyword, not the reason (September and November 2026).
-- "For our clients" was once enough as a reason (June 2026).
-- "Restored functionality and satisfied users" does not work as a reason; state the customer service directly (May 2026).
-- A useful pattern: what the tool lets a team do without doing it by hand (July 2026). Name who received the work and what it let them do (November 2026).
-- Give an outcome, such as more patent applications, not a count of filings (April 2026).
-- Connect the reason to the goal of the role, for example keeping customers and not only starting them (August 2025).
-- A business reason can include making the boss look good (April 2026).
-- Show that you belonged to a team that succeeds; the single win counts for less (February 2026). If you managed something, show that it succeeded before you think about numbers (February 2026).
-- State the reason; do not hint at it (April 2026).
-- Show how the work is relevant to the company being applied to (November and December 2026).
-- Show the benefit to the business, not only to the client (January 2025).
-
 ## 3. Keywords: which, where and how many
 
 - **Use 3 to 6 keywords in every bullet.** `[R16]` The count is per bullet, not per job. Three bullets should carry about nine.
@@ -154,21 +140,6 @@ Weak reasons, and what the questions lead to (only the end of the bullet is show
   - Exceptions: "maybe twice" (October 2025); returning to a skill (September 2025); a bullet that makes no sense without the word (February 2026); cloud platforms in several places (December 2025). Microsoft Office needs showing only once on the whole resume (October 2025).
   - Earlier: repeat the main language in two or three bullets (December 2024 to January 2025).
 
-**Said once or rarely** `[2 Content to include]` `[2 Wording]` `[2 Structure of an entry]`
-- Cover all the requirements across the bullets (November 2026). Basics that everyone can do should appear three times (September 2026).
-- Name the category of a technology, for example artificial intelligence (AI) and not only NumPy (December 2024).
-- Begin an AI bullet with what was built, for example "multi-agent LLM" (LLM: large language model) (November 2026). Name what AI pipelines were built with, for example LangChain or LangGraph (February 2026). Write "agents" rather than "RL" (reinforcement learning) (May 2026).
-- Name the specific cloud platform (September 2025). Match the keyword order to the job title, for example AWS first for a cloud engineer (February 2026).
-- Say what a tool such as Jenkins was for, and with which language (September 2025). Knowing a tool's purpose helps the reader understand the other bullets (September 2026).
-- Say what was done with Excel, for example pivot tables (January 2025).
-- Give a niche tool or favourite project one or two bullets at most (January 2025).
-- List only technologies actually used; not every listed language is needed (March 2026).
-- Using the technology is the qualification, not the cost it saved (March 2026).
-- Adding the tools to acceptable bullets is enough to raise the interview rate (February 2025). One plain "created, using, to" sentence can get interviews (November and December 2025).
-- Do not try to look broad; he reads it as a sign that the required skills are missing (July 2026).
-- Put agile in an experience sentence higher up (November 2025), or fold it into another sentence (February 2026). Mention architecture once (April 2026).
-- Several languages are a strong asset (July 2025); the notes do not say whether spoken or programming languages.
-
 ## 4. The first bullet, and the order of bullets
 
 - **Make the first bullet a one-sentence overview of what the person did or built, with the core keywords and the best reason.** `[R20]` A person outside the field should be able to name the job even if the title were hidden.
@@ -197,15 +168,6 @@ First-bullet example:
 - **Put the most important bullet first and extra credit last.** `[R21]` Order by what the employer cares about. Side duties, such as training co-workers, go at the bottom. The first job or two must hold what the role needs.
   - Why: recruiters may stop early or lose attention.
   - Exceptions: a product manager's boast goes second or third (December 2024). Evidence of teamwork and of accepting criticism matters but need not come first (July 2026).
-
-**Said once or rarely** `[2 Structure of an entry]` `[2 Wording]` `[2 Content to include]`
-- Do not start a bullet with something other than the primary language (September 2026).
-- Keep the keywords together; do not separate them with long descriptions (October 2026).
-- Move bullets that show communication, such as training or tutoring, higher (November 2024, October 2025). This conflicts with putting training last; the core rule above has far more support.
-- Put a bullet that other employers do not ask for near the bottom (February 2025).
-- Vary the themes of the bullets (February 2026). Give each bullet one idea (August 2025).
-- The key content should be readable in the top half of page one (October 2025, October 2026).
-- Older bullet types (October 2024): a summary, bullets for expected basic tools, and skill bullets. Contractors and consultants add a last bullet that lists client companies.
 
 ## 5. How many bullets, and how long
 
@@ -244,20 +206,6 @@ First-bullet example:
   - Exceptions: education (a year or nothing), certificates, and 15 years in the same job. Projects are flexible in 2026. Earlier (2025): projects needed a month too.
 
 - **Make overlapping jobs clear.** `[R42]` Do not show two jobs at the same time unless one is clearly part-time; write "part-time". Why: overlaps confuse the reader. (About four items, April 2025 to August 2026.)
-
-**Said once or rarely** `[2 Jobs, dates and flags]` `[2 Structure of an entry]`
-- Leave out a job held for only about two months; include it after 3 to 4 months in most cases. Interns are excepted (August 2025). Consider removing a non-internship job of 4 to 5 months unless it fits a niche (March 2025).
-- Leave out jobs that used none of the relevant skills (July 2025). For a long job, choose the relevant work and do not try to list all of it (October 2026).
-- Condense a less relevant top job so that the reader reaches the better one below (March and December 2025). A long relevant job may take 4 to 5 bullets while recent ones take 2 to 3 (July 2025).
-- Bundle several short contracts into one entry (December 2024), and similar part-time teaching jobs too (June 2025). Do not merge full-time and part-time work at one company, because all of it will look part-time (September 2025).
-- Consultants: say that you completed multiple projects and list them, instead of "project one, project two" (August 2026).
-- Merge separate sub-sections about apps into one statement (May 2025).
-- Do not show a project under work history without making that clear (March 2025).
-- Owning your own company can worry managers, and beside another job it suggests part-time work (August 2025). A funded startup you founded can impress if people understand it (January 2026). For a failed startup, write what you did, not that it failed (May 2026).
-- Freelance work is usually not worth including unless it was for a big brand (November 2026).
-- Do not leave a confusing situation unexplained, such as a manager applying for an internship (March 2025).
-- Fix the bullets before worrying about employment gaps (May 2025).
-- A career changer's large claims look false without detail (March 2025).
 
 ## 6. Numbers
 
@@ -300,22 +248,6 @@ First-bullet example:
 
 - **Never give a number that can look small, odd or impossible to judge.** `[R5]` Examples: small savings, small revenue, tickets per week, request volumes, test scores, service levels, amounts in an unfamiliar currency.
   - Why: the figure may be nothing to a large company. Too low looks unable; too high looks overqualified.
-
-**Said once or rarely** `[2 Numbers]`
-- Do not use a wide range (August 2025). Give a single figure and not a range (June 2026).
-- "Double digit growth" misleads (February 2025). A rank such as "top five" is easy to understand (April 2025).
-- Recruiters do not understand code coverage (January 2025). Do not invent percentages (January 2025).
-- Do not mention a very short build time (November 2025). "Contributed 10%" can look like a small share (June 2026).
-- Write "multiple" dashboards, not "10 plus" (September 2025); "third-party services", not how many (July 2026); "meeting all deadlines", not 100% (September 2025).
-- If citing less customer feedback, say that it was negative feedback (November 2024).
-- A metric is useful only when tied to a tool used or a listed qualification (February and May 2025).
-- Give the actual team size and not "small" (July 2026). A supervision bullet should give the number of teams (May 2026). Both apply to leadership.
-- Do not open a bullet with the number (May 2025). Put a count, such as students taught, at the end (November 2025). Do not add "substantial" to a number (December 2024).
-- Daily request volume was once acceptable, but doubtful if only part was built by the person (August 2026). "Scale" claims and data volumes are not trusted (April 2026).
-- KPIs (key performance indicators) are rare in data analyst postings; business analysts are sometimes asked for them (April 2026).
-- "50 plus stakeholders" was fine (September 2025); the general ban came later.
-- A program manager may state the budget, but not a weak revenue figure (November 2026).
-- He says that people who insist on metrics are misinformed or want views (June and December 2026), and that being asked for quantitative data is a bad sign (December 2026).
 
 ## 7. Wording, and the words he rejects
 
@@ -381,30 +313,6 @@ First-bullet example:
 
 - **Spell out an abbreviation the reader may not know, once, with the short form in parentheses.** `[R29]` Then use the short form. Why: the same letters mean different things in different industries. (About four items, September 2025 to February 2026.)
 
-**Said once or rarely** `[2 Wording]` `[2 Content to include]` `[2 Process]`
-- Do not write "where I used", "as the sole engineer" (December 2026) or "worked on various projects" (June 2026). "Worked on" is rejected (April 2026) but fine for interns (November 2026) `[3 Worked on]`.
-- Say what was built, not "architected a full stack" (March 2026).
-- Claim "0 to 1" (from idea to release) only if present for all of it (July 2026) and for the whole system (November 2026). Help from others is fine (December 2026).
-- Write "government agency" when the name of an office would confuse (August 2026).
-- Drop level words such as "advanced" (June 2025). Do not overstate the role: a research assistant did not "direct" (October 2024). An intern should not exaggerate (February 2025). Vague claims look like inflated experience (August 2026).
-- "Selected" or "picked" means nothing without substance (February 2025). Do not call yourself a "bridge" (January 2025).
-- Write what you did, not what sounds like advice to others (September 2025). Avoid phrases that can be read negatively (September 2025). Do not insult the company when describing a problem (September 2025).
-- Do not repeat a point in other words (November 2024, June 2025).
-- Use the words of job descriptions: "analyze" appears; "collect, clean and analyze" rarely or never (November 2024). Prefer general terms, such as "conducted research" or "A/B testing", to dense detail (September 2025).
-- Write results as achieved, not intended (November 2025). An older item preferred ending with a purpose, "to ..." (December 2024).
-- A resume need not tell a story (April 2026). Managers are told to tell the story of the problem and the outcome (part 9); the notes do not connect the two.
-- Name who the person reported to; working with a chief executive or technology chief is worth showing (November 2024, January 2025). Working closely with founders shows that you take direction (November 2025).
-- Show work with decision makers even if the field describes it differently (July 2024). Statements about stakeholders mostly belong to internships (August 2026).
-- Reword a task from another field as following directions, meeting deadlines and multitasking (October 2024).
-- Say which part of the product you worked on (July 2025). Explain why a publication or piece of work matters (May 2025).
-- Coaching or tutoring: show how others succeeded, such as better grades (December 2024, June 2025). Mentoring: who, how, what and the result (December 2025). Teaching: name the concepts (April 2026). Lab work: name the lab type, equipment and tests (April to December 2026).
-- Write what you did, not achievements (August 2026). A real boast can work without numbers; if there is none, just say what was done (October 2025).
-- Do not claim to learn fast (May 2025). Show the value of hiring you now and that you can start soon (November 2026).
-- Bullets matter more than the title, though the same title is very useful (February and December 2025). How work is described matters more than the work (September and November 2026). Describing it simply is itself a qualification (February 2026).
-- LinkedIn bullets also need the what, the how and the non-technical why (June 2026).
-- Test: a 12-year-old should find the requirements in 15 seconds (June and July 2025).
-- Recruiters cannot tell AI text, but they can tell bad text, and AI writes bad resumes (August 2025).
-
 ## 8. Layout of the bullets
 
 - **Use flat, plain bullets.** `[R30]` No sub-bullets, no bold, no label with a colon at the start ("Advanced SQL:"). No loose line above or below the bullets, and no list of tools at the bottom. An award goes inside a bullet.
@@ -413,14 +321,6 @@ First-bullet example:
 
 - **A main skill may be followed by its tool in parentheses.** `[3 Tools in brackets]` For example "Python (pytest)". This is his latest statement (one item, August 2026).
   - Earlier: allowed for details or the cloud provider (April and September 2025); no technologies in parentheses (December 2025); none in the first front-end bullet (May 2026).
-
-**Said once or rarely** `[2 Structure of an entry]` `[2 Typography and mechanics]`
-- Use commas, not slashes or small separators (August 2025). Leave space between bullets (April 2025). Use a readable font size (October 2025).
-- Do not describe the company in a bullet or under its name (January, February and October 2025).
-- No "key achievements" section for an individual contributor (March 2025). A metric in a summary is odd (December 2024). Keep summaries and similar blocks to three lines (December 2024).
-- A September 2024 item describes an entry as bold title, company, state, dates, then a summary sentence. It is old; do not use it to add bold. The same item says that one simple structure works at all levels.
-- People who stopped using numbers and bold began to get interviews (September 2026).
-- High-level directors or people with a scattered history need a different type of resume; his format serves the other 99% (July 2025).
 
 ## 9. Rules by role and seniority
 
@@ -476,14 +376,6 @@ First-bullet example:
 | Doctorate holder, scientist | Avoid extremely technical detail (December 2025) | `[4 PhDs and scientists]` |
 
 - **Applying in the United States with experience from abroad:** he observes that it typically does not count, or only sometimes, and says this is unfair (March and April 2025) `[4 Country]`. The 2026 notes contain no rules for single countries.
-
-**Said once or rarely** `[2 Interns and new graduates]` `[2 Content to include]`
-- Include a current internship even if it is short (April 2025), and keep a weaker one, maybe as one line (May 2025).
-- Demos that collected feedback are a very good sign (November 2026), but add technical detail too (June 2026).
-- Interns say they worked with the team, not that they led it (July 2026). Do not rewrite an internship to impress (January 2026); show basic skills (March 2026).
-- Internships may sit under "work history" if the title says intern (September 2026).
-- An intern's company-wide recognition for service matters more than a sales percentage (August 2025).
-- With no job history, show school or home projects, organisation and attendance (June 2025). With no full-time work, show teamwork (October 2026).
 
 ## 10. Before and after pairs
 

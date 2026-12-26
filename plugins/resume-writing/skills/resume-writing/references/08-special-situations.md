@@ -1,10 +1,12 @@
 # Special situations: gaps, short jobs, career change, seniority, contract work, applicants outside the United States and others
 
 This file says what to change when a person's history does not fit the standard case: time out of work, short jobs, contracts, own business, a change of field, a leadership level, or a missing degree. Read it after you know the person's target job title and work history, and go straight to the part that fits. More than one part can apply.
-Source: chapter 08-special-situations of the notes library (a copy is in `full/08-special-situations.md`). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 08-special-situations of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
 Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`, `[S3 ...]`, `[S4 ...]` and `[S5 ...]` point to its sections 2 (rare points), 3 (changes over time), 4 (differences by role) and 5 (unclear).
+
+Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
 
 ## Contents
 
@@ -69,12 +71,6 @@ Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`
   - Earlier: He said 10 years (March 2025 and June 2026).
   - Support for this rule is small (about 3 notes).
 
-### Said once or rarely
-
-- Do not put dates on projects. They can be read as short jobs (June 2025). `[S2 Short jobs]`
-- Recruiters usually look only at the first three roles, so a long stay further down helps little (March 2026). `[S2 Short jobs]`
-- When someone says they are discriminated against because of age, the cause is often many years of irrelevant experience on the resume. He also says that age discrimination does exist (January 2026). `[S2 Senior and leadership]`
-
 ## 2. Employment gaps
 
 ### Gap under two years
@@ -100,24 +96,6 @@ Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`
   - Why: Hiding makes it worse.
   - Exceptions: Real work done during a layoff can go under "Projects".
 
-### Said once or rarely
-
-- After a long gap, add a very short summary saying that you want to return to the field, add projects, or apply for entry-level roles and work up (December 2024). `[S2 Gaps]`
-- After a long gap, consider a slightly lower role, for example project coordinator, to build up again (January 2026). `[S2 Gaps]`
-- Someone about 3 years out of software, after one year at a large technology company, should probably apply for entry-level roles (September 2026). `[S2 Gaps]`
-- About a year since you last used a skill is not good, but it does not end your chances. Two years starts to be a problem (May 2026). `[S2 Gaps]`
-- Health or family leave: use one sentence saying that it is resolved and that you can work full time (May and June 2026). `[S2 Gaps, S3 Naming a break]` The later advice (August 2026) is to say nothing when the gap is under two years, so offer this line only for longer gaps.
-  - Example: `Family medical leave is finished, available for full-time work now.`
-- A parent returning to work can say plainly that they are moving to full-time work because the child is old enough. Write "stay-at-home mom", not "household manager" (April 2025). `[S2 Gaps]`
-- He does not judge a family break himself, but says that recruiters have to treat it as a gap (January 2026). `[S2 Gaps]`
-- Going back to school explains a gap well. Writing "Status - Graduated" makes the degree look recent (June 2026). `[S2 Gaps]`
-- With a gap of five years: remove the old internship, write "Status - Graduated" and show projects, so that you look newly graduated. He notes a small background-check risk (October 2026). Tell the person about that risk. `[S2 Gaps]`
-- If a graduation date worries you, write the status as completed (March 2025). `[S2 Gaps]`
-- If an older job shows exactly what the target needs, do not hide it. Use the dates to show that the gap was college (September 2025). `[S2 Gaps]`
-- Being laid off is different from being fired. It implies that it was not your fault (August 2025). `[S2 Gaps]`
-- If qualifications are missing, the gap is not the reason for the rejections. Fix the bullets first (May 2025, March 2026). `[S2 Gaps]`
-- Expect a question about the gap and give a normal answer (August 2026). `[S2 Gaps]`
-
 ## 3. Short jobs and job hopping
 
 - **Remove any job of about three months or less that was not an internship.** `[R4, S3 Minimum job length]` Accept the gap. A job of about five months can stay (October 2026).
@@ -141,17 +119,6 @@ Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`
   - Right: `Lab Assistant (part-time, during college), City Hospital, Tucson, AZ`
   - What changed: The reader now knows why the job was short and why it overlaps with study.
 
-### Said once or rarely
-
-- If a job was short because the company was acquired, say so (September 2026). `[S2 Short jobs, R12]`
-- If you have several 3-month jobs, keep only the longest and expand it (October 2026). `[S2 Short jobs]`
-- A job of about 4 months gets three bullets at most (July 2026). A job of about a year and a half gets three to four, not 12 (September 2026). `[S2 Short jobs]`
-- Leaving soon after you started is a fairly strong yellow flag. Do not show that you are leaving a brand-new job: leave it off or explain it (October 2025, April and August 2026). `[S2 Short jobs]`
-- If the job turned out to be different from what you were promised, say honestly that the role had been described differently. Do not criticise the company (October 2025). `[S2 Short jobs]`
-- Going from a full-time role back to an internship looks odd (April 2025). `[S2 Short jobs]`
-- A student's short full-time job before internship applications looks suspicious. Present it as part-time or contract if that is possible, or cut it to one line (October 2026). For an intern, an ordinary job of only about 3 months can hurt, so leave it off (December 2025). `[S2 Short jobs]`
-- Informal work counts if you were paid. It matters whether you are still doing it (September 2025). `[S2 Short jobs]`
-
 ## 4. Contract and freelance work
 
 - **If there is a pattern of short contracts, remove most of them, keep one, and show a simple history. Do not label them as contracts.** `[S3 Labelling contracts]` (August 2026)
@@ -170,13 +137,6 @@ Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`
   - Wrong: four separate job entries of three to five months each, all through the same staffing agency.
   - Right: `Network Technician, <name of staffing agency>, Denver, CO`, with one date range from the first contract to the last, and up to three bullets.
   - What changed: Four short jobs became one stay with the employer that really paid you.
-
-### Said once or rarely
-
-- Freelancing is weaker as work history and can look like short-term hopping (January 2026). Delete freelance work that overlaps a job, unless you apply for matching roles (November 2025). `[S2 Short jobs]`
-- Do not write "fractional". Write contract or temporary, or only the title, without explaining the arrangement (July 2025). `[S2 Senior and leadership]`
-- Freelance work can go under the name of your business if the business is not named after you (April 2026). For a business that carries your name: Not covered in the videos. `[S5]`
-- He would delete one designer's 9-month contract, but gave no reason (August 2026). Do not treat this as a cutoff. `[S5]`
 
 ## 5. Own business
 
@@ -198,12 +158,6 @@ Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`
   - Wrong (target: accounting assistant): five bullets about menus, ovens and food deliveries.
   - Right: `Prepared meals with a hospital kitchen team, following the head chef's daily plan, so that patients were fed on time.`
   - What changed: One plain line shows a stable job, teamwork and taking direction. It has no target keywords because the job is there only for the length of stay.
-
-### Said once or rarely
-
-- Do not describe unrelated work in corporate language. Say plainly what you did, or it reads as an attempt to fool the reader (August 2026). `[S2 Career change]`
-- Do not hide a service job such as shift manager. It shows teamwork and customer service (June 2026). `[S2 Career change]`
-- An older unrelated role, for example assistant manager, may be removed if you have enough other experience (March 2026). `[S2 Short jobs]`
 
 ## 7. Career change
 
@@ -228,37 +182,6 @@ Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`
   - Exceptions: Work experience normally beats projects. If older real experience is exactly what the role needs, it goes above the projects. Skills belong in a project, internship or job, not in a summary or a skills section.
   - Example of the order (nurse with a web development certificate, target: web developer, no paid development work): header; one transition line; "Education & Certificates"; "Projects" with full bullets; "Work History" with the nursing job in one line.
 
-### Said once or rarely
-
-The top line:
-- Start it with the target field, then the background, for example military service or a security clearance (July 2025). Leave the unrelated military trade out of the line (July 2025). `[S2 Career change]`
-- When you return to an earlier field, the line should state your prior experience there (September 2025). `[S2 Career change]`
-- A line may also explain a job outside your intended path, depending on the wording (August 2025). `[S2 Career change]`
-- A computer science (CS) graduate who applies for administrative work needs a quick line with the reason, because a CS degree is a red flag there. Psychology or finance would be fine (December 2026). `[S2 Career change]`
-
-Education:
-- A finished CS degree goes at the very top when you move into that field (November 2024). A newly finished program goes at the top (December 2024). The relevant certificate goes at the very top (February 2025). `[S2 Career change]`
-- A boot camp goes at the bottom, below the work history. A CS degree goes on top because it is worth more (July 2025). `[S2 Career change]`
-
-Content:
-- A return to an old field needs a different resume format, which he showed on a live stream; the chapter does not describe it. Do not mix the two styles, and do not dwell on the old career in a summary (January 2025). `[S2 Career change]`
-- When you go back to an earlier field, still show about 65% of the requirements (August 2025). `[S2 Career change]`
-- Readers are suspicious of career changers. A claim such as more than 200 stakeholders looks false without detail (March 2025). `[S2 Career change]`
-- Choose the target role before you write. A resume is built for a job title, not for each posting, and it does not decide what you are able to do (April 2025, February 2026). `[S2 Career change]`
-- Do not present yourself as able to do everything. Companies hire for one thing (August 2025). Cut or move down content for other roles and mention it in the interview (August 2025). `[S2 Career change]`
-- Do not give much space to a technology that you want to stop using. It defines you (June 2026). `[S2 Career change]`
-- Never write that you want to learn and grow. Show that you have already done the work (July 2026). `[S2 Career change]`
-- Do not write that you worked on "various projects" (June 2026). `[S2 Career change]`
-
-Expectations and choice of field (his opinions):
-- A resume that says plainly what you are brings fewer unsuitable replies, but the ratio stays hard (March 2025). Applying outside your industry lowers the ratio but does not end your chances (January 2026). `[S2 Career change]`
-- You can change careers at most ages (February 2025). `[S2 Career change]`
-- A change of industry needs relevant work experience first, above all in a recession, when you compete with new graduates at entry level (September 2026). `[S2 Career change]`
-- Moving into human resources (HR) or recruiting is a bad idea now: competition is heavy, and these jobs are cut first in a recession (August 2025, January 2026). `[S2 Career change]`
-- Cyber security is usually mid-level. Consider other roles first to gain experience (July 2026). `[S2 Career change]`
-- Product manager is usually not entry-level. It usually needs a year or two in technology plus industry background. Project manager and project coordinator are lower-level alternatives (August 2026). `[S2 Career change]`
-- A full-stack background (work on both the visible and the server side of software) helps a move into artificial intelligence (AI) (January 2026). `[S2 Career change]`
-
 ## 8. Senior and lead roles without direct reports
 
 An individual contributor (IC) does the work and manages nobody. He counts a lead as an IC.
@@ -282,19 +205,6 @@ An individual contributor (IC) does the work and manages nobody. He counts a lea
 - **Put education at the top for senior people too, right after the contact information, in two lines at most.** `[S3 Education position for seniors]`
   - Why: Companies favour a CS degree.
   - Earlier: On 1 January 2025 he said it need not be at the top. The latest note in this chapter is from 29 January 2025.
-
-### Said once or rarely
-
-- "Architected" is a very strong word that helps engineers and principal or lead resumes (February, March and May 2025). `[S2 Senior and leadership]`
-- Mentoring counts only if you name what you mentored on (August 2026). `[S2 Senior and leadership]`
-- Do not open with having led development if you were the only engineer. The reader assumes a team and rejects you in the interview (February and September 2025). `[S2 Senior and leadership]`
-- Put the bullet that really shows leadership first (September 2025). `[S2 Senior and leadership]`
-- Do not put "senior", "junior" or "associate" before your title, because these words have no common definition. "Lead" is different, although it can come with two years of experience (September 2026). `[S2 Senior and leadership]`
-- About two to three years of experience will not get a lead role (August 2026). `[S2 Senior and leadership]`
-- Principal, staff and lead titles have no consistent meaning (December 2025). `[S2 Senior and leadership]`
-- Senior people should write for stakeholders and upper management and say why the work mattered (August 2026). Stakeholder work matters a lot at larger companies, so place it higher (September 2025). `[S2 Senior and leadership]`
-- Explaining technical things to non-technical people brings the best pay and success (September 2026). `[S2 Senior and leadership]`
-- A senior who graduated years ago writes graduated or the date, with no separate line for honors (July 2026). `[S2 Senior and leadership]`
 
 ## 9. Managers, supervisors, project and program managers
 
@@ -333,25 +243,6 @@ An individual contributor (IC) does the work and manages nobody. He counts a lea
   - Why: Recruiters look for these keywords first, and they prove that you held that power.
   - Applies to / exceptions: managers and hands-off roles, not leads. In April 2025 he said it matters more at higher levels. In June 2026 he noted that managers' needs differ from directors'.
   - Example: `Handled hiring, firing, performance reviews, and coaching for 14 warehouse staff, so that every shift had people who could run it without a supervisor and orders left the building on time.`
-
-### Said once or rarely
-
-- The first bullet should say broadly what you do, because the title means different things at different companies. Show leadership within the first two bullets (January 2025). `[S2 Senior and leadership]`
-- Aim for about 20% product and 80% people management (May 2025). `[S2 Senior and leadership]`
-- Each achievement should show something different (November 2024). `[S2 Senior and leadership]`
-- You do not need percentages to show that leadership solved a problem (November 2024). `[S2 Senior and leadership]`
-- For teams you headed, say what they did under you and why (August 2025). `[S2 Senior and leadership]`
-- A leadership bullet may run over one line (December 2024). `[S2 Senior and leadership]`
-- Explain why the work mattered for a reader who does not know the industry (February 2025). `[S2 Senior and leadership]`
-- Say whether the team was cross-functional or worked across continents or time zones (December 2025). `[S2 Senior and leadership]`
-- The word "stakeholders" is mainly relevant for high-level managers (March 2025). `[S2 Senior and leadership]`
-- A leadership role needs a little technical knowledge, but real leadership matters most (April 2026). `[S2 Senior and leadership]`
-- Supervisors: give the number of direct reports and teams, how you supervised, and how you resolved conflicts (March and May 2026). `[S2 Senior and leadership]`
-- Project managers: how, why, team size, budget, stakeholders and number of projects. Software engineers can give less (August 2025). `[S4]`
-- Program managers: show that you led with limited power, managed and influenced stakeholders, and that the work would have failed without you. Do not dwell on tools. Degrees and certificates matter for this role (February and September 2025, November 2026). A project budget is fine to state; a weak revenue number is not (November 2026). `[S2 Senior and leadership]`
-- Praise your own work only if you manage people, are a program manager (or, a little, a project manager), or are in sales. A product manager is too junior for it to matter (December 2026). `[S2 Senior and leadership]`
-- Product managers may have to give some numbers, but not percentages of the kind he reviewed (November 2025, May 2026). `[S4]`
-- Where education goes on a management resume: one note (January 2025) contradicts itself, so no rule can be taken from it. `[S5]`
 
 ## 10. Directors, vice presidents and C-level executives
 
@@ -393,26 +284,11 @@ The points in part 9 apply here too. He says that stating that you hired, fired 
       Title, company, location, Month/Year to Month/Year (no bullets)
     ```
 
-### Said once or rarely
-
-- A team of 10 reads as a manager. Director roles often want 50 or more reports. Apply at the level your experience supports (April 2026). `[S2 Senior and leadership]`
-- Try for higher titles even when you are unsure. A director role may need 4 years at one company and 17 at another (February 2025). `[S2 Senior and leadership]`
-- A director who applies for principal roles will probably not be moved forward (December 2025). `[S2 Senior and leadership]`
-- Show the degree, but you can leave off the graduation date (June 2026). `[S2 Senior and leadership]`
-- With a master's degree listed, the bachelor's can go (said to a chief information officer). Do not list unfinished study (July 2025). `[S2 Senior and leadership]`
-- HR director: give the size of the workforce you supported. 20 is very different from 200,000 (February 2026). `[S4]`
-
 ## 11. Self-taught, boot camp or no degree
 
 - **Tell the person that the self-taught and boot-camp route into software is very hard now.** `[R25]` (April to October 2026) Self-taught developers will probably not reach 1 interview in 7 applications. They need 85 to 90% of the requirements where others need 75%. With no experience and no degree, it is almost impossible in the current United States market.
   - Why: Companies favour CS degrees in this market.
   - Exceptions: Other experience helps. About four years of experience makes a self-taught developer comparable to an entry-level applicant. Show where you learned.
-
-### Said once or rarely
-
-- Some problems are not resume problems: still being a student, a boot camp with no experience, or no degree and no experience (October 2026). `[S2 Career change]`
-- Without a bachelor's degree, applications for data analyst or data engineer jobs may go nowhere even with a perfect resume. He presents this as his belief and invites correction (June 2026). `[S2 Career change]`
-- An unrelated degree does not matter for software engineering (May 2026). For help desk work an unrelated major is fine, and in the United States a high school diploma can be enough (November 2026). `[S2 Career change]`
 
 ## 12. Overqualified for the target job
 
@@ -433,11 +309,6 @@ The points in part 9 apply here too. He says that stating that you hired, fired 
 ## 14. Outside the United States, visa and relocation
 
 - **Applicants outside the United States:** Not covered in the videos collected in this chapter. No rule here was written for another country. He ties two warnings to the United States by name: owning your company (part 5) and overlapping full-time jobs (part 1). `[S4 United States]` Tell a person who applies elsewhere that he gave these two for the United States and that the chapter does not say whether they hold in other countries. The market statement in part 11 is also about the United States.
-
-### Said once or rarely
-
-- A short summary line may explain a visa or work authorisation, or that you are moving to the area (June 2025, May 2026). `[S2 Career change]`
-- The May 2026 note seems to mean a visa other than the H-1B (a United States visa for skilled workers sponsored by an employer), such as OPT (Optional Practical Training, work permission for foreign graduates). The caption was unclear, so do not treat this as a precise rule. `[S5]`
 
 ## 15. Application ratios in these situations
 

@@ -2,11 +2,13 @@
 
 This file covers whether a resume should have a summary, profile, objective or skills section, what the few allowed top lines should say, and how to move listed skills into bullets.
 Read it when a resume has any of these sections, when the person asks whether to add one, or when the person is relocating, changing industry or working on a visa.
-Source: chapter 04-summary-and-skills-sections of the notes library (a copy is in `full/04-summary-and-skills-sections.md`). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 04-summary-and-skills-sections of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
 
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
 Tags such as `[R4]` name the source rule in the chapter. `[S2]`, `[S3]`, `[S4]` and `[S5]` mean the chapter's sections 2 (rare points), 3 (contradictions), 4 (role, seniority, country) and 5 (unclear notes).
+
+Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
 
 ## Contents
 
@@ -16,12 +18,10 @@ Tags such as `[R4]` name the source rule in the chapter. `[S2]`, `[S3]`, `[S4]` 
 - Allowed line 2: drastic change of industry
 - Allowed line 3: visa
 - Directors and above
-- Summary: said once or rarely
 - Skills section: delete it
 - How to move skills into bullets
 - Choosing and ordering the skills you show
 - What goes at the top instead
-- Skills: said once or rarely
 - Checklist
 
 ## Quick decision
@@ -135,58 +135,13 @@ Example (TN):
   - Right: "IT director, 14 years in hospital networks, moved 12 hospitals to one patient records system with a 60-person department"
   - What changed: slogans became industry, years, scale and a success.
 
-## Summary: said once or rarely
-
-Do not present these as core rules.
-
-Other uses he allowed `[S2]`:
-
-- Top secret clearance: a very short line giving the clearance and job title (August 2025). Put clearance or compliance certifications at the top (May 2026).
-- Veterans: mention it near the top, in a short line or within education, because some hiring processes give credit for it (January 2025). Hiring managers like veterans (July 2025).
-- Long gap: a quick line saying you want to return to the field after X. Adding projects or applying to entry-level roles are other options (December 2024).
-- Parent returning to full-time work: say plainly that the child is now old enough (April 2025).
-- Contractor who wants a permanent job: say so (March 2025).
-- Lapsed credential: say how quickly it can be reactivated (August 2026).
-- Work history that cannot show the skill: a line in the form "used X to do Y" only (June 2025). The current core rule is that keywords in a summary do not count; a skill counts in a bullet under a job, internship or project `[R1, R2]`.
-- Last title unrelated to the target (May 2025), or a job outside your intended path, depending on wording (August 2025).
-- Last job close to the target but not the same: "seeking a <target> role" is enough (April 2025).
-- Returning to a former field: a transition line with the reason (June 2025), and mention the earlier experience there (September 2025).
-- A big change of level, not only of industry (June 2026) `[S4]`.
-- Work authorization: how you are authorized and where you are now (October 2025); legal eligibility or sponsorship status (April 2026). Earlier, in September 2024, he told non-citizens to state that they can work without sponsorship `[R7]`.
-- Neither a US citizen nor a green card holder: leave out the citizenship line and use the visa line (June 2025). Check the visa rules above first.
-- One line may give both the move date and citizenship (July 2025). People relocating from another country should give the date and say they can move earlier (May 2026).
-- The $100k H-1B fee does not apply to you: say so (January 2026). This is older than his March 2026 position that an H-1B line does not help.
-- How many projects you handle at once can go in a summary (September 2025).
-- Games roles: put known game titles at the top as bullets, without a "highlights" heading (June 2025).
-- Highlights at manager or director level: show what the role needs, such as work across departments or software-as-a-service (SaaS) experience, not basic office tools (May 2025).
-- He mentions one or two more rare reasons without naming them (June and July 2025) `[S5]`.
-
-Role and country notes `[S4]`:
-
-- Five to eight or more years of experience: possibly acceptable (December 2024). Replaced in January 2026: length of experience is not a reason.
-- Scientists: one to two lines giving years and field, because the recruiter is probably not technical (September 2024 to February 2025). Not repeated later in these notes.
-- An automation resume and one other: he welcomed a summary sentence (January 2025).
-- Directors: a short pitch at the start of the experience section (June 2025).
-- Outside the United States: no objective or biography is his US rule (December 2024). Finland and Costa Rica may differ, and he doubts that Danish recruiters need a profile (notes from September 2025 to October 2026).
-- Between the US and Canada: explain the visa. Other kinds of authorization can take up to 10 years (May and July 2026).
-
-Wording `[S2]`:
-
-- Never open with a job title different from the one you are applying for (July 2025). Do not state your title at the top unless you come from another industry (January 2025).
-- A metric belongs under a job, not in a summary (December 2024).
-- Years plus broad areas tell the reader nothing (September 2024). Most summary sentences are useless unless tied to a project (December 2024).
-- A leadership summary covering 15 or more years should lead with successes, not duties (December 2024).
-- Delete an objective about ambition (January 2026). Show no emotion; keep the neutral tone of an official form (April 2026). Ignore coaches who want a resume to look like marketing (November 2024).
-- An early-career data analyst needs no line about years of experience (April 2026).
-- Earlier: he let an introductory sentence with keywords pass (November 2024) and called adding keywords to it a quick improvement (January 2025). Keywords there no longer count.
-
 ## Skills section: delete it
 
 - **Do not have a skills section. Delete it and move its items into bullets.** `[R4, R1]`
   - Covers: technical skills, core skills, tools, tech stack (the set of technologies a role uses), competencies, areas of expertise, side columns, "technologies used" lines, and lists placed at the top that act as a skills section.
   - Why: if a skill is already in a bullet, the section repeats it. If the skill is only in the section, the resume has failed to show it. The section also takes space and delays the bullets.
   - Applies to: everyone. It is especially harmful for interns, new graduates and entry-level applicants `[S4]`.
-  - Exceptions: high-level directors (see above) and unusually hot job markets (see the rare points below).
+  - Exceptions: high-level directors (see above) and unusually hot job markets (a rare point, described in the complete edition).
   - Earlier: from 2024 to early 2025 he disliked the section but accepted three lines or fewer. From about March 2025 he said it was not needed, and from May 2025 that it is useless or harmful. He says openly that he changed his mind.
 
 - **Put every skill in a bullet under a job, internship or project.** `[R1]`
@@ -297,54 +252,6 @@ The bullets reference file has more pairs.
   - Wrong: "Languages" in a skills section on page two.
   - Right: "US Citizen in Denver, CO, fluent in Spanish and Portuguese"
   - What changed: the recruiter sees the languages in the first lines.
-
-## Skills: said once or rarely
-
-Do not present these as core rules. Points are from `[S2]` unless tagged.
-
-Placement:
-
-- A large block of skills hurts because recruiters have about six seconds (July 2024).
-- A list under each job was better than one block (January 2025). Later he said it does not work (May 2025). He removed the "technology used" line from his own template because people relied on it (planned November 2024, done by June 2025).
-- He regrets having recommended a tools section (February 2025). "Relevant technologies" lists are never relevant (June 2026).
-- A skills section can be mistaken for part of a job (November 2025). A tool shown only there looks like a lie (February 2026).
-- An item found only in the section can move to experience or to the degree entry (November 2025).
-- Delete the section once bullets cover about 75% of the role's list (August 2026).
-- If you keep one, combine it with education to save space (February 2025). The later advice is the bottom of the page.
-- Showing several programming languages high up is good (June 2025). This conflicts with the general rule that lists at the top do not count (March 2026) `[S3]`. Put extra languages lower and include only needed technology (July 2025).
-
-Content:
-
-- Repetition: put an assumed skill on the resume twice (December 2024), but use a keyword only once per job (April and October 2026). Both may fit if the two uses are under different jobs `[S3]`.
-- One kind of SQL is enough (December 2026).
-- Include more of the primary languages you are targeting (November 2024).
-- Software engineers rarely need Power BI; it suits data analysts and data scientists (March 2025).
-- Data analysts: write VLOOKUP and pivot tables, not only Excel, and include the Office suite (December 2026).
-- A front-end-only intern stack needs one more item, such as TypeScript, React or Node (October 2026).
-- Employers usually want you able to start with the tools, not mastery (June 2025). Do not boast about agile, scrum or basics; show their use (March 2025).
-- Too much jargon hides the wanted items (September 2026).
-- Data scientists: explain what results mean in plain words, because percentages alone say nothing to him (September 2025).
-- Any role: in bullets, use reasons or results that are not percentages (March 2026).
-- Show that you can explain technical ideas to "Bob", because in the job you will do that for the person who controls your salary (August 2026).
-- Make clear what the product was (September 2026).
-- Avoid too many bullets (December 2025). Remove irrelevant bullets because they are irrelevant, not to make room for a summary (April 2026).
-- Interns: no bold text (January 2026).
-- A computer science degree is a warning sign for an administrative job; psychology or finance is fine (December 2026). See the transition line above.
-- He does not care about the dean's list, but does care that you just graduated (August 2026).
-
-Purpose of the resume:
-
-- It shows minimum qualifications, not how good you are (June 2025, June 2026). Resumes that try to prove greatness fail (September 2025).
-- The quality of a resume is not the quality of the person's skills, and referrals can hide a bad resume (August 2025).
-- Some recruiters like skills sections, but the resume must work for both recruiters and managers (August 2025).
-
-Exceptions by role or market `[S4]`:
-
-- Hot markets: a listed skill is better than nothing (August 2025). In an unusually hot field such as application security, a skills section or summary might help (August 2026).
-- Chief technology officer who will not write code: a short stack block is fine (November 2024).
-- IT roles with specific required domains, and IT project managers: he accepted a short list (November and December 2024). Older than the current rule.
-- Freelance-only people: named once with directors as able to have a section (July 2025).
-- Roles with very many different tools: a tools section might be acceptable, but bullets are better (May 2025).
 
 ## Checklist
 

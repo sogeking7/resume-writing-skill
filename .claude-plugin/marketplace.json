@@ -9,7 +9,14 @@
     {
       "name": "resume-writing",
       "source": "./plugins/resume-writing",
-      "description": "Write, rewrite and review resumes with the method of the recruiter behind the Headless Headhunter YouTube channel. Built from unofficial notes on all 801 of the channel's public videos (June 2024 to December 2026).",
+      "description": "Write, rewrite and review resumes with one US recruiter's method. Compact edition: the method, eight topic guides, a review method and the latest requirement list for each job title.",
+      "category": "productivity",
+      "tags": ["resume", "cv", "job-search"]
+    },
+    {
+      "name": "resume-writing-complete",
+      "source": "./plugins/resume-writing-complete",
+      "description": "The complete edition of the same skill: adds the full topic chapters, the history of every role list, a glossary and two casebooks. About 1.9 MB of text.",
       "category": "productivity",
       "tags": ["resume", "cv", "job-search"]
     }

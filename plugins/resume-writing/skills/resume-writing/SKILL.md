@@ -1,11 +1,13 @@
 ---
 name: resume-writing
-description: Write, rewrite, review, grade and tailor resumes (CVs), and diagnose a job search that gets no interviews, using the complete method of the recruiter behind the "Headless Headhunter" YouTube channel, taken from notes on all 801 of his public videos (June 2024 to December 2026). Use this skill whenever the user asks to write, fix, improve, shorten, tailor, review, score or "roast" a resume or CV, or even a single resume bullet; asks which keywords, skills or qualifications a job title needs; asks about resume format, length, summary or skills sections, numbers and metrics, ATS, employment gaps, job hopping, career change, visa or relocation lines, internship and new-graduate resumes, cover letters or LinkedIn; says they apply to many jobs and get no interviews; or asks what this recruiter says about any hiring topic. Use it for these requests even when the user does not mention the channel.
+description: Write, rewrite, review, grade and tailor resumes (CVs), and diagnose a job search that gets no interviews, using the method of the recruiter behind the "Headless Headhunter" YouTube channel, taken from notes on all 801 of his public videos (June 2024 to December 2026). Use this skill whenever the user asks to write, fix, improve, shorten, tailor, review, score or "roast" a resume or CV, or even a single resume bullet; asks which keywords, skills or qualifications a job title needs; asks about resume format, length, summary or skills sections, numbers and metrics, ATS, employment gaps, job hopping, career change, visa or relocation lines, internship and new-graduate resumes, cover letters or LinkedIn; says they apply to many jobs and get no interviews; or asks what this recruiter says about any hiring topic. Use it for these requests even when the user does not mention the channel.
 ---
 
 # Resume writing: the Headless Headhunter method
 
 This skill holds one recruiter's method for resumes and job searches, as he teaches it in his resume reviews on YouTube. The notes cover all 801 public videos from 27 June 2024 to 25 December 2026. Use it to write and review resumes his way, and to answer questions about what he says.
+
+This is the compact edition of the skill. It holds the method, eight topic guides, the review method and the latest requirement list for each job title. What it leaves out is listed under "Not in this edition" at the end.
 
 Three facts shape how you use it:
 
@@ -105,15 +107,15 @@ Use `references/05-bullets.md` for a bullet, and the file for the section in the
 
 ### D. Choose a target, or say what a role needs
 
-Use `references/06-keywords-tailoring-job-titles.md` for how to choose and how to build the list, and the role's file in `references/roles/` for his list. Give the most recent list, say when it dates from, and mention the items he calls nice to have separately. If he never reviewed the role, say so and build the list from postings.
+Use `references/06-keywords-tailoring-job-titles.md` for how to choose and how to build the list, and the role's file in `references/roles/` for his list. Give the most recent list, say when it dates from, and mention the items he calls nice to have separately. If the role is not in these files, say that this edition has no list for it (roles he reviewed only once are left out) and build the list from postings.
 
 ### E. Diagnose a search that gets no interviews
 
-Follow the six steps in `references/09-job-search-strategy.md`, part 2: collect the facts, clean the numbers, check the sample size, compute applications per interview against the right group, check the causes that are not the resume, then name the first change. Use `references/17-numbers-cheat-sheet.md` for the yardstick of each group. If the person gives only totals, compute the ratio, call it rough, and say which facts are missing (the dates, how many applications were for remote jobs, how many interviews came from referrals).
+Follow the six steps in `references/09-job-search-strategy.md`, part 2: collect the facts, clean the numbers, check the sample size, compute applications per interview against the right group, check the causes that are not the resume, then name the first change. Use part 4 of the same file for the yardstick of each group. If the person gives only totals, compute the ratio, call it rough, and say which facts are missing (the dates, how many applications were for remote jobs, how many interviews came from referrals).
 
 ### F. Answer "what does he say about ...?"
 
-Find the topic in the table below and read that file. Give his latest position, the date, his reason, and the exceptions he states. If he changed his mind, say so. If the files show a conflict or say a point is unclear, report that; do not settle it for him. If the topic is not in the files, say that the notes do not cover it. `references/more/glossary.md` explains his expressions.
+Find the topic in the table below and read that file. Give his latest position, the date, his reason, and the exceptions he states. If he changed his mind, say so. If the files show a conflict or say a point is unclear, report that; do not settle it for him. If the topic is not in these files, say that this compact edition does not cover it, and do not answer for him from memory. It leaves out interviews, salary, paid services and scams, the detail of how recruiters and hiring managers work, and the points he made only once or rarely.
 
 ## Output format
 
@@ -172,7 +174,7 @@ Say so when one of these affects the work. Do not present either side as fixed.
 
 Paths are relative to this skill's folder. Open a file when the task touches its topic; do not load them all.
 
-**Topic guides** (condensed and checked against the chapters; each ends with a checklist)
+**Topic guides** (condensed and checked against the full chapters; the points he made only once or rarely are left out)
 
 | File | Read it when |
 |---|---|
@@ -183,13 +185,10 @@ Paths are relative to this skill's folder. Open a file when the task touches its
 | `references/04-summary-and-skills-sections.md` | Someone has or wants a summary, objective or skills section |
 | `references/07-education-certifications-projects-new-grads.md` | Education lines, certificates, projects, interns, students, new graduates |
 | `references/08-special-situations.md` | Gaps, short jobs, job hopping, contract or freelance work, own business, career change, senior, manager, director and executive resumes |
-| `references/09-job-search-strategy.md` | Ratios, how many applications, when and where to apply, networking, cover letters, LinkedIn, the market |
-| `references/10-interviews-salary-ai-scams.md` | Using AI to write a resume, showing AI experience, ATS claims, paid services and scams, interviews, salary |
-| `references/01-hiring-process-and-mindset.md` | How recruiters and hiring managers read, what an ATS does, the attitude he teaches |
-| `references/17-numbers-cheat-sheet.md` | Any figure he gives: ratios, seconds, counts, percentages, dates, with their versions over time |
+| `references/09-job-search-strategy.md` | Ratios and the yardstick for each group, how many applications, when and where to apply, networking, cover letters, LinkedIn, differences by field and country |
 | `references/review-method.md` | Any review, grade or "roast" |
 
-**Role requirements** (`references/roles/`; what he says each job title needs, with the list as it changed; use the most recent list)
+**Role requirements** (`references/roles/`; what he says each job title needs; where an entry marks a list as most recent, use that one)
 
 | File | Roles |
 |---|---|
@@ -199,21 +198,21 @@ Paths are relative to this skill's folder. Open a file when the task touches its
 | `roles-product-project.md` | Business analyst, project managers of several kinds, project coordinator, program manager, product manager, product designer, UX and UI designers, graphic designer, design engineers, project engineer |
 | `roles-business-other.md` | Finance and accounting, credit, underwriting, actuarial, policy analyst, administration, human resources and recruiting, marketing, communications, customer success and support, sales, logistics and procurement, senior executives, retail |
 | `roles-engineering-science-health.md` | Mechanical, mechatronics, manufacturing, electrical, hardware and FPGA engineers, battery and research scientists, lab manager, drug safety, sales engineer |
-| `role-specific-rules.md` | Rules that apply only to particular kinds of role |
 
-Each role file opens with a list of the roles it contains and ends with the roles he reviewed only once. If a role is not there, search the other role files before saying he did not cover it.
+Each role file opens with a list of the roles it contains. If a role is not there, search the other role files before saying that this edition has no list for it.
 
-**Full chapters and other material** (open only when a guide does not answer the question, or the user wants the evidence or the history)
+In the guides and role files, a date in parentheses such as "(Jun 2026)" is the month of the video in which he said it. A tag such as `[R12]`, `[02:R12]` or `[S2 Gaps]` is the number of a rule or section in the full chapter that the guide was made from. The full chapters are not in this edition, so a tag is only a pointer for someone who has the complete edition.
 
-| File | What it adds |
-|---|---|
-| `references/full/01-…` to `10-…`, `12-numbers.md` | The complete chapter behind each guide: every rule with his reason, how often he said it, exceptions, versions over time and rare points. A tag such as `[R12]` or `[1.42]` in a guide is the rule or group with that number in the matching chapter |
-| `references/more/glossary.md` | His expressions and what they mean |
-| `references/more/core-rules-by-frequency.md` | The core rules with how often he repeated each across 76 groups of videos |
-| `references/more/rare-points.md` | Points he made rarely, by topic |
-| `references/more/casebook-2026-aug-oct.md`, `casebook-2026-oct-dec.md` | His most recent reviews: before and after rewrites grouped by lesson, sentences he approved, how he graded, unusual cases. Example sentences are cut short |
+## Not in this edition
 
-In the full chapters and role files, a date in parentheses such as "(Jun 2026)" is the month of the video in which he said it. The separate notes library made with this skill has the video and the minute for every statement.
+This compact edition is sized for the plugin directory. The complete edition also has:
+
+- the full chapter behind each guide, with how often he said each thing and the points he made only once or rarely;
+- guides on the hiring process and on interviews, salary, AI tools and scams, and a list of every figure he gives;
+- the earlier versions of each role's list, the roles he reviewed only once, and the rules that apply only to particular kinds of role;
+- a glossary of his expressions and two casebooks of his reviews from August to December 2026.
+
+It is in the project's repository, https://github.com/sogeking7/resume-writing-skill, with notes on every video. When a question needs something that is not here, say so and name the repository. Do not fetch it yourself unless the user asks.
 
 ## Limits
 
