@@ -8,8 +8,9 @@ This repository is not affiliated with the channel and is not endorsed by it. Th
 
 | Path | What it is |
 |---|---|
-| [`resume-writing/`](resume-writing/) | The skill: [`SKILL.md`](resume-writing/SKILL.md) and 35 reference files |
-| [`resume-writing.skill`](resume-writing.skill) | The same skill packaged as one file for installing |
+| [`plugins/resume-writing/`](plugins/resume-writing/) | The skill as a Claude plugin. The skill itself is in [`skills/resume-writing/`](plugins/resume-writing/skills/resume-writing/): [`SKILL.md`](plugins/resume-writing/skills/resume-writing/SKILL.md) and 35 reference files |
+| [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) | The catalog file that lets Claude install the plugin straight from this repository |
+| [`resume-writing.skill`](resume-writing.skill) | The same skill packaged as one file, for installing without the plugin |
 | [`headless-headhunter-notes/`](headless-headhunter-notes/) | The notes library: a notes file for each of 801 videos, 32 topic chapters and an index. Start with its [README](headless-headhunter-notes/README.md) |
 | [`headless-headhunter-notes.zip`](headless-headhunter-notes.zip) | The same notes library as one download |
 
@@ -22,9 +23,31 @@ The skill tells Claude how to write, rewrite and review a resume with this recru
 - 7 files with the requirements he gives for more than 100 job titles.
 - 11 full topic chapters, a glossary, a list of points he made rarely, and two casebooks of recent reviews.
 
-To install it:
+## Install
 
-- Claude Code: copy the `resume-writing` folder into `~/.claude/skills/`.
+This repository is a plugin marketplace named `resume-writing-skill`. It holds one plugin, `resume-writing`, and the plugin holds the skill.
+
+**Claude Code in a terminal.** Type this in a session. It adds the marketplace and installs the plugin in one step:
+
+```text
+/plugin install resume-writing --marketplace sogeking7/resume-writing-skill
+```
+
+The same from a shell, without starting a session:
+
+```bash
+claude plugin install resume-writing --marketplace sogeking7/resume-writing-skill
+```
+
+**Claude apps (claude.ai, the desktop app, Cowork).** Open the plugins page at [claude.ai/customize/plugins](https://claude.ai/customize/plugins), or select **Plugins** in the sidebar. Select **Add**, then **Add marketplace**, and enter `sogeking7/resume-writing-skill`. Then select `resume-writing` in the list and add it. A plugin added this way belongs to your Claude account, so it is also available in Claude Code the next time you start a session signed in to the same account.
+
+**Use it.** Ask for help with a resume and Claude loads the skill by itself, or type `/resume-writing:resume-writing` followed by your request.
+
+**Get later changes.** The plugin has no fixed version, so it follows this repository's commits. In Claude Code, run `claude plugin update resume-writing@resume-writing-skill` in a shell, or open `/plugin`, go to the Marketplaces tab and update `resume-writing-skill`. In the Claude apps, select **Check for updates** for the marketplace on the plugins page.
+
+**Without the plugin.**
+
+- Claude Code: copy the folder `plugins/resume-writing/skills/resume-writing` into `~/.claude/skills/`. The skill is then `/resume-writing`.
 - Claude apps: upload `resume-writing.skill` where you manage skills, if your plan or organisation allows custom skills.
 
 ## Coverage
