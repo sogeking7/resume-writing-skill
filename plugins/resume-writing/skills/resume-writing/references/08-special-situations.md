@@ -1,12 +1,12 @@
 # Special situations: gaps, short jobs, career change, seniority, contract work, applicants outside the United States and others
 
 This file says what to change when a person's history does not fit the standard case: time out of work, short jobs, contracts, own business, a change of field, a leadership level, or a missing degree. Read it after you know the person's target job title and work history, and go straight to the part that fits. More than one part can apply.
-Source: chapter 08-special-situations of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 08-special-situations of the notes library (not in this edition). It reflects his position as of December 2026 unless a line says otherwise.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
 Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`, `[S3 ...]`, `[S4 ...]` and `[S5 ...]` point to its sections 2 (rare points), 3 (changes over time), 4 (differences by role) and 5 (unclear).
 
-Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
+Compact edition: the points he made only once or rarely are left out of this file.
 
 ## Contents
 
@@ -68,7 +68,7 @@ Compact edition: the points he made only once or rarely are left out of this fil
 - **Limit the history to about the last 12 years (September 2026).** `[R27]` This applies even to someone with 20 years of experience. In that latest statement he did not exempt VPs or individual contributors (people who manage nobody).
   - Why: Old material is unnecessary, and it stops the reader from reaching the good content.
   - Exceptions: The chapter also records that high-level directors can go back 20 to 30 years. It gives no separate date for that statement, and it does not say how it fits with the September 2026 one. Tell a director about both.
-  - Earlier: He said 10 years (March 2025 and June 2026).
+  - Earlier: He said 10 years (March 2025 and June 2026). His template (July 2025) and his written guide (August 2026) say 12; the guide exempts high-level directors and managers.
   - Support for this rule is small (about 3 notes).
 
 ## 2. Employment gaps
@@ -354,7 +354,7 @@ Leadership:
 - [ ] Manager: are hiring, firing and performance reviews named, if true?
 - [ ] Manager and above: are there no more than one or two percentages?
 - [ ] Director: are industry, company size and growth clear?
-- [ ] Is a summary or skills section present only for a high-level manager or above (or, for a summary, for one of the short explanations in parts 2, 7, 12 and 14)?
+- [ ] Is a summary or skills section present only for a high-level manager or above (or, for a summary, for one of the short explanations in parts 7 and 12, or one of the three lines that `04-summary-and-skills-sections.md` allows)?
 
 Expectations:
 - [ ] Was the person told the ratio for their situation, if part 15 gives one?

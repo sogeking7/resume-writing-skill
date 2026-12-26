@@ -271,7 +271,7 @@ What changed: the start date and coursework are gone, and the check takes one sh
 - **Limit the history to the last 12 years, and cut unrelated items.** `[02:R37]` Also remove short stays that look like job hopping, and internships once the person has full-time or contract work.
   - Why: the resume is a snapshot, not a full history.
   - Applies to: individual contributors and VPs. High-level directors may show 20 to 30 years.
-  - Earlier: 10 years (March 2025 and June 2026). It has been 12 since September 2026.
+  - Earlier: 10 years in videos of March 2025 and June 2026, and 12 since September 2026. His template (July 2025) and his written guide (August 2026) say 12.
 - **Group several roles at one company, or several short contracts, under one entry.** `[02:R38]` For one company, give the company and dates, then each role (May to August 2025). For short contracts or freelance work, use one entry with a summary sentence and the best bullets. Why: separate entries are hard to read, and grouping shows that you stayed. Consecutive internships on one project can also be combined.
   - Later he merged titles in the same line of work: the latest title, with the promotion noted in the first bullet (December 2025), then two titles on one line with the senior title, explaining the timing if asked (17 December 2026, the latest). See `06-keywords-tailoring-job-titles.md`, part 8.
   - Do not merge a part-time and a full-time role at one company, because all of it will look part-time (September 2025).

@@ -16,8 +16,7 @@ DROP_H2 = {
     '09-job-search-strategy.md': ['## 9. The market', '## 11. For employers: writing a job posting'],
 }
 RARE = re.compile(r'said once or rarely', re.I)
-NOTE = ('Compact edition: the points he made only once or rarely are left out of this file. '
-        'They are in the complete edition of the skill.')
+NOTE = 'Compact edition: the points he made only once or rarely are left out of this file.'
 
 def strip_rare(lines, extra_h2):
     out = []; i = 0; removed = []
@@ -58,7 +57,7 @@ for g in GUIDES:
     lines, removed = strip_rare(text.split('\n'), DROP_H2.get(g, []))
     text = '\n'.join(lines)
     # the copy of the source chapter is not shipped
-    text, n = re.subn(r' \(a copy is in `full/[^`]+`\)', ' (in the complete edition of the skill, not in this one)', text)
+    text, n = re.subn(r' \(a copy is in `full/[^`]+`\)', ' (not in this edition)', text)
     # note at the end of the preamble, before the contents list
     if removed and any(k != 'H2' or RARE.search(t) for k, t, b in removed):
         assert text.count('\n## Contents\n') == 1, g

@@ -61,7 +61,7 @@ Tags such as `[R12]` point to the rule in the source chapter. `[S2]`, `[S3]`, `[
   - Exceptions: longer blocks are tolerated in fields that need many certificates (cyber security, ServiceNow, Salesforce, medical), for people at PhD level, and for a beginner with nothing else to fill the page. Dean's list, a minor or honors can justify one extra line.
   - Earlier: in 2024 the usual wording was "no more than three lines". One September 2026 video allows two at most.
 - **Give only the graduation, never the start date.** [R20] Use one of these:
-  - Graduated within the last two to three years: month and year.
+  - Graduated within the last two to three years: month and year. His written guide (August 2026) draws the line at three years and asks only for the year.
   - Graduated longer ago: "Status - Graduated", with no date.
   - Still studying: the expected graduation date.
   - Never write both a date and "graduated".
@@ -202,7 +202,7 @@ Odds and advice
 - **Compress certifications to one line where possible, and never more than three.** [R31] Group certifications from one vendor on one line with the names in parentheses. When several overlap, keep the most impressive one.
   - The latest figure is one line (December 2026). In September and October 2026 he said two lines, or three at most.
   - More is acceptable in cyber security and similar fields. Salesforce developers list all of theirs, without "active" or "inactive".
-  - Date: show only the expiry ("valid through 2028"), not the start. Earlier (to May 2026): no dates at all.
+  - Date: show only the expiry ("valid through 2028"), not the start. Earlier (to May 2026): no dates at all. His written guide (August 2026) also says an active certificate needs no date.
 - **Do not count on certifications in software engineering. Show the technology in a bullet.** [R32]
   - Why: using a tool is stronger evidence than holding a certificate in it. He knows of no certification that raises a software engineer's chances, including those for artificial intelligence (AI). He says the same about data engineers and data analysts, and doubts that DevOps employers care. (DevOps is work on the automatic release and running of software.)
   - They do matter in cyber security, help desk and IT support (CompTIA), project management (PMP), cloud, Salesforce, accounting (CPA), actuarial work (exams), and industries that want ISO standards (International Organization for Standardization).

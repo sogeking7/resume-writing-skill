@@ -66,7 +66,7 @@ Tags such as `[R4]` point to the numbered rule in the source chapter. `[S2 ...]`
 - **Limit the history to about the last 12 years (September 2026).** `[R27]` This applies even to someone with 20 years of experience. In that latest statement he did not exempt VPs or individual contributors (people who manage nobody).
   - Why: Old material is unnecessary, and it stops the reader from reaching the good content.
   - Exceptions: The chapter also records that high-level directors can go back 20 to 30 years. It gives no separate date for that statement, and it does not say how it fits with the September 2026 one. Tell a director about both.
-  - Earlier: He said 10 years (March 2025 and June 2026).
+  - Earlier: He said 10 years (March 2025 and June 2026). His template (July 2025) and his written guide (August 2026) say 12; the guide exempts high-level directors and managers.
   - Support for this rule is small (about 3 notes).
 
 ### Said once or rarely

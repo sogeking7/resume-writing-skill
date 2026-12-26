@@ -302,7 +302,7 @@ Pairs he names. The left side does not prove the right side:
 - **Salesforce and SharePoint**: repeat the platform name many times; Salesforce goes in the first bullet. This is an exception to one mention per job. [S4 Salesforce / SharePoint, R17]
 - **Data analyst**: "data visualization" plus the tool; Excel with VLOOKUP and pivot tables; SQL; Office. Drop ETL/ELT and KPIs (key performance indicators) (2026). [S4 Data analyst]
 - **Data roles in general**: SQL, Python, machine learning, cloud, and communication with stakeholders. Data engineers add ETL, and data lake if they have it. [S4 Data roles generally]
-- **Business analyst**: show the industry; Power BI or Tableau. **Financial analyst**: Office before SQL or Python. [S4 Business analyst, Financial analyst]
+- **Business analyst**: show the industry; Power BI or Tableau. His published list of 7 December 2026 names reports and dashboards, keeps Power BI only as nice to have and does not name Tableau (`roles/roles-product-project.md`). **Financial analyst**: Office before SQL or Python. [S4 Business analyst, Financial analyst]
 - **Accountant**: Excel with pivot tables, VLOOKUP and advanced functions. [S4 Accountants]
 - **Recruiter**: name the ATS, LinkedIn Recruiter and the job titles filled. **HR**: write HRIS (human resources information system), not ATS, unless the job is recruiting. [S4 HR]
 - **Project, product and program managers**: "agile" for technical project managers; Office programs for project and product managers; program managers stress management and stakeholders over SQL. [S4 Product, project and program managers]

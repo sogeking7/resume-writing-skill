@@ -1,13 +1,13 @@
 # Header: contact line, location, relocation and work authorization
 
 This file covers everything above the education section: name, contact details, links, location, the line for people who are moving, citizenship or visa status, and languages. It also covers how a visa need or a foreign background changes the job search. Read it when you write or review a header, or when the person is moving, needs a visa, or lives or studied outside the United States (US).
-Source: chapter 03-header-location-visa of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 03-header-location-visa of the notes library (not in this edition). It reflects his position as of December 2026 unless a line says otherwise.
 Tags such as `[R6]` point to the numbered rule in the source chapter.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations. The people, phone numbers and addresses are invented. Dates assume that the person applies in January 2027.
 
 **Limits.** He is a US recruiter, not a lawyer. His statements on immigration law, cost and tax are his impressions. Never invent or guess a person's status, expiry date or sponsorship need: ask. Send legal questions to an immigration lawyer.
 
-Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
+Compact edition: the points he made only once or rarely are left out of this file.
 
 ## Contents
 

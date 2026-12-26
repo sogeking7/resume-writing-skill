@@ -1,6 +1,7 @@
 # Role requirements: engineering (non-software), science and health roles
 - items read: 60 of 60 (57 videos); date range: 2024-06-27 to 2026-12-20
 - note on counts: most roles here were reviewed only once to five times, so "most reviews" often means two or three. Where a role has two reviews, "both" is used.
+- "Published list" lines give the row for that job title in his public spreadsheet, "Qualification List and Episode Guide" (the "Keyword List" link on the Resume Resources page of headlessheadhunter.org), as read on 26 December 2026. The date is the row's "Last Updated" cell; some rows give only a day and month, and some have no date. The sheet says its lists are for the US market. Everything else in this chapter comes from what he said in the videos. Where a published row is newer than the last review of a role, treat the row as his current list, and check the live sheet for a newer version when you can.
 
 ## Roles
 
@@ -11,6 +12,7 @@
 - Named once or twice: MATLAB (with CAD, "pretty much required" for entry level); Python (nice to have); mechanical/electrical plans and specifications; teamwork and communication; Autodesk Revit; 2D/3D design software.
 - Level differences he states: for entry level, state the type of mechanical engineer and the industry; MATLAB and CAD (preferably AutoCAD) pretty much required, SolidWorks really good, Python nice to have, MS Office in about a third of postings (20250603 nGXuc1bK5W8@00:00). A 1:75 interview ratio is a C minus for entry level; with 2 to 3 years of experience, C minus would be about 1:50 (same item). The review of a person seeking a lead role gives the standard list with no lead-specific additions (20260216 bFisioYlqLU@15:20).
 - Changes over time: the mid-2025 lists name individual extras (MATLAB, Python, Revit, plans and specifications). From December 2025 the list is a short fixed set: degree, MS Office, SolidWorks/CAD/AutoCAD, industry, product type, basic tools of that industry/product.
+- **Published list** (row "Mechanical Engineering", dated 11/28, no year given): the same as the fixed list used from December 2025 (see "Changes over time").
 - Role-specific advice in these items: name the specific parts/systems, not just "mechanical engineer". In February 2026 he called the mechanical market okay and thought that person's 1 in 50 would probably be like 1 in 65 elsewhere.
 - Country: the UK list and the list for the German-language resume are essentially the same as the US list. He used Google Translate for the German one.
 - Citations: (20250603 nGXuc1bK5W8@00:00), (20250609 mmPoLDRt_Q4@06:10), (20251208 FOGHycO8xz0@04:37), (20251224 _aPtUppPMTI@04:35), (20260216 bFisioYlqLU@15:20)
@@ -24,6 +26,7 @@
   - Internship: degree (critical), C++ and Python, ROS, 3D printers, power tools, hand tools, mechanical designs, drawings, SolidWorks, GD&T, robotics, PLC, CAD, mechanical/electrical/software designs, Microsoft Office especially Excel, working with others, changing direction after mistakes (20250709 BcdfcCDyfnU@22:22).
   - Junior robotics: Python, C, C++, CAD, designing, Linux (20250120 IkFWYzGJH3c@06:09).
 - Changes over time: none visible as a trend; the lists differ mainly because the jobs differ.
+- **Published list**: the sheet has only an intern row, "Mechatronics Intern", with the internship list given under "Level differences" above (it says ROS2). In place of a date, the row has a note that the list needs to be better.
 - Role-specific advice in these items: "robotics engineer" covers different jobs (automation, field, software), and software and hardware robotics use different keywords; for one resume he could not give keywords at all for that reason (20250206 Ku-A2cwkzKg@07:01). For the mechatronics engineer with three years' experience and about 50 applications without an interview, in December, he said the sample was not enough (20241222 qeXjcKAKZtY@15:21). The Python-to-Outlook list there came from a job paying 100–115k. He thought the R&D/NPI market was still fairly hot in June 2025, so 1 to 50 should be better (20250616 xb5VqmAhp1Y@15:22). Robotics internships are scarce.
 - Citations: (20241222 qeXjcKAKZtY@15:21), (20250120 IkFWYzGJH3c@06:09), (20250206 Ku-A2cwkzKg@07:01), (20250616 xb5VqmAhp1Y@15:22), (20250709 BcdfcCDyfnU@22:22)
 
@@ -34,6 +37,7 @@
 - Named once or twice: PE; DOE; gauge R&R; spec (garbled); ERP; PLM; CNC; manufacturing environment; project management (influencing, multitasking, communicating); medical device regulations.
 - Level differences he states: none explicit. The entry-level list drops PLC, PFMEA and Visio and adds CNC, manufacturing environment, project management and manufacturing regulations (20260421 1-5VIJJvgXk@12:01).
 - Changes over time: PFMEA, Visio, cross-functional work and interpreting drawings appear in both July 2025 lists and not afterwards. Lean / continuous improvement appears from November 2025. In November 2025 he removed vision inspection from the list as incorrect.
+- **Published list** (row updated 27 Mar 2026): the list he read out in April 2026: degree; industry; CAD (NX, Solid Edge); CNC; manufacturing; MS Office suite; project management (influencing, multitasking and the like); a continuous improvement environment (Lean, Six Sigma, process improvement, OPEX); manufacturing regulations (cGMP, medical device, ISO). PLC, PFMEA, Visio and MS Project are not in it, and the sheet has no separate entry-level row.
 - Role-specific advice in these items: of the technical items (PLC, CAD, SolidWorks, AutoCAD, ISO, ProE, GMP, DOE, gauge R&R, ERP, PLM and so on), only one to three are needed (20251114 04jkxOw9M7I@13:07). In July 2025 he said he had never recruited this role (20250707 QCdCyKR7jBU@06:09).
 - Citations: (20250707 QCdCyKR7jBU@06:09), (20250725 QiCt4tW1erY@08:31), (20251114 04jkxOw9M7I@13:07), (20260421 1-5VIJJvgXk@12:01)
 
@@ -58,6 +62,7 @@
   - Electrical: degree from an ABET-accredited university; MS Office (Word, Excel, Outlook, PowerPoint), required by more jobs than AutoCAD/Revit; AutoCAD and Revit (about 3/4 of jobs); communicating technical details to a non-technical audience (20261128 gIOEGcFVKOs@18:33).
 - Level differences he states: these are intern lists; see above.
 - Changes over time: none visible.
+- **Published list** (row "Electrical Engineering intern", updated 9 Nov 2026): the electrical list: degree from an ABET-accredited university; Microsoft Office (Word, Excel, Outlook, PowerPoint); AutoCAD, Revit; communicating technical details to a non-technical audience; working with others; taking direction and criticism.
 - Role-specific advice in these items: he called electrical a hot field in November 2026 (that person gets about 1 in 40).
 - Citations: (20251205 z9Dw43AML6Y@07:30), (20261128 gIOEGcFVKOs@18:33)
 
@@ -77,6 +82,7 @@
 - Named in both reviews: degree; FPGA systems; Verilog/SystemVerilog and VHDL ("Verilog or VHDL" in June; "SystemVerilog, VHDL" in July); DSP; agile/iterative development life cycle; cross-functional work; explaining complex technical issues to non-technical people (critical, he says in July); the industry and application plus one or two of its common basic tools.
 - Level differences he states: none; both people were about to graduate.
 - Changes over time: none visible.
+- **Published list** (row updated 18 May 2026): the same items as above; its second item reads FPGA (SystemVerilog or VHDL).
 - Role-specific advice in these items: companies rarely hire more than about 3 months ahead, which matters to a student graduating around August (recorded May 18) (20260601 RneSDlr9-VA@15:34).
 - Citations: (20260601 RneSDlr9-VA@15:34), (20260729 5LdNpGQOi6w@18:15)
 
@@ -86,6 +92,7 @@
 - Named in some reviews: KMZ (first two).
 - Level differences he states: none.
 - Changes over time: in November the mapping/CAD tools are "good to have some of"; the two December lists give them without that qualifier. Otherwise the same list.
+- **Published list** (row updated 4 Nov 2026): the same items as above, with KMZ in the list.
 - Role-specific advice in these items: he considers this a hot industry ("extremely hot", then "pretty hot"). He thinks even a bad resume should beat 1 in 50, though he would need to check (20261205 ihG9DWqBzcA@13:51).
 - Citations: (20261118 TN3msdBL2Ms@19:17), (20261205 ihG9DWqBzcA@13:51), (20261220 4-WoP8M8K6A@10:21)
 
@@ -97,6 +104,7 @@
   - 2026: type of battery (e.g. EV), CAD/SolidWorks/AutoCAD, MATLAB, battery safety standards, leadership (coaching, training or assisting others, not project lead), and a resume understandable to someone who didn't graduate high school.
 - Level differences he states: none beyond the master's/PhD requirement.
 - Changes over time: the 2026 list is more engineering-specific; in 2025 he could not find the exact title and used R&D scientist instead.
+- **Published list** (row "Battery Engineer", updated 28 Jan 2026): the 2026 list: master's or PhD; batteries and the type of battery; CAD, SolidWorks, AutoCAD, MATLAB; Microsoft Office; the battery industry (aerospace or EV); battery safety standards (UN 38.3, UL 1642/1973); leadership; wording that someone who did not finish high school could follow.
 - Role-specific advice in these items: he is not sure the 2026 list is 100% correct. He thought that person's 1 in 50 was effectively like 1 in 100, given few openings.
 - Citations: (20250821 DSOt2OeBzYY@13:30), (20260213 -3Y1lekgDBQ@14:44)
 
@@ -108,6 +116,8 @@
   - Metrology: degree; industry tools (e.g. GC-MS, LC-MS, cGMP from a past role), which are the most important; Microsoft Office.
 - Level differences he states: none; scientist and senior scientist share one list.
 - Changes over time: none visible.
+- **Published list** (row "Research Scientist", updated 2 Feb 2026, later than the last review in these notes): degree (PhD or master's); an understanding of industry processes; basic industry tools such as assays; Microsoft Office; cross-functional work; troubleshooting; reading documents, schedules and manuals.
+  - Row "R&D Scientist / Research Scientist" (undated): degree; industry (biomedical, aerospace); knowledge of the topic (microbiology, immunology, biochemistry); basic tool use such as mass spectrometry; Microsoft Office (Excel, Word, Outlook) and documentation skills; cross-functional work; lab experience; testing.
 - Role-specific advice in these items: he said the biomedical market was down in February 2025; that person's 75 to 1 was a "c minus".
 - Citations: (20250206 Ku-A2cwkzKg@17:59), (20250715 3jmN87l13Ug@07:38)
 
@@ -117,6 +127,7 @@
 - Named once: glass washer, DI systems, MS Office as a whole (July).
 - Level differences he states: none.
 - Changes over time: none visible; the lists are near-identical.
+- **Published list** (row updated 24 Jul 2026): the same items as "Named in both reviews" above.
 - Role-specific advice in these items: none beyond the list. The August review was a second submission after a first he called "horrendous".
 - Citations: (20260729 5LdNpGQOi6w@11:20), (20260811 PxMjklAkvYs@29:11)
 
@@ -182,7 +193,7 @@
 - Geologist: degree; field work, field surveys, data collection; sedimentology, stratigraphy, structural geology, hydrogeology; GIS and CAD; Microsoft Office (Excel, Word, PowerPoint; critically important); geological analysis; environmental regulations (NEPA, CERCLA); OSHA certification or willingness to obtain it, or use of proper PPE; driver's license. (20250305 ZZ-_VHL97aU@00:00)
 - Environmental scientist / botany: degree, MS Office, experience with plants and trees, working with others/customer service, multitasking. Arborist roles had almost no applicants; many "environmental scientist" jobs need a master's/PhD. (20260206 DTxdaj3wa5s@23:52)
 - Lab tech: Word, Excel, PowerPoint, data entry, multitasking, following instructions (being led, not leading), basic math; industry items (chemistry, cGMP, HVAC). (20250702 rSZ8oycjwuM@00:00)
-- Research assistant (AI niche): degree in progress and/or high school diploma; report writing; industry experience (AI); presenting findings to non-technical people at all levels; meeting deadlines; attention to detail; Microsoft Office (Outlook, Excel, Word, PowerPoint). (20260720 JxARz0sFv24@30:03)
+- Research assistant (AI niche): degree in progress and/or high school diploma; report writing; industry experience (AI); presenting findings to non-technical people at all levels; meeting deadlines; attention to detail; Microsoft Office (Outlook, Excel, Word, PowerPoint). (20260720 JxARz0sFv24@30:03). **Published list** (row updated 1 Jul 2026): the same items.
 - Research coordinator: bachelor's or master's (arguably one of the most important); research procedures and methodology; admin support with manuscripts or presentations; study recruitment; conducting interviews; medical records. (20250513 -Gr_IUkW_SU@09:54)
 
 ### Health and pharma
@@ -192,7 +203,13 @@
 - EHR (electronic health records) trainer: Epic, Epic credentialed trainer certification (either), EMR, learning styles, patient needs, education, Microsoft Word, Excel, PowerPoint (OneNote and Teams are extras). Few applicants for these jobs, so 1:75 should be better than 1:50 (his guess). (20250513 -Gr_IUkW_SU@06:19)
 - Pharma territory manager: valid driver's license (huge), B2B, Microsoft Office (Word, Excel, PowerPoint, Outlook, Teams), outside sales, previous success, some pharmaceutical terms (which this person lacked). (20250515 fFXde6F9Fu0@20:30)
 - Medical information specialist: license (RN, RPh, PharmD) as critically important; basic computer skills; phone skills; previous healthcare/pharma experience; Microsoft Office (Excel, Word, PowerPoint; SharePoint and Adobe nice); Viva; CRM; multitasking. He assumed the job was in the US. (20250901 YnA93gPmgfo@15:18)
-- Health information specialist: high school (plus a little college), healthcare/medical records experience, MS Outlook, Excel, Word, customer service, healthcare knowledge such as HIPAA. (20251028 ISogIin_EwA@11:37)
+- Health information specialist: high school (plus a little college), healthcare/medical records experience, MS Outlook, Excel, Word, customer service, healthcare knowledge such as HIPAA. (20251028 ISogIin_EwA@11:37). **Published list** (undated row): the same items.
+
+## Titles only in his published list
+
+His spreadsheet has rows for these job titles, and the notes hold no review of them. Each list is given as read on 26 December 2026.
+
+- **Controls engineer** (row "Controls Engineer (PLC?)", undated): degree; PLC (Allen-Bradley, Siemens); robots (ABB); coding knowledge (C#, Python, SQL); assembling, operating and troubleshooting robotics and electromechanical systems; EPICS, I/O; HMI/SCADA systems (FactoryTalk View, Ignition, Wonderware); CAD software (SolidWorks, Onshape); FAT/SAT; specific certifications (ISO and the like). A shorter list for PLC engineers is under "Roles reviewed only once" in 14-roles-software.md.
 
 ## Unclear
 - Terms the notes mark as unclear or "as heard": "rig" for MSL (20240903 tNcfqQkinTs@00:01); ICH and WHODrug (20250220 BQJfR6jMENs@14:41); VigilanceFlow (20250617 qh9jXmh1Mkc@00:00); Ansys Fluent (20250319 FAypkLfpy0c@22:13); further power engineering acronyms (20250224 L0Q21NnkE54@10:06); "spec" (caption "spec mees") for manufacturing (20251114 04jkxOw9M7I@13:07).

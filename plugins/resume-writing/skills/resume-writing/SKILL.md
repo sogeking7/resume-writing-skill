@@ -5,7 +5,7 @@ description: Write, rewrite, review, grade and tailor resumes (CVs), and diagnos
 
 # Resume writing: the Headless Headhunter method
 
-This skill holds one recruiter's method for resumes and job searches, as he teaches it in his resume reviews on YouTube. The notes cover all 801 public videos from 27 June 2024 to 25 December 2026. Use it to write and review resumes his way, and to answer questions about what he says.
+This skill holds one recruiter's method for resumes and job searches, as he teaches it in his resume reviews on YouTube. The notes cover all 801 public videos from 27 June 2024 to 25 December 2026, and were compared with the documents he publishes on his site: his written guide (August 2026), his resume template, his example resume and his spreadsheet of requirement lists (read on 26 December 2026). Use it to write and review resumes his way, and to answer questions about what he says.
 
 This is the compact edition of the skill. It holds the method, eight topic guides, the review method and the latest requirement list for each job title. What it leaves out is listed under "Not in this edition" at the end.
 
@@ -107,7 +107,7 @@ Use `references/05-bullets.md` for a bullet, and the file for the section in the
 
 ### D. Choose a target, or say what a role needs
 
-Use `references/06-keywords-tailoring-job-titles.md` for how to choose and how to build the list, and the role's file in `references/roles/` for his list. Give the most recent list, say when it dates from, and mention the items he calls nice to have separately. If the role is not in these files, say that this edition has no list for it (roles he reviewed only once are left out) and build the list from postings.
+Use `references/06-keywords-tailoring-job-titles.md` for how to choose and how to build the list, and the role's file in `references/roles/` for his list. Give his latest list, say when it dates from, and mention the items he calls nice to have separately. Where the entry also has a "Published list" line, the note under the role table says which of the two is the latest. If the role is not in these files, say that this edition has no list for it (roles he reviewed only once are left out) and build the list from postings.
 
 ### E. Diagnose a search that gets no interviews
 
@@ -170,6 +170,7 @@ Say so when one of these affects the work. Do not present either side as fixed.
 - **A job that lasted between three and four years.** He gives no separate figure; his December 2026 wording keeps three bullets until four years.
 - **Two titles at one company.** In notes of May to August 2025 each role is listed under the company. In his two latest reviews of such a resume he merges them: the latest title, with the promotion noted in the first bullet (December 2025), and one line with the senior title (17 December 2026). Both were titles in the same line of work; for different kinds of work at one company there are only the 2025 notes (`references/06-keywords-tailoring-job-titles.md`, part 8).
 - **An unfinished degree, the OPT line and the approved I-140 line.** His advice on the first two changed during 2026, and for the I-140 the place moved from a summary line (July 2026) to the header line (September 2026). The files give the latest position with its date (`references/07-education-certifications-projects-new-grads.md`, `references/03-header-location-work-authorization.md`).
+- **His written guide and the videos.** The guide (20 August 2026) and the template differ from the videos on a few figures: the first read is 15 seconds in the guide and 20 in the videos since July 2025; 100 applications per interview is an F in the guide and about a D minus in the videos; the graduation year is dropped after three years in the guide and after two to three in the videos. These files follow the later videos; the complete edition lists each difference.
 
 ## Reference files
 
@@ -189,7 +190,7 @@ Paths are relative to this skill's folder. Open a file when the task touches its
 | `references/09-job-search-strategy.md` | Ratios and the yardstick for each group, how many applications, when and where to apply, networking, cover letters, LinkedIn, differences by field and country |
 | `references/review-method.md` | Any review, grade or "roast" |
 
-**Role requirements** (`references/roles/`; what he says each job title needs; where an entry marks a list as most recent, use that one)
+**Role requirements** (`references/roles/`; what he says each job title needs; the note under the table says which list to use)
 
 | File | Roles |
 |---|---|
@@ -200,7 +201,9 @@ Paths are relative to this skill's folder. Open a file when the task touches its
 | `roles-business-other.md` | Finance and accounting, credit, underwriting, actuarial, policy analyst, administration, human resources and recruiting, marketing, communications, customer success and support, sales, logistics and procurement, senior executives, retail |
 | `roles-engineering-science-health.md` | Mechanical, mechatronics, manufacturing, electrical, hardware and FPGA engineers, battery and research scientists, lab manager, drug safety, sales engineer |
 
-Each role file opens with a list of the roles it contains. If a role is not there, search the other role files before saying that this edition has no list for it.
+If a role is not in the file that the table names, search the other role files before saying that this edition has no list for it. A title he never reviewed can still be under "Titles only in his published list" at the end of a role file.
+
+Which list to use: the entry's latest list from the videos (its "Most recent list" line where it has one), unless the entry's "Published list" line is dated after his last review of the role, which is the end of the date range in the entry's heading. A "Published list" line is the row for that job title in his public spreadsheet: his own written list, with the row's own date. Use the later of the two and mention the other where they differ. A row with no date or no year cannot be ordered, so use the list from the videos there and say what the row adds or changes. A title that is only under "Titles only in his published list" has no review behind it: give the row and say so.
 
 In the guides and role files, a date in parentheses such as "(Jun 2026)" is the month of the video in which he said it. A tag such as `[R12]`, `[02:R12]`, `[S2 Gaps]` or `[Section 4, By field]` is the number of a rule or section in the full chapter that the guide was made from, not a part of the guide itself. The full chapters are not in this edition, so a tag is only a pointer for someone who has the complete edition.
 
@@ -210,13 +213,15 @@ This compact edition is sized for the plugin directory. The complete edition als
 
 - the full chapter behind each guide, with how often he said each thing and the points he made only once or rarely;
 - guides on the hiring process and on interviews, salary, AI tools and scams, and a list of every figure he gives;
-- the earlier versions of each role's list, the roles he reviewed only once, and the rules that apply only to particular kinds of role;
-- a glossary of his expressions and two casebooks of his reviews from August to December 2026.
+- in the role files: the list of roles in each file, merged titles, items named once or twice, the earlier versions of each list, patterns across roles, unclear points, the roles he reviewed only once, and the rows of his published sheet that repeat a list or hold an older or country version;
+- the rules that apply only to particular kinds of role;
+- a glossary of his expressions, two casebooks of his reviews from August to December 2026, and a comparison of his written guide, template and example resume with the videos.
 
 It is in the project's repository, https://github.com/sogeking7/resume-writing-skill, with notes on every video. When a question needs something that is not here, say so and name the repository. Do not fetch it yourself unless the user asks.
 
 ## Limits
 
-- The notes come from automatic captions of the videos and from sampled frames of his template. About 147 members-only videos could not be read.
-- The notes stop on 25 December 2026. He revises his role lists about every three months, so check a list against current postings.
+- The notes come from automatic captions of the videos and from sampled frames of his template, compared with the guide, template, example resume and spreadsheet he publishes. About 147 members-only videos could not be read.
+- The notes stop on 25 December 2026. He revises his role lists about every three months, so check a list against current postings. His newest lists are in his own spreadsheet, the "Keyword List" link on the Resume Resources page of headlessheadhunter.org.
 - He says his lists and ratios are for the United States, and that his standard format is not for job hoppers or the most senior executives. He does not recruit for the very large technology companies and says their practices differ (June 2025); later he says the resume for them is the same and only the interview differs (September 2026).
+- His written guide (August 2026) says the method works for every job except lawyers and medical doctors.

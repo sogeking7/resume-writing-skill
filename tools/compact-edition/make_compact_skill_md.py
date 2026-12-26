@@ -12,7 +12,7 @@ rep('Use it to write and review resumes his way, and to answer questions about w
     'Use it to write and review resumes his way, and to answer questions about what he says.\n\n'
     'This is the compact edition of the skill. It holds the method, eight topic guides, the review method and the latest requirement list for each job title. What it leaves out is listed under "Not in this edition" at the end.\n')
 
-rep('If he never reviewed the role, say so and build the list from postings.',
+rep('If the role is in none of the role files, say that neither his reviews nor his published list cover it, and build the list from postings.',
     'If the role is not in these files, say that this edition has no list for it (roles he reviewed only once are left out) and build the list from postings.')
 
 rep('Use `references/17-numbers-cheat-sheet.md` for the yardstick of each group.',
@@ -30,13 +30,15 @@ rep('| `references/09-job-search-strategy.md` | Ratios, how many applications, w
 rep('**Topic guides** (condensed and checked against the chapters; each ends with a checklist)',
     '**Topic guides** (condensed and checked against the full chapters; the points he made only once or rarely are left out)')
 
-rep('**Role requirements** (`references/roles/`; what he says each job title needs, with the list as it changed; use the most recent list)',
-    '**Role requirements** (`references/roles/`; what he says each job title needs; where an entry marks a list as most recent, use that one)')
+rep('**Role requirements** (`references/roles/`; what he says each job title needs, with the list as it changed; the note under the table says which list to use)',
+    '**Role requirements** (`references/roles/`; what he says each job title needs; the note under the table says which list to use)')
 
 rep('| `role-specific-rules.md` | Rules that apply only to particular kinds of role |\n', '')
 
-rep('Each role file opens with a list of the roles it contains and ends with the roles he reviewed only once. If a role is not there, search the other role files before saying he did not cover it.',
-    'Each role file opens with a list of the roles it contains. If a role is not there, search the other role files before saying that this edition has no list for it.')
+rep('Each role file opens with a list of the roles it contains and ends with the roles he reviewed only once and, in three files, the job titles that appear only in his published list. If a role is not there, search the other role files before saying he did not cover it.',
+    'If a role is not in the file that the table names, search the other role files before saying that this edition has no list for it. A title he never reviewed can still be under "Titles only in his published list" at the end of a role file.')
+
+rep('; `references/more/published-documents.md` lists each difference.', '; the complete edition lists each difference.')
 
 old_tail_start = '**Full chapters and other material** (open only when a guide does not answer the question, or the user wants the evidence or the history)'
 old_tail_end = 'The separate notes library made with this skill has the video and the minute for every statement.\n'
@@ -52,8 +54,9 @@ new_tail = (
     '\n'
     '- the full chapter behind each guide, with how often he said each thing and the points he made only once or rarely;\n'
     '- guides on the hiring process and on interviews, salary, AI tools and scams, and a list of every figure he gives;\n'
-    '- the earlier versions of each role\'s list, the roles he reviewed only once, and the rules that apply only to particular kinds of role;\n'
-    '- a glossary of his expressions and two casebooks of his reviews from August to December 2026.\n'
+    '- in the role files: the list of roles in each file, merged titles, items named once or twice, the earlier versions of each list, patterns across roles, unclear points, the roles he reviewed only once, and the rows of his published sheet that repeat a list or hold an older or country version;\n'
+    '- the rules that apply only to particular kinds of role;\n'
+    '- a glossary of his expressions, two casebooks of his reviews from August to December 2026, and a comparison of his written guide, template and example resume with the videos.\n'
     '\n'
     'It is in the project\'s repository, https://github.com/sogeking7/resume-writing-skill, with notes on every video. When a question needs something that is not here, say so and name the repository. Do not fetch it yourself unless the user asks.\n'
 )

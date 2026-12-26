@@ -5,9 +5,10 @@ The complete edition of the resume-writing skill. It holds everything in the com
 - the full chapter behind each topic guide, with how often he said each thing and the points he made only once or rarely;
 - guides on the hiring process and on interviews, salary, AI tools and scams, and a list of every figure he gives;
 - the earlier versions of each role's requirement list, the roles he reviewed only once, and the rules that apply only to particular kinds of role;
+- every row of the requirement spreadsheet he publishes, compared with the lists from the videos, and a comparison of his written guide, template and example resume with the videos;
 - a glossary of his expressions and two casebooks of his reviews from August to December 2026.
 
-It holds about 1.9 MB of text in 36 files. The plugin directory accepts at most 500 KiB of text from publishers that are not verified organisations, so this edition installs from this repository only:
+It holds about 1.9 MB of text in 37 files. The plugin directory accepts at most 500 KiB of text from publishers that are not verified organisations, so this edition installs from this repository only:
 
 ```text
 /plugin install resume-writing-complete --marketplace sogeking7/resume-writing-skill

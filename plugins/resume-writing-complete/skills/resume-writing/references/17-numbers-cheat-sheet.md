@@ -530,7 +530,7 @@ These are his statements, not legal advice.
 ### Resume length and history shown `[1.41]`
 
 - **Pages, now:** a page and a half is fine for someone working since 2019 (Nov 2026); 2, 3 or 4 pages are acceptable (Oct 2026). Earlier: four pages overlong (Sep 2024); a page and a half acceptable (Mar and May 2025).
-- **History, now:** 12 years at most for individual contributors (Nov 2026). Earlier: 10 years (Mar 2025, Jun 2026).
+- **History, now:** 12 years at most for individual contributors (Nov 2026). Earlier: 10 years (Mar 2025, Jun 2026). His template (Jul 2025) and written guide (Aug 2026) say 12.
 - Only the first three roles get looked at (Mar 2026). One review gave 9 to 11 sentences for a whole resume (Jul 2026).
 
 ### Bullets per job `[1.42]`

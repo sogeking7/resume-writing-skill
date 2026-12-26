@@ -2,13 +2,13 @@
 
 This file covers how the resume looks, the order of its sections and entries, how long it is, and small writing conventions (dates, commas, acronyms, tense).
 Read it before you build a resume, and when you review the layout, order or length of an existing one.
-Source: chapter 02-format-length-order of the notes library (in the complete edition of the skill, not in this one), plus direct observations of his template on screen (videos of 22 October 2025 and 19 March 2026). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 02-format-length-order of the notes library (not in this edition), plus direct observations of his template on screen (videos of 22 October 2025 and 19 March 2026). It reflects his position as of December 2026 unless a line says otherwise.
 
 Tags: `[02:R12]` is rule 12 of the chapter. `[02:2]`, `[02:3]`, `[02:4]` and `[02:5]` are its sections on rare points, changes, role differences and unclear notes. `[on-screen template]` is what the video frames show.
 
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
-Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
+Compact edition: the points he made only once or rarely are left out of this file.
 
 ## Contents
 
@@ -272,7 +272,7 @@ What changed: the start date and coursework are gone, and the check takes one sh
 - **Limit the history to the last 12 years, and cut unrelated items.** `[02:R37]` Also remove short stays that look like job hopping, and internships once the person has full-time or contract work.
   - Why: the resume is a snapshot, not a full history.
   - Applies to: individual contributors and VPs. High-level directors may show 20 to 30 years.
-  - Earlier: 10 years (March 2025 and June 2026). It has been 12 since September 2026.
+  - Earlier: 10 years in videos of March 2025 and June 2026, and 12 since September 2026. His template (July 2025) and his written guide (August 2026) say 12.
 - **Group several roles at one company, or several short contracts, under one entry.** `[02:R38]` For one company, give the company and dates, then each role (May to August 2025). For short contracts or freelance work, use one entry with a summary sentence and the best bullets. Why: separate entries are hard to read, and grouping shows that you stayed. Consecutive internships on one project can also be combined.
   - Later he merged titles in the same line of work: the latest title, with the promotion noted in the first bullet (December 2025), then two titles on one line with the senior title, explaining the timing if asked (17 December 2026, the latest). See `06-keywords-tailoring-job-titles.md`, part 8.
   - Do not merge a part-time and a full-time role at one company, because all of it will look part-time (September 2025).

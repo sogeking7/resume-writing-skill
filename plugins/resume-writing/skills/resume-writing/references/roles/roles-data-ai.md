@@ -3,11 +3,7 @@
 - basis: 551 note items; date range: 2024-09-24 to 2026-12-25
 - All review counts are rough (counted by scanning). Many reviewed people named two or three target roles; they are counted under the role he actually judged them against.
 - "Version" below means the list he was reading out in that period. The date boundaries are the first and last items in this file that show that list; lists overlap a little at the edges.
-- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points. A single numbered item under "Changes over time" is the last of a longer list.
-
-## Contents
-
-- **Roles:** Data analyst; Senior or lead data analyst; Healthcare data analyst; Data analyst intern; Data scientist; Lead or senior data scientist, and data science manager; Data science intern; Machine learning engineer; Machine learning intern; AI engineer; AI engineer intern; Data engineer; Data engineer intern; Analytics engineer; Business intelligence analyst / engineer; Business analyst / business data analyst; Quantitative developer; Quantitative developer / trader intern; Quantitative analyst; Data entry; Software engineer / full stack with AI or ML; Software engineer intern with an AI/ML option
+- Compact edition: each entry keeps the role's latest list. A single sub-item under "Changes over time" is the last of a longer list.
 
 ## Roles
 
@@ -50,7 +46,6 @@
 
 ### Healthcare data analyst (≈7 reviews; 2025-09-10 to 2026-04-21)
 - Named in most reviews: the full data analyst list of the period plus healthcare terms, HL7 and HIPAA.
-- Level differences he states: none.
 - Changes over time: same as the data analyst list.
 - Role-specific advice: explain technical concepts, not just that you built the dashboard (Apr 2026). One international applicant went from somewhere between 500 and 1,000 applications per interview (he was unsure which) to about 25 (Sep 2025).
 
@@ -59,6 +54,7 @@
 - Named in some reviews: Tableau, Power BI, data visualization, pandas, NumPy, MS Office, PowerPoint.
 - Level differences he states: interns need only about 50% of the list, against about 75% normally (Sep 2025, Sep 2026). Industry may not matter for interns (Sep 2025).
 - Changes over time: from the long data analyst list (Jan 2025) to a short basic list plus teamwork and direction/criticism (from Aug 2025). AI tools appear in Sept 2026.
+- **Published list** (row "Data Analyst Intern", dated 8/14, no year given): the list he read out in September 2026: degree; SQL, Python, Power BI, Tableau, Excel, MS Office, PowerPoint, AI tools, R, and industry if you have it; working with others; taking direction and criticism.
 - Role-specific advice: show current enrolment with the degree (key) (Jan 2025). Missing the core tool items means not really moving forward (Mar 2026; exact count unclear). Say what the data was used for, not how it was obtained (Sep 2026). His list was based on multiple company postings (Mar 2026).
 
 ### Data scientist (≈85 reviews; 2024-09-24 to 2026-12-23)
@@ -82,7 +78,6 @@
 - Level differences he states:
   - Lead as an individual contributor: leading cross-functionally, dotted-line reports, stakeholders (Aug 2025); took charge, led product, trained people (Oct 2025).
   - Manager: hiring, firing, performance reviews, number of people led, budget, timelines, deadlines, buy-in from senior stakeholders, cross-functional/matrix work, growth (Oct 2025).
-- Changes over time: none visible.
 - Role-specific advice: include lead content if going for lead (Jul 2025).
 
 ### Data science intern (≈9 reviews; 2024-12-09 to 2026-08-24)
@@ -90,6 +85,7 @@
 - Named in some reviews: R or Java, OOP; cloud; REST APIs; Git; Excel; Tableau; communicating tech to non-technical people.
 - Level differences he states: a master's intern needs only about 50 to 60% of the data scientist list, in less depth (Mar 2025). The share expected depends on the degree (Mar 2026). Teamwork and criticism matter less for a master's student (Sep 2025).
 - Changes over time: none clear beyond the full-time list changes.
+- **Published list** (row dated 8/5, no year given): degree; basic knowledge of SQL, Python, machine learning, pandas, NumPy, scikit-learn, TensorFlow and PyTorch; Power BI dashboards; working with others; taking direction and criticism.
 - Role-specific advice: among ML/AI/LLM/NLP the word "AI" is the primary one; SQL is also primary (Sep 2025).
 
 ### Machine learning engineer (≈60 reviews; 2025-01-09 to 2026-08-18)
@@ -161,26 +157,24 @@
 - Named in some reviews: CI/CD; data modeling; data warehousing (especially Snowflake); data structures; data pipelines (extra credit); Power BI.
 - Level differences he states: basics only; pipelines, visualization, Git and Databricks were not dealbreakers in May 2026 (May 2026).
 - Changes over time: Git, CI/CD, data modeling and Snowflake are listed by Sept 2026.
+- **Published list** (row updated 9 Sep 2026): degree; Python or Java; SQL; cloud with its service names (AWS and S3); CI/CD; Git; data modeling; data warehouse (Snowflake); ETL/ELT; data structures; working with others; taking direction and criticism; extra credit: MATLAB, AI, pipelines.
 - Role-specific advice: Python preferred over Java in the US (Nov 2026).
 
 ### Analytics engineer (≈7 reviews; 2026-01-06 to 2026-12-13)
 - Named in most reviews: degree; SQL; Databricks; PySpark; data engineering; SDLC (building, testing, coding); Python; cloud; BI/visualization tools (Tableau, Looker, Power BI); a little AI; CI/CD; large data sets; database systems (MongoDB, Microsoft SQL); working with technical and non-technical stakeholders.
 - Named in some reviews: ETL, ELT, data governance as extra credit.
-- Level differences he states: none.
 - Changes over time: the Dec 2026 list is shorter: degree, SQL, ETL, data pipelines, dashboards with BI tools, cross-functional, Snowflake/Redshift/BigQuery, explaining to non-technical customers and stakeholders. ETL moved from extra credit to core.
+- **Published list** (row updated 25 Nov 2026): the December 2026 list: degree; SQL, ETL, data pipelines; building dashboards with BI tools (Tableau or Looker); cross-functional work; Snowflake, Redshift, BigQuery; explaining complex topics to non-technical customers and stakeholders; nice to have: AI, Python, cloud.
 - Role-specific advice: building dashboards with BI tools is the main difference from a data engineer (Dec 2026). About 75% needed (Jan 2026).
 
 ### Business intelligence analyst / engineer (≈4 reviews; 2025-07-03 to 2025-10-15)
 - Named in most reviews: degree; SQL; Power BI, Tableau; data visualization; MS Office and Excel; talking to customers/stakeholders and explaining complex topics; industry.
 - Named in some reviews: Python; ETL and data warehouse (between bonus and needed).
-- Level differences he states: none.
-- Changes over time: none visible.
 - Role-specific advice: Excel (pivot tables, VLOOKUP) was in every description (Aug 2025).
 
 ### Business analyst / business data analyst (≈2 full lists; 2024-11-27 to 2025-12-19)
 - Named in both: SQL; Tableau; Power BI; Excel, Word, PowerPoint; cross-functional work from individual contributors up to managers; explaining complex topics to non-technical people; several projects or deadlines.
 - Changes over time: too few to say.
-
 ### Quantitative developer (≈6 reviews; 2025-02-05 to 2026-12-03)
 - Named in most reviews: Python and/or C++; NumPy, pandas; finance / trading / financial markets; explaining complex topics to non-technical people; degree.
 - Named in some reviews: Linux; financial markets and options; infrastructure/architecture; ML; CI/CD.
@@ -191,6 +185,7 @@
 ### Quantitative developer / trader intern (≈3 reviews; 2025-05-30 to 2026-09-23)
 - Named in most reviews: degree; Python and/or C++; finance, markets, trading; works well with others; takes direction and criticism.
 - Level differences he states: an intern needs only about 30 to 40% of the quant developer list, except the degree, teamwork and direction/criticism (Jan 2026).
+- **Published list** (row "Quantitative Developer Intern", updated 4 Sep 2026): degree (CS, math or similar); Python, C++, C#; Linux; finance theory; quantitative, systematic trading; financial markets and the trading industry; communicating technical details to a non-technical audience; working with others; taking direction and criticism.
 - Role-specific advice: trader roles want a trader who codes some, not a master coder; clubs or personal trading count (May 2025). Quant needs different qualifications from software engineering (Jun 2026).
 
 ### Quantitative analyst (≈2 reviews; 2024-11-10 to 2025-02-19)

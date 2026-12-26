@@ -2,11 +2,7 @@
 - basis: 187 note items; date range: 2024-07-24 to 2026-12-10
 - Review counts below are hand tallies (approximate). "Most / some / once or twice" is relative to the number of reviews of that role.
 - Ratios such as "1 in 50" mean interviews per applications.
-- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points. A single numbered item under "Changes over time" is the last of a longer list.
-
-## Contents
-
-- **Roles:** IT help desk / IT support specialist; IT support / help desk intern; DevOps engineer; DevOps intern; Cloud engineer; Cybersecurity analyst / SOC analyst; Cybersecurity engineer / security engineer; Cybersecurity intern; GRC analyst; Application security engineer; Systems administrator; Network engineer; IT director / IT manager / head of engineering; IT project manager / IT program manager; Business systems analyst / IT analyst / systems analyst
+- Compact edition: each entry keeps the role's latest list. A single sub-item under "Changes over time" is the last of a longer list.
 
 ## Roles
 
@@ -69,6 +65,7 @@
 - Level differences he states: senior has the same needs as junior (Jun 2026). Interns: see below.
 - Changes over time:
   - From 2026-10-02: degree, Jira and communicating technical details to non-technical audiences (called critical or huge) are added; GitHub Actions, Helm, Databricks and monitoring tools are no longer named (Oct 2026, Nov 2026).
+- **Published list** (row updated 18 Sep 2026): the list read out from 2 October 2026: degree; DevOps; cloud with its keywords; Linux; Jira; CI/CD pipelines; Kubernetes; infrastructure as code (Terraform, Ansible); communicating technical details to a non-technical audience cross-functionally; Bash, PowerShell, Python.
 - Role-specific advice in these items:
   - About 75% of the keywords is enough (Mar 2025, Jul 2025, Apr 2026).
   - Name a cloud service or two, but do not overload (Apr 2026).
@@ -84,6 +81,7 @@
 - Named in some reviews: Kubernetes, Terraform, Git/GitHub, scripting or coding languages.
 - Level differences he states: an intern needs only part of the full-time DevOps list: roughly 30–40% against the normal 75% (Aug 2025), later about 40–50% (Jul 2026).
 - Changes over time: the share needed moved from 30–40% (August 2025) to 40–50% (July 2026, most recent).
+- **Published list** (row updated 14 Jan 2026): degree; basic knowledge of DevOps, meaning Git, CI/CD, cloud, Linux/Unix, SDLC, infrastructure as code, Terraform, Docker and a back-end language; working with others; taking direction and criticism.
 - Role-specific advice:
   - Tech stack keywords are more stringent than for general software engineering (Nov 2024).
   - Cloud should come first (Jan 2026).
@@ -92,9 +90,9 @@
 ### Cloud engineer (≈11 reviews; 2025-08-13 to 2026-11-26)
 - Named in most reviews: degree; one cloud (AWS most often, or Azure/GCP) with its service names; CI/CD; infrastructure as code (Terraform, CloudFormation); Python, Bash, PowerShell; Agile.
 - Named in some reviews: SQL; Git/GitHub; SDLC; EC2, S3, RDS, Lambda (or Azure/GCP equivalents); Kubernetes; Linux, Windows; certifications; DevOps; explaining complex topics to non-technical stakeholders; Ansible; monitoring with Prometheus and Grafana; CloudWatch; troubleshooting, monitoring and optimising; VPCs, DNS, security groups, firewalls. Nice to have: MS Office, AWS CDK, clearance.
-- Level differences he states: none explicit.
 - Changes over time:
   - October to November 2026: certs, "cloud infrastructure", Ansible, Prometheus/Grafana; clearance and "DevOps" as nice to have; SQL and the non-technical communication item are not named (Oct 2026, Nov 2026).
+- **Published list** (row "Cloud Engineer", updated 14 Oct 2026): the October to November 2026 list: degree and certs; Azure or AWS with its keywords; cloud infrastructure; CI/CD; Agile; Ansible; infrastructure as code (Terraform); Python, Bash, PowerShell; monitoring platforms (Prometheus, Grafana); nice to have: clearance, DevOps.
 - Role-specific advice in these items:
   - About 75% needed (Aug 2025, Feb 2026).
   - Pick one cloud and swap the service names to match the target (Jul 2026, Oct 2026).
@@ -109,6 +107,7 @@
 - Level differences he states: he believes entry-level cyber roles are tough to get (Jun 2026). Interns: see below.
 - Changes over time:
   - From 2026-08-27: a SOC list: degree, certs (usually), SIEM, network, systems, regulations, security, firewalls, troubleshooting, DNS, MITRE ATT&CK, non-technical communication, threat hunting; Python, Bash, CI/CD and cloud only nice to have (Aug 2026, Oct 2026).
+- **Published list**: two rows. "SOC Analyst / Cyber Security Analyst" (updated 10 Aug 2026) is the SOC list of 27 August 2026 above; the regulations it names are NIST, ISO, PCI-DSS, FERPA, GLBA, GDPR, HIPAA, FTC and privacy laws. "Cybersecurity Analyst" (updated 5 Aug 2026) is the expanded analyst list of September 2026: degree; industry and clearance (DoD, military, ISO, HIPAA); certifications (CompTIA Security+, CEH, CISSP, OSCP, GIAC); security regulations (NIST, ISO, HIPAA); Python; PowerShell; SIEM tools; threat detection; incident response; GRC; Archer; communicating security risks clearly to non-technical stakeholders; Jira; and a last line with MITRE ATT&CK, cloud and AI.
 - Role-specific advice in these items:
   - Share of the list needed: about 50% for cyber, versus the usual 75% (Oct 2025); 30–45%, later in the same video "like 50%", because roles vary widely and the market is relatively good (Mar 2026); roughly 65–75% plus one or two particular things (Apr 2026); about 75% (May 2026, most recent).
   - Communicating to non-technical people is called the most important item (Sep 2026).
@@ -120,7 +119,6 @@
 ### Cybersecurity engineer / security engineer (≈6 reviews; 2024-11-21 to 2026-11-20)
 - Named in most reviews: degree; certifications (CISSP, CISM, CompTIA); cloud; Python, PowerShell, Bash; vulnerability management / security risk; NIST or ISO.
 - Named in some reviews: firewalls, IDS, IPS; endpoint security / EDR; SIEM; identity and access management (IAM); threat detection and monitoring; contingency planning; clearance (nice to have); communicating technical details to non-technical audiences; Linux, Windows, macOS.
-- Level differences he states: none.
 - Changes over time: October and November 2026 share a stable list: degree, certs, clearance, cloud, IAM, NIST, SIEM, PowerShell/Bash/Python, risk/vulnerability, contingency planning, threat detection and monitoring, non-technical communication (Oct 2026, Nov 2026).
 - Role-specific advice: you do not need everything (Nov 2024); only about 50%, usually one per group, except the degree (Aug 2025). Python/PowerShell is in nearly every posting (same item). Certifications are very important (Nov 2024).
 
@@ -136,7 +134,7 @@
   - Case: one interview in the first 15 applications, then none in over a hundred after the resume was made more complicated (Aug 2026).
 
 ### GRC analyst (≈7 reviews; 2025-10-13 to 2026-10-21)
-- Named in most reviews: GRC; security compliance; SOC or ISO or HIPAA (any one); cloud and IT certifications; AI governance; cross-functional work; NIST; CIS; audit; Microsoft tools (Excel, SharePoint, Word); navigating documentation; speaking to non-technical teams and stakeholders (big).
+- Named in most reviews: GRC; security compliance; SOC or ISO or HIPAA (any one); cloud and its certification; AI governance; cross-functional work; NIST; CIS; audit; Microsoft tools (Excel, SharePoint, Word); navigating documentation; speaking to non-technical teams and stakeholders (big).
 - Named in some reviews: other certifications (CISA; CompTIA).
 - Level differences he states: none explicit; the more senior review stressed audits, assessments and writing standards (Oct 2025).
 - Changes over time: the list is stable from November 2025 to April 2026. The October 2026 review merges it with the cybersecurity analyst list (Oct 2026).
@@ -145,7 +143,6 @@
 ### Application security engineer (≈3 reviews; 2026-08-31 to 2026-12-07)
 - Named in most reviews (all three): degree; certifications (some); SDLC; threat modeling; security testing; OWASP Top 10; secure code review; CI/CD; SAST and DAST; vulnerability scanning; security tooling; API security; communicating to non-technical people (critical in the latest). Also DevSecOps (first two) or DevOps (latest).
 - Named in some reviews / once or twice: nothing further; the rest is nice to have.
-- Level differences he states: none.
 - Changes over time: "DevSecOps" in the first two, "DevOps" in the December notes. The first two insist on CI/CD with security, not just CI/CD; the third note says only CI/CD.
 - Role-specific advice: the OWASP note conflicts: no need to spell it out (Aug 2026) versus written out (Sep 2026). Market "very hot" (Dec 2026).
 
@@ -159,8 +156,8 @@
 ### Network engineer (≈7 reviews; 2025-02-04 to 2026-12-10)
 - Named in most reviews: routing; switching; firewalls; VLANs; VPNs; WLAN/wireless; WAN/LAN; core protocols (TCP/IP, DNS, DHCP); Cisco; certifications (CCNA, CCNP or VMware Certified Professional; any one).
 - Named in some reviews: Palo Alto firewalls (PAN-OS, GlobalProtect, WildFire), "very popular"; explaining technical details to non-technical people (late 2026).
-- Level differences he states: none.
 - Changes over time: non-technical communication appears from November 2026, when he wants it even if postings do not list it (Nov 2026), and is in the December list. The December list prefers Cisco, with Palo Alto or Juniper followed by product words, and adds a degree (Dec 2026).
+- **Published list** (row updated 4 Nov 2026): the December list in full: degree; Cisco (preferred), Palo Alto or Junos, each followed by a product word; troubleshooting; "network …" phrases; firewalls; explaining complex topics to non-technical people cross-functionally; how you solved complex technical problems; TCP/IP, DNS, DHCP, VLANs, routing, switching, VPN technologies, wireless. It names no certification and no WAN/LAN.
 - Role-specific advice:
   - Share needed: about 50% (Oct 2025); 75% (Mar 2026); 75% with at least the first group: routing, switching, firewalls, VLANs, VPNs etc. (Mar 2026); 60–70% would be a win (Nov 2026, most recent).
   - He says he has barely recruited this role (Feb 2025, Dec 2026).
@@ -169,7 +166,6 @@
 - Named in most reviews: hiring, firing, performance reviews (also coaching) as the key words of management, "100%" and the "gold standard"; how you led and solved company problems with people, and the results; explaining technical matters to non-technical people, or talking with stakeholders; the specific IT domain and industry.
 - Named in some reviews: cross-functional or matrix leadership; certifications by type (CISSP, PMP, AWS/cloud, cybersecurity); SDLC; scale (team size, total downline, number of people, duration); managing projects start to finish.
 - Level differences he states: hands-on managers show technical problems solved by training, delivering or doing; hands-off managers show hiring, firing, performance reviews (Dec 2024). A hands-off manager does not necessarily need to show how each skill was used (Nov 2024).
-- Changes over time: none visible.
 - Role-specific advice: judged more on qualifications than keywords (Jan 2025, Feb 2025). Director openings are less frequent (Dec 2024).
 
 ### IT project manager / IT program manager (≈3 reviews; 2024-12-12 to 2025-02-14)
@@ -181,6 +177,11 @@
 
 ### Business systems analyst / IT analyst / systems analyst (≈4 reviews; 2024-09-15 to 2026-01-08)
 - Named in more than one review: advanced Excel / Microsoft Office; communication with stakeholders and end users; cross-functional work; Agile.
-- Level differences he states: none.
-- Changes over time: none visible.
 - Role-specific advice: he adds cross-functional work when he sees it on the resume (Sep 2024).
+
+## Titles only in his published list
+
+His spreadsheet has rows for these job titles, and the notes hold no review of them. Each list is given as read on 26 December 2026.
+
+- **Cyber threat intelligence analyst** (row updated 16 Dec 2026): degree; certs; cyber threat analysis with actionable results; a vulnerability management platform (Rapid7, InsightVM, Tenable, Qualys); CVSS, EPSS, CISA KEV, vulnerability assessment, and "cyber …" phrases; analysing threat and vulnerability information and translating it for non-technical people, so that they understand the risk and can act on it.
+- **Network engineer intern** (row updated 21 Dec 2026): degree; certs; a basic understanding of networking fundamentals (TCP/IP, routing, switching, VLANs, LAN/WAN, DNS, DHCP); Python, Git, Linux; Microsoft Word, Excel, Outlook and PowerPoint; working with others; taking direction and criticism.

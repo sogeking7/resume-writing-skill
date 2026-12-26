@@ -2,11 +2,11 @@
 
 This file covers how to measure whether a resume works, how many applications to send, when and where to send them, and what to think about networking, cover letters and LinkedIn.
 Read it when a person reports application and interview numbers, asks why they get no interviews, or asks how to run a job search.
-Source: chapter 09-job-search-strategy of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 09-job-search-strategy of the notes library (not in this edition). It reflects his position as of December 2026 unless a line says otherwise.
 Tags: `[R4]` is rule 4 of the source chapter. `[Section 2]`, `[Section 3]` and `[Section 4, ...]` are that chapter's sections on rare points, changes over time, and differences by role, seniority or country. They are not parts of this file.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
-Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
+Compact edition: the points he made only once or rarely are left out of this file.
 
 ## Contents
 
@@ -131,6 +131,8 @@ His grades for the same group. The wording changes from video to video, so use t
 | 1 interview per 75 applications | D minus (2025, April 2026); once D (May 2026) |
 | 1 interview per 100 applications | about D minus (June 2026); "terrible" (October 2025); "not the worst" (August 2026) |
 | 1 interview per 150 applications or more | failing |
+
+His written guide (August 2026) is stricter at the bottom of this scale: 75 is a D, and 100 or more is an F.
 
 - **Aim for 1 interview per 7 applications. 50 is only the pass mark.** [R2]
   - Why: he says this is the average of people who follow his method completely. The notes give no explanation of how he measured it.
@@ -280,6 +282,7 @@ On career gaps: a gap under 2 years does not really matter. For a five-year gap 
   - LinkedIn (classic search): open "all filters", change to "most recent", show results. He warned in October 2026 that the classic search might disappear. In the AI search, type the title plus "jobs with under 100 applicants"; he likes that search less.
   - Indeed (classic search): use the "date" button.
   - Craigslist: mostly scams, but it has small-company and entry-level jobs found nowhere else. He put real postings at about 10% (June 2025) or 5% (February 2026).
+  - Remote roles: set the search location to "United States", not your own city, or fewer jobs appear (July 2025; written guide, August 2026).
   - Search with the full title. The full words and the abbreviation return different numbers of jobs.
   - The board or the company's site: no difference in most cases, both reach the same ATS (June 2026). Earlier (May 2025) he preferred the company site.
 

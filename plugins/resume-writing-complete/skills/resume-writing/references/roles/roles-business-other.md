@@ -1,12 +1,14 @@
 # Role requirements: business and other roles
 - basis: 215 note items from 186 videos; date range: 2024-08-10 to 2026-12-24
 - Reading note: each list is what he said the hiring team wants, as stated in that video. Review counts are hand tallies. "Ratio" means applications per interview.
+- "Published list" lines give the row for that job title in his public spreadsheet, "Qualification List and Episode Guide" (the "Keyword List" link on the Resume Resources page of headlessheadhunter.org), as read on 26 December 2026. The date is the row's "Last Updated" cell; some rows give only a day and month, and some have no date. The sheet says its lists are for the US market. Everything else in this chapter comes from what he said in the videos. Where a published row is newer than the last review of a role, treat the row as his current list, and check the live sheet for a newer version when you can.
 
 ## Contents
 
 - **Roles:** Financial analyst, full-time; Finance / FP&A / investment intern; Staff accountant / accountant; Senior accountant; Controller / accounting manager / assistant controller; Credit analyst / credit risk analyst; Underwriter; Actuary / actuarial analyst; Policy analyst; Administrative assistant / executive assistant; Office manager / office clerk; Patient access coordinator / care coordinator; HR generalist / HR coordinator; Recruiter / talent acquisition specialist; Recruiting coordinator; Marketing manager and marketer; Marketing assistant / marketing intern; Social media manager; Communications / PR specialist; Video editor; Customer success manager / director; Customer support specialist / agent / manager; Sales / business development representative; Account executive / sales representative / business development; Director of business development / regional sales director; Director of logistics / logistics or supply chain manager; Buyer / procurement / vendor manager; Supply chain / operations intern; Senior executive: VP, CTO, CIO; Cashier / retail associate; Intern, technical or unspecified; GIS analyst / GIS intern
 - Cross-role patterns
 - Roles reviewed only once
+- Titles only in his published list
 - Unclear
 
 ## Roles
@@ -24,6 +26,7 @@
   - Jul 2025 to Jan 26, 2026: a stable list of degree, advanced Excel, PowerPoint, ERP/SAP, Power BI, Tableau, cross-functional, multitasking, deadlines; certifications, modeling and GAAP as bonus.
   - Jan 27 to Apr 14, 2026: degree, Excel with macros, PowerPoint, Word, deadlines, multitasking, cross-functional influence, solving problems with data; only SAP and Teams as nice to have. Power BI and Tableau drop out of the core list, though in March 2026 he also says he had to add them for such roles (Mar 2026).
   - Jun 2026 onward: degree, industry, Excel, Office, SQL, Python, financial modeling, statistical analytics, data mining, explaining technical details to non-technical people, multitasking/deadlines, influencing or managing stakeholders. This is the most recent list (Dec 2026).
+- **Published list**: the row "Financial Analyst" (updated 27 May 2026) is the same as the list used from June 2026 above. A separate row, "FP&A" (updated 11 Dec 2026), has its own list: degree; industry; Microsoft Excel (financial models, pivot tables, complex formulas); multitasking and meeting deadlines; communicating financial details to a non-technical audience; financial statements, budgeting, forecasting and variance analysis.
 - Role-specific advice in these items:
   - Excel, PowerPoint, Word and Office appear in almost every posting and are required (Jan 2026).
   - Show what you did with the data, not how you got it (Mar 2026).
@@ -57,6 +60,7 @@
 - Named once or twice: SAP; ASC 842 (maybe company-specific); cost accounting principles; month-end close; prior staff accountant experience; working independently; audit (can be useful); communicating with staff and senior leadership; Microsoft Teams; leadership with team count
 - Level differences he states: entry level — CPA or CPA-eligible is a massive bonus, and Excel data analysis is a must (Jul 2025). Senior: next entry.
 - Changes over time: 2024–2025 lists stress QuickBooks, ERP and pivot tables/lookups. From April 2026 the list is fixed: degree, CPA, Office/Excel/Outlook, multiple projects and deadlines, GAAP, attention to detail, communication, with a general ledger such as Oracle Fusion as nice to have. CPA language grows from "bonus not required" (May 2025) to "golden ticket" (Apr 2026).
+- **Published list** (row "Staff Accountant", updated 18 Mar 2026): the same as the fixed list used from April 2026 (see "Changes over time").
 - Role-specific advice in these items: he calls accounting a hot or strong market from 2024 to spring 2025 (Apr 2025, May 2025), but by April 2026 the market without a CPA is "brutal" (Apr 2026). About 1 in 20 is an "A" and 1 in 10 an "A+" (Apr 2025); about 1 in 72 is a "D+" (May 2026). There is little to be done about a career gap (May 2026).
 
 ### Senior accountant (≈4 reviews; 2025-01-14 to 2026-06-01)
@@ -99,6 +103,7 @@
 - Named once or twice: modeling; data analysis; large data sets; solving problems with data; SQL, Power BI, Excel, MS Office; explaining complex data to non-technical stakeholders; working as a team (rare for him to list for non-interns); industry (e.g. health care, insurance)
 - Level differences he states: none
 - Changes over time: none visible
+- **Published list** (row "Actuarial Analyst", updated 12 Jun 2026): degree; actuarial exams completed; actuarial modeling, data analysis and analyzing large data sets; solving problems with data; SQL, Power BI, Excel, MS Office; explaining complex technical data to non-technical stakeholders; working as a team; industry (healthcare, insurance).
 - Role-specific advice in these items: 1 in 25 is poor for actuaries, equal to about 1 in 125–150 elsewhere; it should be 1 in 2 to 1 in 5 (Jun 2026).
 
 ### Policy analyst (≈2 reviews; 2025-05-09 to 2026-02-27)
@@ -119,6 +124,7 @@
 - Level differences he states: calendar management and travel arrangements belong more to executive assistants (May 2025, Dec 2026). Senior EA/chief of staff adds C-suite, board and stakeholders, creative solutions, macOS/Windows, learning software quickly, basic tech support, with PowerPoint "massive" (Aug 2025).
 - Education wording: high school diploma, associate's or degree can do; some want college (Feb 2025, Jan 2026). With no degree, list high school (Jan 2025).
 - Changes over time: Zoom, Teams and PDF are standard from early 2025; in Dec 2026 he says Zoom/Teams may be outdated and could be skipped, adds industry, and says the market wants seniors over juniors (Dec 2026).
+- **Published list** (row "Admin/Executive Assistant", updated 2 Dec 2026): education; Outlook and MS Office (Excel, Word, PDF, PowerPoint); industry; Zoom, Microsoft Teams and the like; multitasking; attention to detail, meaning no spelling errors; setting up meetings; editing; support for leadership or customers; and, for executive assistants, calendar management and travel arrangements. Zoom and Teams are still in the row.
 - Role-specific advice in these items: admin roles attract work-from-home check scams; 100 applications to 4 interviews is solid if they are real (Jan 2025). 200 to 5 is also solid (Dec 2024).
 
 ### Office manager / office clerk (≈4 reviews; 2025-02-21 to 2025-07-10)
@@ -128,6 +134,7 @@
 - Named once or twice: admin assistant experience counts; persuasion; attention to detail; clerk: excellent grammar, punctuation and spelling, and a GED if you have it
 - Level differences he states: none explicit
 - Changes over time: none visible
+- **Published list** (row "Office Manager", undated): the same items as "Named in most" and "Named in some" above.
 - Role-specific advice in these items: one office-manager candidate went from 100 to 1 on an old resume with a photo and design style to about 1 in 10 on one built with his method (Feb 2025).
 
 ### Patient access coordinator / care coordinator (≈3 reviews; 2025-07-01 to 2026-05-12)
@@ -137,6 +144,7 @@
 - Named once or twice: care coordinator — call center, handling many people under stress, healthcare work (hospice, insurance, HIPAA), Google Workspace, other languages
 - Level differences he states: none
 - Changes over time: the driver's license is called optional in April 2026 and simply listed in May 2026.
+- **Published list** (row "Patient Access Coordinator", updated 13 Mar 2026): the same items as "Named in most" and "Named in some" above; the driver's license is listed without a note.
 - Role-specific advice in these items: for care coordinators other languages are huge though not required; put them at the top. 100 to 1 is extra bad where openings have few applicants (Jul 2025). Patient access is a relatively hot market, so a resume may get more than 20 seconds (May 2026).
 
 # C. HR and recruiting
@@ -148,6 +156,7 @@
 - Named once or twice: degree/education; policies, procedures, administration; retention
 - Level differences he states: coordinator — degree, an HRIS, Word/Excel/Outlook/PowerPoint, multitasking, prior HR work, detail and accuracy; HR admin, assistant and coordinator share skills (May 2025). Manager roles also need leadership: hiring, firing, performance reviews or how you led (Feb 2026).
 - Changes over time: essentially the same list from May 2025; headcount appears from 2025-05-27 on.
+- **Published list** (row "HR Generalist", undated): the same items as "Named in most" and "Named in some" above.
 - Role-specific advice in these items: payroll is huge and HRIS matters more than ATS (May 2025). Talent acquisition is a different job (May 2025) and only a minor part of a generalist's (May 2025). HR specialist is usually interchangeable with generalist (Feb 2026). One generalist went from 1:150 to about two interviews in a week with his template (Jun 2025).
 
 ### Recruiter / talent acquisition specialist (≈5 reviews; 2025-01-17 to 2026-10-12)
@@ -157,6 +166,8 @@
 - Named once or twice: Boolean sourcing; negotiation; compensation structures; MS Office; degree (sometimes); labor laws; passive candidates; headhunting; building talent pipelines; customer service to candidates, managers, peers and HR
 - Level differences he states: by type rather than level. "360" is mostly an agency term for full cycle (Jan 2025); external roles may say full-desk, and internal high-volume roles differ (Sep 2025).
 - Changes over time: none visible beyond DEI's weight
+- **Published list** (row "Recruitment", updated 1 Oct 2026): degree; full-cycle recruiting (sourcing, screening, interviewing, offers); the industry you hired for (tech, startups); influencing stakeholders cross-functionally and building trust with hiring managers and candidates; an ATS and its type, job boards and professional networks used to build talent pipelines; multitasking and meeting deadlines across searches; closing industry experts and hard-to-fill roles with quality candidates.
+  - Row "Recruiter / Talent Acquisition Specialist" (updated 26 Jan 2026): degree (sometimes); industries (tech or non-tech); high volume; filling niche and complex openings; an ATS and its type; LinkedIn and Indeed; Boolean search and sourcing; MS Office; negotiation; compensation structures; full life cycle recruiting; serving candidates, hiring managers, peers and HR as customers; influencing stakeholders; multitasking.
 - Role-specific advice in these items: high volume and hiring-manager relationships are the main gaps he sees (Jan 2025). Closing industry experts and hard-to-fill roles is critical (Oct 2026). The recruiter market is in severe downturn, so 1 in 50 is relatively solid (Jan 2025). His own resume had not been touched since 2023 (Oct 2026).
 
 ### Recruiting coordinator (≈2 reviews; 2024-08-10 to 2025-06-05)
@@ -176,6 +187,9 @@
 - Named once or twice: WordPress, Webflow/CMS; Figma; brand voice; Asana, Notion; Final Cut Pro; photography, video creation/editing, captions, memes, headlines, creators/creative talent; referral sources/community; on time and under budget; growth role: A/B testing, SQL, Tableau, Power BI, ad platforms, SaaS, CAC, LTV, influencing teams
 - Level differences he states: "marketing manager" is two jobs. A people manager shows direct reports, solving problems with them, hiring, firing, reviews and training; an individual contributor shows tools, channels and how campaigns succeeded (Mar 2025).
 - Changes over time: none visible
+- **Published list** (row "Marketing Manager (IC)", updated 9 Dec 2026, later than the last review in these notes): degree; industry; communicating technical information to non-technical stakeholders; cross-functional work; CRM; multi-channel marketing, SEO, B2B, ROI; where you market (digital, print); multitasking and meeting deadlines; a pipeline you built and what it produced.
+  - Row "Content Marketing Manager" (undated): industry; B2B, B2C; SEO; content strategies across formats (blogs, white papers, case studies, email campaigns, video scripts, landing pages); cross-functional work; WordPress; how your marketing succeeded; brand voice; Canva, Figma; social scheduling and analytics tools (Sprout Social, Hootsuite, HubSpot); Mailchimp, Marketo.
+  - Row "Growth Marketing Manager" (undated): A/B testing; KPIs; SEO; SQL; anything with ads; analytics platforms (Tableau, Google Analytics, Power BI, Excel); platforms (TikTok, YouTube, print, email); industry; Salesforce, HubSpot; B2B, B2C, SaaS, CAC, LTV; cross-functional work and influencing stakeholders and teams.
 - Role-specific advice in these items: MS Office is huge for the director role, and ideally you match about 75% of the list (May 2025); for growth marketing about 75%, or one from each line (Aug 2025). Several resumes tailored to specific job titles is the right way (Mar 2025). The market was very bad in March 2025, so 1 in 50 was not bad (Mar 2025).
 
 ### Marketing assistant / marketing intern (≈2 reviews; 2024-12-05 to 2025-03-27)
@@ -192,6 +206,7 @@
 - Named once or twice: print, digital, Bluesky, Twitter; writing and editing
 - Level differences he states: none
 - Changes over time: none visible
+- **Published list** (undated row): the same items as above, with writing and editing in the main list.
 - Role-specific advice in these items: none beyond the above. One deaf candidate suspected the word "deaf" triggers rejection; the notes here give no answer from him (Nov 2025).
 
 ### Communications / PR specialist (≈2 reviews; 2025-05-22 to 2026-01-23)
@@ -200,6 +215,7 @@
 - Named once or twice: B2B; how you succeeded in communicating (one case needing a metric); named publications (Forbes, TechCrunch and trade titles); podcasts; cross-functional; agile; education; Teams; explaining complex topics to non-technical people; turning technical material into narratives; deadlines and multitasking; SharePoint, Outlook; Photoshop and InDesign
 - Level differences he states: none
 - Changes over time: none visible
+- **Published list** (row "Communications Specialist", updated 12 Jan 2026): the January 2026 list: public relations or corporate communications; industry; explaining complex topics to non-technical people, stakeholders and customers; turning technical material into written narratives; meeting deadlines while multitasking; Adobe tools (Photoshop, InDesign) and Microsoft Office 365 (Word, Excel, Outlook, SharePoint); writing free of spelling and grammar errors.
 - Role-specific advice in these items: no spelling or grammar errors is a hard requirement here, as for admin assistants (Jan 2026).
 
 ### Video editor (≈3 reviews; 2025-04-14 to 2025-08-27)
@@ -208,6 +224,7 @@
 - Named once or twice: past editing experience (huge); portfolio (someone else judges it); aspect ratios, bit rates, color; formats, resolutions, codecs; HD workflow; Avid; Media Encoder; Figma; Mac/Windows; industry; working with directors, producers or content teams; keeping up with trends
 - Level differences he states: none
 - Changes over time: none visible
+- **Published list** (undated row): Premiere Pro, After Effects, Media Encoder, Figma, DaVinci; a Mac or Windows computer; managing several projects of varying complexity, meeting deadlines and working well under pressure; the type of content (sports, politics, news); several video formats, resolutions and codecs; the platform (YouTube, TikTok, Instagram). Photoshop and Final Cut are not in it.
 - Role-specific advice in these items: "on time" is the most important item and is in almost every posting; he has never hired a video editor (May 2025).
 
 # E. Sales, account management, customer success
@@ -219,6 +236,7 @@
 - Named once or twice: negotiation; volume managed; PMP and CSM (huge, not required); GDR/NDR dollar retention (bonus, in only one or two postings); channels used (email, phone, text, social)
 - Level differences he states: director roles, more than manager ones, need management facts: how many managed, hired, fired, performance reviews (May 2025).
 - Changes over time: May 2025 director-type lists stress influence and problem solving; from Aug 2025 the manager list leads with met goals, retention, CRM and upsell.
+- **Published list** (row "Customer Success Manager", dated 7/30, no year given): the manager list used from August 2025: degree; industry; proven success in meeting goals; retention, customer engagement and satisfaction; communicating with everyone and explaining technical matters to stakeholders; negotiation; solving problems and multitasking; CRM and CS tools (HubSpot, Salesforce); cross-sell and upsell; SaaS or B2B; global clients.
 - Role-specific advice in these items: responsibility without power, shown as cross-functional success, is huge (May 2025). How and why you solved problems is among the most important items (May 2025).
 
 ### Customer support specialist / agent / manager (≈3 reviews; 2025-04-09 to 2026-07-13)
@@ -236,6 +254,8 @@
 - Named once or twice: cold calling; talking to everyone from lowest to CEO; teamwork; being driven by money; upselling; basic computing/MS Office; booked meetings; prospecting and closing independently; building trust; multitasking/deadlines; grinding through adversity
 - Level differences he states: none
 - Changes over time: none visible
+- **Published list** (row "Sales Development Representative", updated 7 Oct 2026): industry; sales; sourcing prospects and closing sales independently; communicating in English, spoken and written; selling or building trust by phone, email and in person; basic computer skills (CRM, MS Office); B2B; closed deals and sales success; multitasking and meeting deadlines; and what the row calls the grind.
+  - Row "Sales/Business Development Representative" (undated): Salesforce, Outreach, ZoomInfo, HubSpot (CRM); cold calling; the term SDR; customers; industry (SaaS, healthcare); basic computer skills; B2B; talking to everyone from low to high; outreach by phone, email and text; teamwork; hunger.
 - Role-specific advice in these items: write both "SDR" and "sales development representative"; "SaaS" need not be spelled out; sales needs a brag or two; UK postings want fluent/C1 English and UK market experience; 75 to 1 is a "D minus" (May 2025). In Oct 2026 the field is extremely hot, so 1 in 25 is poor and 1 in 10 is the target (Oct 2026).
 
 ### Account executive / sales representative / business development (≈4 reviews; 2025-03-11 to 2025-06-25)
@@ -273,6 +293,9 @@
 - Named once or twice: ERP; due diligence; pivot tables, VLOOKUP and complex formulas; category management; negotiation; Tableau; certifications; degree or high school diploma; cross-functional
 - Level differences he states: senior buyer roles may want leadership (not researched) (Sep 2025).
 - Changes over time: none visible
+- **Published list** (row "Procurement Manager (IC)", updated 22 Jul 2026): degree or high school diploma; certs; sourcing, procurement, supply chain or category management; vendor, supplier and contract management; influencing and managing stakeholders; MS Office and Excel; Power BI, Tableau; negotiating and managing supplier relationships; cross-functional work; industry (categories).
+  - Row "Vendor Manager" (updated 2 Feb 2026): vendor management; contracts; due diligence; stakeholder management and influence; industry; Microsoft Office (Excel with pivot tables and complex formulas).
+  - Row "Buyer / Procurement" (undated): industry; supply chain; supplier relationships; organizing; Microsoft Office (Excel, Word, Outlook, Gmail); timeline development; meeting deadlines.
 - Role-specific advice in these items: three to five applications a week is far too few; do at least ten times that (Aug 2026). For vendor manager, 1 in 100 in a slightly better than average market is like 1 in 50 (Feb 2026).
 
 ### Supply chain / operations intern (≈3 reviews; 2025-07-11 to 2025-12-05)
@@ -289,6 +312,7 @@
 - Named once or twice: CTO — general industry knowledge or subject-matter-expert status, hands-on or hands-off as the role requires, having fired people, under budget and ahead of schedule. CIO — degree, focus by CIO type (AI, global contracts, department P&L, IT setup), ERP, cloud infrastructure, cyber security, digital transformation, headcount, vendors, contracts, regulation compliance, cross-functional teams; bonus PMP and CISSP. VP — education, influencing all levels, data-driven decisions, how you changed and grew the company, how you hired and grew a team, multi-site/global/matrixed teams, what you are in charge of, cross-functional, MS Office
 - Level differences he states: see above
 - Changes over time: none visible
+- **Published list**: the sheet has no row for VP or C-level titles. Its row "Director Level" (updated 25 Mar 2025) is a general list for director-level roles: education; influence at all levels (stakeholders, customers, clients); industry knowledge; being data driven; how you changed the company; how you solved problems through other people, and why; multi-site, global or matrixed teams; details of what you are in charge of; cross-functional work; Microsoft Office (Excel, Word, PowerPoint).
 - Role-specific advice in these items: he warned the CTO review might exceed his experience; he has recruited up to associate VP level (Nov 2024).
 
 # G. Retail and hourly work
@@ -300,6 +324,8 @@
 - Named once or twice: taking direction and criticism; cleaning, organizing, stocking; food and drink to health standards; teamwork; flexible schedule; telling managers about lateness, covering shifts, proper call-off; working under pressure
 - Level differences he states: retail manager is separate (single-review section).
 - Changes over time: in Oct 2026 computer skills are only a bonus for a UK student (Oct 2026).
+- **Published list** (row "Retail Associate", updated 30 Sep 2026): high school education; retail experience; communicating with customers; basic math; point of sale (POS); multitasking in a fast-paced environment while doing customer service; bonus: basic computer skills (MS Office).
+  - Row "Cashier" (updated 7 Jan 2026): basic computing skills (MS Office); retail experience; customer service by phone and in person; a flexible schedule; POS if you have it; cash handling; basic math; multitasking.
 - Role-specific advice in these items: 1 in 50 is not good for retail and barely passes (Feb 2025). Punctuality is liked though not asked for (Jul 2025).
 
 # H. Interns and GIS
@@ -339,8 +365,8 @@
 - Senior financial analyst: the financial analyst list (degree, advanced Excel, PowerPoint, ERP, SAP, Tableau, Power BI, cross-functional, deadlines, trends and solutions); bonus modeling, CFA/CMA/CPA, senior management, GAAP, SAS, AI, NetSuite. Senior is about 5 years, junior about 1 (Oct 2025)
 - Director / SVP of FP&A: FP&A, Excel, PowerPoint (seen on a $300k job), Oracle, SAP, Power BI; teams such as general ledger, fixed assets, accounts payable; shareholders; above all creativity, leadership, problem solving, building and succeeding with a team (Dec 2024)
 - Audit associate, entry level: degree and/or working toward CPA (big), advanced Excel (pivot tables, VLOOKUP) and Office, auditing/accounting/financial service experience, explaining technical information to clients, cross-functional, multitasking, deadlines; bonus security clearance (Sep 2025)
-- Investment banking analyst: degree, Excel/PowerPoint/Word, multiple work streams and tight deadlines, banking/finance/FP&A experience, financial modeling, valuation, accounting, explaining technical details to non-technical people; judged as a US role (Jun 2026)
-- Mergers and acquisitions analyst: money-related degree, corporate development or financial analysis experience, multitasking with quality under tight deadlines, stakeholders, maybe Word; most critical are financial modeling, Excel (macros, pivot tables) and PowerPoint (Dec 2025)
+- Investment banking analyst: degree, Excel/PowerPoint/Word, multiple work streams and tight deadlines, banking/finance/FP&A experience, financial modeling, valuation, accounting, explaining technical details to non-technical people; judged as a US role (Jun 2026). **Published list** (row updated 29 May 2026): the same items.
+- Mergers and acquisitions analyst: money-related degree, corporate development or financial analysis experience, multitasking with quality under tight deadlines, stakeholders, maybe Word; most critical are financial modeling, Excel (macros, pivot tables) and PowerPoint (Dec 2025). **Published list** (row dated 12/3, no year given): the same items.
 - Real estate asset manager: Bachelor's or Master's (some require it) in finance, real estate or related; the word "real estate"; acquisition; investment analysis; analytics; financial modeling; Excel; Argus; Word; PowerPoint; MRI (he does not know what it is); how you negotiated; multitasking; deadlines. "Financial analyst" and Excel were the only two he found in the skills area (Oct 2024)
 - Director of portfolio management / portfolio manager: Excel, Word, Outlook, expenditure controls, maximizing income, collections, budgeting, portfolio management, product curation or category, cross-functional with sourcing/sales/marketing and leadership, what you led, how many projects and their size, leading teams, interviewing (Apr 2025)
 - Regulatory affairs specialist: Office (in every posting checked), industry, communicating impact to stakeholders, regulatory affairs certificates, quality systems requirements, degree, trade compliance (Dec 2024)
@@ -348,7 +374,7 @@
 - "Development, finance, urban policy, sustainability": unknown; no postings with such titles (Jan 2026)
 
 **HR, strategy, consulting**
-- HR director: degree (nice to have, many want it), matching industry, talent attraction (recruiting, scaling, hiring), retention and systems (equity, compensation), influencing stakeholders, headcount supported in numbers, cross-functional multitasking on deadline, communicating lowest to highest level, HRIS, Office (Feb 2026)
+- HR director: degree (nice to have, many want it), matching industry, talent attraction (recruiting, scaling, hiring), retention and systems (equity, compensation), influencing stakeholders, headcount supported in numbers, cross-functional multitasking on deadline, communicating lowest to highest level, HRIS, Office (Feb 2026). **Published list** (row updated 23 Jan 2026): the same items, plus HR laws, regulations and policy.
 - People services / global onboarding supervisor, UK: cannot say; perhaps HRIS implementation or workforce management (May 2025)
 - Learning and development: no clear title, so no list (Jan 2026)
 - Chief of staff: degree; industry and company type (corporation, startup, nonprofit, biotech); influencing and supporting C-level and stakeholders (critical); data-driven decisions; some of Asana, Notion, Slack, Google Workspace, Office, sales, ATS; cross-functional initiatives (how, impact); some numbers because it is near director level (Nov 2025)
@@ -364,28 +390,28 @@
 - Technical writer: markdown, multitasking, specific industry, cross-functional work, clarifying technical concepts, good documentation practices, Zendesk, Google Suite, Jira, Confluence, Snagit, Audacity, Word, Adobe, Excel, Visio, Captivate, Camtasia (unclear caption); how you wrote documents, with what, how they are used, how you learned the material; writing samples. 1 in 100 "isn't great at all" (Jan 2025)
 - Features editor: reporting/editorial experience, clear feedback to a team, accuracy, managing journalists, collaborating with photo/graphics/design, deadline pressure (probably most important), Adobe/Photoshop; only 3–4 postings found (Apr 2025)
 - Illustrator / 2D artist: Photoshop, Illustrator, InDesign, Google Suite, social platforms including Twitch, cross-functional, tasks and deadlines; more 3D now (Jun 2025)
-- Technical artist: shipped products, VFX pipelines, Unreal shader, blueprints, Spine, Photoshop, After Effects, Illustrator, Maya/Blender/Cinema 4D, asset optimization and its gameplay-performance effect, Perforce, Jira, Confluence, Teams, Excel, a coding language (Python, C, Java); bonus HLSL. About 240 such US roles (Jul 2025)
+- Technical artist: shipped products, VFX pipelines, Unreal shader, blueprints, Spine, Photoshop, After Effects, Illustrator, Maya/Blender/Cinema 4D, asset optimization and its gameplay-performance effect, Perforce, Jira, Confluence, Teams, Excel, a coding language (Python, C, Java); bonus HLSL. About 240 such US roles (Jul 2025). **Published list** (row dated 7/23, no year given): the same items; Unreal, shader and Blueprint are separate items, the coding languages are Python, C# or Java (any coding), and the bonus line reads HLSL, PyMel.
 - Art director / creative director: portfolio, Adobe, Figma, Photoshop, Illustrator, projects start to finish on time and on/under budget, AI tools, stakeholders, leading and mentoring creative teams, freelancers, vendors, cross-functional, industry, IP management, art direction, Google or MS suite (Sep 2025)
 
 **Sales and accounts**
 - Technical sales specialist (cap-exempt search): product type (biomedical, oncology equipment, SaaS), KPIs met, stakeholders, negotiation, cross-functional, B2B and B2C, proof you are good at sales. He has not knowingly recruited cap-exempt roles, so judged it as a normal one (Jan 2025)
-- Technical account manager: customers/stakeholders, travel, Agile, SaaS, cloud, MSP, MSSP, IT, CRM, company-specific tech, how you succeeded; SDLC not needed (May 2025)
+- Technical account manager: customers/stakeholders, travel, Agile, SaaS, cloud, MSP, MSSP, IT, CRM, company-specific tech, how you succeeded; SDLC not needed (May 2025). **Published list** (undated row): the same items; it gives the stakeholders as running from IC to VP and still lists SDLC.
 - Account manager: how you handled people and a bit of the product (Dec 2025)
 - Client relationship specialist: customer service, account management, CRM, industry experience, end users and decision makers; main theme is keeping the client engaged and happy (Jan 2025)
-- Director of customer operations: degree (graduation date optional); scaled or grew the company or processes; distilled cross-functional problems into clear narratives and recommendations; company size, budget, team size; influencing leadership; proactive problem solving with people; industry and tools (e.g. AI) (Jun 2026)
+- Director of customer operations: degree (graduation date optional); scaled or grew the company or processes; distilled cross-functional problems into clear narratives and recommendations; company size, budget, team size; influencing leadership; proactive problem solving with people; industry and tools (e.g. AI) (Jun 2026). **Published list** (row updated 1 Jun 2026): the same items.
 - Revenue operations manager: influencing stakeholders across channels for buy-in and solutions; Excel, PowerPoint, Google suites; multiple projects and timelines; Looker, Tableau, Power BI; SQL; CRM; SaaS; B2B; education (many required it) (Mar 2025)
 - Implementation specialist: depends on industry; for SaaS, multiple projects (Sep 2025)
 
 **Operations and hands-on**
-- Operations manager: warehouse industry, degree, Office, staffing, selection, training, coaching, mentoring, stakeholder and conflict management, deadlines and schedules; nice to have KPIs, SOPs, cross-functional, Lean, Six Sigma (Feb 2026)
+- Operations manager: warehouse industry, degree, Office, staffing, selection, training, coaching, mentoring, stakeholder and conflict management, deadlines and schedules; nice to have KPIs, SOPs, cross-functional, Lean, Six Sigma (Feb 2026). **Published list** (row updated 21 Jan 2026): the same items.
 - Director of operations: people managed (downline), overall budget, what you did and how you succeeded (Nov 2025)
-- Assistant general manager: education (at least high school), leadership, solving problems with people, coaching/training, industry, Office, scheduling, inventory, financial oversight, multitasking, influencing all levels (Jan 2026)
+- Assistant general manager: education (at least high school), leadership, solving problems with people, coaching/training, industry, Office, scheduling, inventory, financial oversight, multitasking, influencing all levels (Jan 2026). **Published list** (row updated December 2025): the same items.
 - Continuous improvement specialist: too few postings; for management, hired, fired, performance reviews. This candidate was losing final rounds over no degree or direct reports (Jan 2026)
-- Supply chain analyst: degree preferred (or high school), supply chain, Office with VLOOKUP and pivot tables, SQL, multitasking/deadlines, industry, explaining topics to all levels; bonus ERP, SAP, Power BI. Aim better than 1 in 50 because openings are few (Aug 2026)
+- Supply chain analyst: degree preferred (or high school), supply chain, Office with VLOOKUP and pivot tables, SQL, multitasking/deadlines, industry, explaining topics to all levels; bonus ERP, SAP, Power BI. Aim better than 1 in 50 because openings are few (Aug 2026). **Published list** (row updated 5 Aug 2026): the same items.
 - Warehouse order selector: exact list unknown to him; languages, pallet jacks/forklift, computer use. The resume won an offer; the candidate applied to 10 places within 2 days of posting (Nov 2025)
 - Field service tech: high school/GED, power systems, battery technologies and/or electronics, driver's license (big), schematics and drawings, troubleshooting, test and repair (most important), MS Project/Excel/Office (huge); titles vary widely (May 2025)
 - BIM modeler / VDC coordinator: degree/diploma, construction protocols, interpreting construction documents, VDC, Word, Outlook, Excel; most frequent are Autodesk, Navisworks, CAD, Revit; must say BIM (May 2025)
-- Retail manager: GED or degree, multitasking under deadlines and pressure, how you led others to success, solving disputes, POS and retail software, Office, Teams, Skype, Zoom, Shopify, customer service (Jun 2025)
+- Retail manager: GED or degree, multitasking under deadlines and pressure, how you led others to success, solving disputes, POS and retail software, Office, Teams, Skype, Zoom, Shopify, customer service (Jun 2025). **Published list** (undated row): the same items, plus sales.
 - Bank teller: high school/GED or degree, moderate Office skills, cash handling, customer service (sales or retail counts), multitasking (Jul 2025)
 - Commis chef, UK: fast-paced multitasking with attention to detail, teamwork, food safety (e.g. HACCP), food prep techniques, cuisines cooked, other certifications or city qualifications (Feb 2025)
 - Child and family support worker: tentative: work with children with autism, handling parents; English/Spanish bilingual very important. He does not know this market and judged mostly formatting (Mar 2025)
@@ -399,6 +425,14 @@
 - Consumer insights analyst, France: no list; only two or three US roles found (Feb 2026)
 - ERP consultant (niche ERP): the ERP takes the place of "industry"; SQL, Tableau, Power BI, Office, requirements gathering and translating technical requirements, influencing cross-functional stakeholders, explaining complex topics, deadlines, Agile/Scrum, Jira, SAP (Apr 2026)
 - Application support analyst: depends on the product supported (UKG, Workday and Oracle all differ); generally cross-functional work, stakeholders, a degree. He could not tell the product because it was redacted (Oct 2025)
+
+## Titles only in his published list
+
+His spreadsheet has rows for these job titles, and the notes hold no review of them. Each list is given as read on 26 December 2026.
+
+- **Investment analyst** (row updated 17 Sep 2026): degree; CFA, even if still in progress; industry (investment banking and the like); "investment …" phrases; Microsoft Excel (pivot tables, lookups, financial modeling); PowerPoint; Python, SQL or VBA; managing several projects and deadlines; communicating technical details to a non-technical audience (customers and stakeholders); the financial industry.
+- **Supply chain coordinator** (row updated 9 Dec 2026): degree; industry (shipping or import); ERP or MRP systems; Microsoft Excel, SQL, basic data reporting; multitasking and meeting deadlines; issues you prevented in the supply chain; cross-functional work from individual contributors to the C-suite.
+- **Internal audit manager** (row updated 16 Dec 2026): degree; a certificate (CIA, CPA, CISA); industry; ERP systems such as SAP or Oracle; SQL; having led audit engagements; leadership, shown by mentoring and by solving problems with people; multitasking and meeting deadlines; communicating technical details to a non-technical audience; influencing stakeholders.
 
 ## Unclear
 - Garbled tool names: an SEO tool heard as "vano" (Dec 2024); "guit" (May 2025); "CAM/CAPS, CPM" (Apr 2025); "s space", maybe SPSS (Nov 2024); "NBA", taken as MBA (Dec 2024); "Novice", taken as Navisworks (May 2025).

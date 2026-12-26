@@ -7,11 +7,7 @@ How to read this chapter:
 - Review counts are rough scans, not exact tallies. Many people wrote only "software engineer"; he then judged them against a stack he picked, and those are counted under that stack where the notes name it.
 - He revises his lists periodically, so **use the "Most recent list" line**; older versions are under "Changes over time". Version dates are the first and last dates on which that form of the list is seen in the notes.
 - Several captions were garbled in the source (e.g. "CSD" for CI/CD, "review" for Vue); they are read here the way the notes read them.
-- Compact edition: each entry keeps the role's latest list. Left out here, and kept in the complete edition: the titles merged into each entry, items he named only once or twice, earlier versions of each list, patterns across roles, roles he reviewed only once, and unclear points. A single numbered item under "Changes over time" is the last of a longer list.
-
-## Contents
-
-- **Roles:** Full stack software engineer / developer; Full stack, EU / UK / Canada / Australia variants; Java full stack developer; Software engineering intern, bachelor's level and general; Software engineering intern, master's / PhD level; Front-end developer / web developer; Python back-end developer / software engineer; Java back-end developer / software engineer; C# / .NET developer / software engineer; C++ developer; "Software engineer" or back-end engineer, stack not stated; Senior / staff / lead / principal software engineer; Embedded software / systems engineer, full-time; Embedded / firmware intern; iOS / mobile developer; Android developer; QA engineer / analyst / SDET / software test engineer; DevOps engineer and DevOps intern; AI engineer / machine learning engineer (lists given while reviewing others; 2025-11-06 to 2026-10-06); Go / Golang / Elixir developer; Ruby on Rails developer; Salesforce developer; ServiceNow developer; Game programmer / game developer; Mechanical engineering intern / co-op; Web producer / content manager; Developer productivity engineer
+- Compact edition: each entry keeps the role's latest list. A single sub-item under "Changes over time" is the last of a longer list.
 
 ## Roles
 
@@ -170,7 +166,6 @@ How to read this chapter:
 - Constant: C#, .NET, SQL, cloud, Git, Agile, RESTful API, CI/CD, ASP.NET.
 - Named in some reviews: front end (JavaScript, HTML, CSS); cross-functional; DevOps; React, Angular, TypeScript, microservices; Microsoft Visual Studio (Dec 2025, Feb 2026); MVC (Nov 2025, Jan 2026, Feb 2026).
 - Most important (2025): .NET, C#, SQL; .NET/C# are absolutely needed everywhere. DevOps appeared more often than ASP.NET in postings, and many employers want full stack (Oct 2025).
-- Level differences he states: none.
 - Outside the US: one Israeli candidate's own list mentions MongoDB, PostgreSQL, MSSQL, .NET, RESTful APIs, SQL, Docker (Sep 2025).
 - Role-specific advice: about 75% of the list is needed, shown in bullets under a job, internship or project (Feb 2026); name the cloud specifically (Jun 2026).
 
@@ -202,6 +197,7 @@ How to read this chapter:
 - Senior Python (June 2025): Python, SQL, Docker, Kubernetes, Django, Flask, cloud, RESTful or FastAPI, Git, CI/CD (Jun 2025). Senior Java: see the Java entry.
 - Managers, directors, CTOs are different: having hired, fired and done performance reviews, team size, budget, and the how and why (Jan 2026).
 - Changes over time: the leadership add-on is constant; the 2026 wording is more concrete (team size, coaching, training). The stack part follows the stack lists above.
+- **Published list** (row "Modifier - Lead", undated): a modifier row with three items: cross-functional work, leading as an individual contributor, and working with stakeholders. The sheet has no row for senior titles.
 
 ### Embedded software / systems engineer, full-time (≈21 reviews; 2024-12-17 to 2026-12-10)
 - **Most recent list (from about 2026-07-31; latest review 2026-12-10):** degree; C/C++; Linux; Python; TCP/IP; UART, SPI, I2C; Ethernet (added 2026-10-20); real-time operating systems (RTOS); embedded development tools; standards such as ISO; security clearance (US); debugging systems; the industry and what you worked on in it (aerospace engines, train brakes, circuit boards, automobile mirrors); explaining tech to non-technical people (critical, Oct 2026); cross-functional; Git, Agile and CI/CD (nice to have from 2026-10-20, but listed without that label on 2026-12-10). (Dec 2026)
@@ -231,7 +227,6 @@ How to read this chapter:
 - **Most recent list (2026-04-21 and 2026-05-21):** degree; Android; Kotlin; Android SDK; MVVM (MVI rare in April; "MVVM or MVI" in May); Git; UI/Jetpack Compose; RESTful APIs; cross-functional; Hilt; Dagger; production scale and architecture; some of Flutter, a back-end language (e.g. Java), AI, CI/CD. The first half of the list matters most. (Apr 2026, May 2026). The September 2026 mobile list above also covers Android.
 - Named in some reviews (2024-25): Java, UI, SQL.
 - Changes over time: May 2025 stresses Kotlin and Java in almost every posting; Nov and Dec 2025 lists stress Kotlin, MVVM/MVI, Jetpack Compose, Hilt/Dagger, with Java only a bonus back end (Dec 2025); 2026 adds production scale and architecture.
-
 ### QA engineer / analyst / SDET / software test engineer (7 reviews; 2025-01-23 to 2026-11-13)
 - **Most recent list (2026-11-13):** degree; industry (AI, cloud, general software); SQA/QA/test-focused engineering; testing principles (test cases, execution, defect reporting, regression testing); isolating and documenting defects; one of Java, Python, JavaScript or C# (JavaScript common); Selenium (preferred), Cypress, Playwright; CI/CD, SQL, Agile, Scrum, Git/GitLab, AI tools. He says he has recruited only one or two SDETs. (Nov 2026)
 ### DevOps engineer and DevOps intern (3 reviews; 2024-10-24 to 2026-10-07)
@@ -250,12 +245,12 @@ How to read this chapter:
 ### Go / Golang / Elixir developer (6 reviews; 2025-06-05 to 2026-09-28)
 - **Most recent list (2026-08-04):** degree; Go; the full stack list with Go added (React maybe not), or back-end AI infrastructure (LangGraph, multi-agent systems, number of users on infrastructure you built); RESTful APIs; SQL; any cloud; another back-end language; React or React Native; Git/GitHub; CI/CD; Agile; DevOps; development tools (Aug 2026).
 - Changes over time: in 2025 he gave no list, finding almost no US postings: none for Elixir (Jun 2025); about 52 for Golang and three for "Go" (Aug 2025); no Go role later (Oct 2025). He then judged them as intern, full stack or Python back end.
+- **Published list** (row "Go/Node.JS", dated 10/29, no year given): a different list from the one above: degree; Agile; Go/Golang, Fiber, Node.js, Nest.js, SQL, MongoDB, Redis; cloud; CI/CD; Git; Kafka, RabbitMQ; Docker, Kubernetes; an extra language (C#, C++, Java); OOP. React, RESTful APIs, DevOps and the AI infrastructure option are not in it.
 - Advice: pure Go jobs are rare; do not search only for Go; have resumes for other roles (Aug 2026, Sep 2026).
 
 ### Ruby on Rails developer (2 reviews; 2026-05-27 and 2026-10-02)
 - **Most recent list (2026-10-02):** degree, Ruby on Rails, Git, APIs, cloud, CI/CD, Agile, SQL, Docker, Kubernetes, Helm; nice to have JavaScript, HTML, CSS, Java, React, TypeScript (Oct 2026).
 - Changes over time: May 2026: Ruby on Rails, degree, SQL, AI, front end/JavaScript or full stack. These jobs exist but are rare, with less competition (May 2026). October adds Git, APIs, cloud, CI/CD, Agile, Docker, Kubernetes, Helm; AI is not named.
-
 ### Salesforce developer (2 reviews; 2026-07-30 and 2026-08-04)
 - **Most recent list (2026-08-04):** degree; the word "Salesforce" many times; industry; Apex and triggers; Lightning Web Components (LWC), written exactly that way; Flow; SOQL/SOSL; JavaScript; cloud; Agile; Salesforce architecture; RESTful/REST APIs and integration; explaining tech to non-technical people; Microsoft 365; MuleSoft; DevOps; CI/CD; reports and dashboards (Aug 2026).
 - Changes over time: Jira is in the first item only (Jul 2026). Conflict: reports and dashboards "not much needed" (Jul 2026) vs simply listed (Aug 2026, most recent).
@@ -285,10 +280,8 @@ How to read this chapter:
 
 ### Web producer / content manager (2 reviews, same person; 2024-12-24 to 2024-12-25)
 - **Most recent list (2024-12-24/25):** marketing or similar degree, portfolio at the top, brands worked on, social media (Instagram, TikTok, Facebook/Meta, YouTube), Adobe Premiere Pro, Final Cut Pro. Also digital marketing, e-commerce, Shopify, Slack, Canva, Klaviyo, Notion; Figma, vendors, SEO, editing.
-- Changes over time: none visible.
 - Advice: show what you did and why you had the "special touch"; industry-specific experience.
 
 ### Developer productivity engineer (3 reviews; 2025-01-01 to 2025-01-15)
 - **Most recent list (2025-01-13):** he is unsure what the role needs; thinks it is near platform engineering: cloud, Datadog, Terraform (Jan 2025).
 - He praised AWS/CDK, infrastructure, microservices, CI/CD, Docker, scaling on one resume (Jan 2025). It may be very niche (Jan 2025).
-- Changes over time: none visible.

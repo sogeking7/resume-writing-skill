@@ -3,6 +3,7 @@
 - items read: 551 of 551; date range: 2024-09-24 to 2026-12-25
 - All review counts are rough (counted by scanning). Many reviewed people named two or three target roles; they are counted under the role he actually judged them against.
 - "Version" below means the list he was reading out in that period. The date boundaries are the first and last items in this file that show that list; lists overlap a little at the edges.
+- "Published list" lines give the row for that job title in his public spreadsheet, "Qualification List and Episode Guide" (the "Keyword List" link on the Resume Resources page of headlessheadhunter.org), as read on 26 December 2026. The date is the row's "Last Updated" cell; some rows give only a day and month, and some have no date. The sheet says its lists are for the US market. Everything else in this chapter comes from what he said in the videos. Where a published row is newer than the last review of a role, treat the row as his current list, and check the live sheet for a newer version when you can.
 
 ## Roles
 
@@ -32,6 +33,7 @@
   5. **30 Jan to early June 2026:** as version 4, but "stakeholders" becomes "influencing stakeholders", ETL returns, and cloud and AI are nice to have (20260130 NPFqocGJSbI@00:00; 20260602 spdXW42nnvU@23:22). In April he repeatedly said R is probably unnecessary when you have Python and should come off (20260415 RkA67J3nGpw@00:00; 20260416 nbgMdnyHDN8@07:52). On 2 June he said ETL can be removed and perhaps Word, though he then thought he had seen Word.
   6. **Mid-June to mid-Aug 2026:** as version 5 without ETL; nice to have cloud, AI, security clearance (20260615 SoAbpAGCcgo@00:00; 20260806 lcIJ9uOXJYc@18:34).
   7. **31 Aug 2026 to the end (most recent):** degree; industry; SQL; Python; Excel with VLOOKUP and pivot tables; Office suite (Word, PowerPoint, Outlook); data visualization (Power BI or Tableau); influencing stakeholders; explaining technical concepts to non-technical stakeholders; how you solved a problem with data; AI-assisted development tools such as Claude Code; multiple projects and deadlines. Nice to have: ETL, security clearance. R, macros and Looker are no longer read out (20260831 83WqdelQEzA@00:00; 20261214 hkE9gYZdoCo@14:02).
+- **Published list** (row updated 12 Aug 2026): the same as version 7 above. Its nice-to-have line reads R, ELT, ETL, security clearance, so the row has not been changed since his October and November 2026 remarks about dropping ETL and ELT.
 - Role-specific advice in these items:
   - Explaining data to stakeholders, customers or clients is arguably the most important part, and it is a qualification rather than a keyword (20250321 naOo1WEjT14@13:42). Explaining to non-technical stakeholders is "massive" and the most critical item (20261124 gf46FjRgpHg@00:44).
   - Say what the data was used for and what problem it solved, not what the data is or how you obtained it. He calls this the item most analysts miss (20251110 spoJ6am6yp4@00:00; 20260219 m5ucIwFAnzs@25:20; 20251015 cxURlVsHWYc@00:00).
@@ -70,6 +72,8 @@
 - Named once or twice: ETL, statistical analysis (20241202 1m7dt9lLuIA@00:00); AI/ML, Jira (20250124 7gp9OzFER2o@09:51); influencing stakeholders as a bonus (20260413 yOI4UFFVeAg@22:27); AI tools, and industry if you have it (20260901 5elqTF2r5YA@21:48).
 - Level differences he states: interns need only about 50% of the list, against about 75% normally (20250929 KPHtAZxfiHg@18:23; 20260901 5elqTF2r5YA@21:48). Industry may not matter for interns (20250929 KPHtAZxfiHg@18:23).
 - Changes over time: from the long data analyst list (Jan 2025) to a short basic list plus teamwork and direction/criticism (from Aug 2025). AI tools appear in Sept 2026.
+- **Published list** (row "Data Analyst Intern", dated 8/14, no year given): the list he read out in September 2026: degree; SQL, Python, Power BI, Tableau, Excel, MS Office, PowerPoint, AI tools, R, and industry if you have it; working with others; taking direction and criticism.
+  - Row "Data Analytics Intern" (dated 11/28, no year given): a shorter basic list: degree; basic knowledge of SQL, Python data tools (pandas, NumPy or similar) and Excel (VBA, macros, pivot tables); working with others; taking direction and criticism.
 - Role-specific advice: show current enrolment with the degree (key) (20250124 7gp9OzFER2o@09:51). Missing the core tool items means not really moving forward (20260310 dDbq3Hkj_Pc@09:25; exact count unclear). Say what the data was used for, not how it was obtained (20260901 5elqTF2r5YA@21:48). His list was based on multiple company postings (20260327 5zmzQqeD9jM@17:49).
 - Citations: (20241202 1m7dt9lLuIA@00:00), (20250812 3PhrQcHS-xg@30:47), (20250929 KPHtAZxfiHg@18:23), (20251209 RUSnTkSUt08@18:33), (20260327 5zmzQqeD9jM@17:49), (20260413 yOI4UFFVeAg@22:27), (20260901 5elqTF2r5YA@21:48)
 
@@ -88,6 +92,7 @@
   6. **Mid-Jan to early May 2026:** MLOps takes the place of cloud in the list and ETL disappears; only "a little AI" (20260114 3NY1EjG6fjk@23:05; 20260508 en3TvCx36aw@06:32).
   7. **Late May to mid-July 2026:** Python or R (Python preferred), SQL, industry, explaining, influencing, cross-functional, MLOps (he said he may remove it), Office, dashboards; AI becomes extra credit (20260525 7g-rRIVRo9M@13:05; 20260715 1Q3xmuqech4@00:00).
   8. **20 Oct 2026 to the end (most recent):** degree; Python; SQL; PyTorch, TensorFlow (scikit-learn sometimes); machine learning; AI tools; industry; communicating technical details to non-technical stakeholders; cross-functional; influencing stakeholders; how you solved a problem with data; statistical modeling; data sets; data validation techniques; R nice to have. Office, MLOps and dashboards are no longer read out (20261020 jOemoQR1CRg@37:44; 20261223 FC42VnLXHCU@00:00).
+- **Published list** (row updated 9 Oct 2026): the same as version 8 above.
 - Role-specific advice in these items:
   - Explaining to non-technical people is the most important item, "most of your job" or half of it (20251030 VSK2CoqgLmI@09:21; 20251031 -wZEysN-QQE@20:04).
   - SQL: "absolutely needed" and in basically every posting (20241217 NqAuu1oU0e8@03:50; 20250114 hJB08KW9-bQ@00:00); missing it is probably an instant rejection (20260114 3NY1EjG6fjk@23:05).
@@ -116,6 +121,7 @@
 - Named once or twice: big data and databases (20250408 4lacws6kqrI@13:56); Power BI dashboards (20260824 YMDuVH1TtPU@10:48).
 - Level differences he states: a master's intern needs only about 50 to 60% of the data scientist list, in less depth (20250312 cwkLZ-mYEss@19:16). The share expected depends on the degree (20260326 _GvtYvs7Rq0@27:07). Teamwork and criticism matter less for a master's student (20250904 NkTyMk-TdU8@00:00).
 - Changes over time: none clear beyond the full-time list changes.
+- **Published list** (row dated 8/5, no year given): degree; basic knowledge of SQL, Python, machine learning, pandas, NumPy, scikit-learn, TensorFlow and PyTorch; Power BI dashboards; working with others; taking direction and criticism.
 - Role-specific advice: among ML/AI/LLM/NLP the word "AI" is the primary one; SQL is also primary (20250904 NkTyMk-TdU8@00:00).
 - Citations: (20241209 -UIR8DBdlH0@09:40), (20250312 cwkLZ-mYEss@19:16), (20250605 EUoNm46dmnM@18:06), (20250904 NkTyMk-TdU8@00:00), (20251120 kAdNId3eKsU@17:41), (20260326 _GvtYvs7Rq0@27:07), (20260824 YMDuVH1TtPU@10:48)
 
@@ -131,6 +137,7 @@
   3. **Sept 2025 to early Jan 2026:** adds generative AI, C++, LangChain, RAG; MLflow/Anaconda dropped; CAD, FEA, Git, CI/CD, APIs remain niche bonuses (20250909 OYQOfZ1fXbY@10:07; 20260109 Ret2me1KTMk@13:07).
   4. **23 Jan to early May 2026:** LLMs (OpenAI, Claude, Llama, LangChain, LangGraph), MLOps, CI/CD, containerization, Kubernetes, cloud, SQL, ML frameworks, Python, R, ML pipelines, NLP, influencing cross-functional teams, explaining complex topics, production-grade ML systems zero to one. CAD/FEA gone (20260123 -mfGby9mf54@14:41; 20260504 g0nmM16k4Mo@28:28).
   5. **13 May to 18 Aug 2026 (most recent in this file):** degree; machine learning (ML); cloud; CI/CD; Databricks; Git; SQL; Python, or Java or C#/.NET; cross-functional; communicating technical details to non-technical people; ML frameworks/libraries; scale of systems built; training, tuning and deploying models in production from 0 to 1 (20260513 QX1YxIj-MZM@12:45; 20260818 OeaR5LAaxew@25:57). In August he said this list was about 3 months old and 85 to 90% accurate.
+- **Published list** (row updated 29 Apr 2026): the same as version 5 above; the frameworks it names are TensorFlow, PyTorch, scikit-learn, pandas and NumPy.
 - Role-specific advice in these items:
   - Spell out "machine learning (ML)" the first time, in the bullets, ideally the first sentence (20260302 5A8Mxo-XoGY@21:44; 20260309 dYdHs8sjQ-E@28:00).
   - Put the scale of systems in non-technical terms: large user counts, not percentages or technical numbers (20260521 2z8R3qn15NQ@46:45; 20260626 EqsH_s5ZVvs@00:00).
@@ -150,6 +157,7 @@
 - Named once or twice: Spark, PySpark, CI/CD depending on role (20241121 HATIpq4GMXA@04:37); multitasking (20250526 1ACRqQSfvi8@17:38); Hugging Face-type tools (20250905 kZfKAFEA-2M@13:52); Claude (20260216 bFisioYlqLU@22:18); LangChain or agentic, "probably", but not LangGraph for an intern (20260107 HmrUz5YLsdc@27:46).
 - Level differences he states: a master's ML intern needs about 50% of the full ML engineer list, against about 75% for full-time (20251126 KBLX_Geplpc@13:07; 20260122 62-62tQncT8@25:18). A master's candidate is expected to have a bit more than the minimum (20250807 pTm6p0RVSXg@00:00). At least one bullet on direction/criticism and teamwork unless there is previous work experience (20260122 62-62tQncT8@25:18).
 - Changes over time: list stable from mid-2025 to spring 2026. The last item reduces it to basic ML knowledge, degree, working well with others, taking direction and criticism, "that is it" (20260626 EqsH_s5ZVvs@00:00).
+- **Published list** (row "ML Intern", undated): the same items as "Named in most reviews" above; it has not been shortened to the June 2026 wording.
 - Role-specific advice: Python or C++, not both needed (20251127 oLWm3eb63oU@08:30). Ideal order: Python or R, then AI, then the rest (20250411 rsVDOqnJbZ0@05:22).
 - Citations: (20241121 HATIpq4GMXA@04:37), (20250623 M-oCaPg42aY@13:01), (20250807 pTm6p0RVSXg@00:00), (20251126 KBLX_Geplpc@13:07), (20260122 62-62tQncT8@25:18), (20260312 WIBrLeQUV7E@20:50), (20260626 EqsH_s5ZVvs@00:00)
 
@@ -164,6 +172,8 @@
   2. **8 Sept 2025 to mid-June 2026:** AI, LLM, NLP, Python, TensorFlow, PyTorch, cloud, NumPy, R, MATLAB, SDLC, CI/CD, DevOps, one or two of RAG / ML / LangChain / scikit-learn / pandas / agentic, and explaining to non-technical people. Hadoop, Spark and Kafka go (20250908 BRrQ6Q5Tj40@00:00; 20260611 PhfohROossI@23:56). In March 2026 he said this list was slightly outdated (20260303 lEMNtRnanAU@00:00) and that MATLAB does not really matter (20260320 by8wrrXW3So@00:00).
   3. **24 June to late Sept 2026:** degree; Python (preferred) or another backend language; ML; LLMs; a named cloud; built things in production; agentic and multi-agent systems; agentic coding (Claude Code, OpenAI Codex, Cursor); frameworks (LangGraph, LangChain, Google ADK, OpenAI Agents SDK); communicating technical details to a non-technical audience; MLOps; AI architecture; AI orchestration. Rare: industry, SQL, RAG, Git, NumPy, scikit-learn (20260624 4LitoBqzDno@10:47; 20260925 lsjgzk_w2ow@35:21).
   4. **23 Oct 2026 to the end (most recent):** degree; LLMs; MCP; RAG; agentic systems and frameworks (LangGraph, LangChain); Python; SQL; Git; CI/CD; APIs / REST APIs; AI workflows in production; zero to one; communicating complex technical details to a non-technical audience cross-functionally. Nice to have: open source contributions, DevOps, cloud, other languages (20261023 SJOxn9fSLxE@19:49; 20261225 A21xSEya5rw@00:00). SQL and RAG move from rare to core; named agentic coding tools, MLOps and orchestration are no longer read out.
+- **Published list** (row "AI Engineer", updated 15 Oct 2026): the same as version 4 above, plus Agile under nice to have and a final line naming AI safety controls, content filtering and guardrails.
+  - Row "AI Developer" (undated): a shorter list: LLM, AI/ML/NLP, PyTorch, TensorFlow, cloud, Hugging Face, Python, and company-specific items (chat bot, industry, UI/UX).
 - Role-specific advice in these items:
   - Explaining to non-technical people is critical and missing from almost every AI engineer resume (20260519 XKZqXfglyEs@00:00; 20261124 gf46FjRgpHg@16:35); failing it is almost an instant rejection (20261203 DenYnHD5AHo@15:46). A layman must understand you, because you deal with customers (20261107 XINUf6FDLKw@00:00).
   - Creating multi-agent infrastructure that other engineers build on is the "golden ticket"; architect it, not just use it (20261118 TN3msdBL2Ms@00:00; 20261201 XGos0LdqvtA@00:27; 20261208 1JCqK3IM360@15:38). Agentic infrastructure, not chatbots (20260721 ARIdRsfKRK0@18:30).
@@ -184,6 +194,7 @@
 - Named once or twice: Hugging Face APIs (20260324 Z1GePqTx_XA@17:44); Pydantic, scikit-learn for ML (20261120 ChVzhx5307o@00:00); AutoML (20261117 uWLLTeoRotk@09:13); pandas (20260924 ZknlvQrmuao@15:38).
 - Level differences he states: only a couple of items from each group are needed; do not cram them all (20260625 YJjHYkE9J1U@22:10; 20260706 DYZ8oOcsV-I@29:26). More of the list is better, but not all is needed (20260917 T8gRmwZcwSo@24:39). A master's AI intern needs intermediate knowledge, about 50% of the full-time list (20260324 Z1GePqTx_XA@17:44). Full-time wants heavy keywords, with teamwork assumed (20250318 DzGO57aLmKI@19:16).
 - Changes over time: 2025 to early 2026: a basic language, some AI, cloud, teamwork and criticism. From 19 June 2026 the two-group list (basic software engineering plus basic AI) with explaining to non-technical people, stable to the end (20260619 PSjDAEW-LiU@10:02). In Jan 2026 he thought LangGraph maybe too new for interns (20260114 3NY1EjG6fjk@00:00); by late 2026 he prefers it (20261110 BMvYdlN1TjU@00:00).
+- **Published list** (row updated 31 Aug 2026): the same two-group list as above; the AI tools it names are ChatGPT, Claude or GitHub Copilot.
 - Role-specific advice: show building things with AI, not just using it (20261120 ChVzhx5307o@00:00); AI tools alone are not enough (20261110 BMvYdlN1TjU@00:00). Explaining to non-technical people matters more here than for a regular software intern (20261117 uWLLTeoRotk@09:13).
 - Citations: (20250318 DzGO57aLmKI@19:16), (20260210 lNsXlrkbT4s@25:25), (20260619 PSjDAEW-LiU@10:02), (20260728 VrolkOLOOKM@16:10), (20260811 PxMjklAkvYs@00:00), (20261211 ozYozLSwfqk@00:00), (20261225 A21xSEya5rw@11:04)
 
@@ -200,6 +211,7 @@
   4. **6 Mar to mid-May 2026:** Scala and algorithms dropped; multiple deadlines and DevOps move into the core; data visualization (Power BI, Tableau) added from late April; bonus MS Office and a little AI (20260306 hqFA029zGUM@07:56; 20260512 3ircn4C0N0c@25:19).
   5. **11 June to mid-Aug 2026:** cloud must come with its services (AWS S3, EC2, Lambda or the Azure/GCP equivalents); Git added; Tableau, Power BI, AI/ML, BigQuery, Snowflake, CI/CD become nice to have (20260611 PhfohROossI@30:11; 20260817 cUSSrDvuxsU@23:54).
   6. **18 Sept 2026 to the end (most recent):** degree; industry; cloud (Azure preferred, AWS or GCP fine); CI/CD; Python; SQL; ETL/ELT and data pipelines; Docker; Kubernetes; data warehouse and/or data lake/lakehouse; communicating technical details to a non-technical audience cross-functionally; meeting deadlines; Power BI/Tableau dashboards; the rest extra credit (20260918 OvnQe_ADMfM@00:45; 20261223 FC42VnLXHCU@15:36).
+- **Published list** (row updated 2 Sep 2026): the same as version 6 above. It names the extra-credit items: clearance, Snowflake, AI, Agile, scalability, Apache Airflow.
 - Role-specific advice in these items:
   - Communicating data plans to non-technical people is "huge" or critical in every version (20250326 us5w4e641VU@00:00; 20261127 C7l5GwyVj9U@08:50).
   - SQL was the most important, in two thirds or more of jobs; Scala in about 1 in 8, data warehousing in about a tenth (20250421 qQ6sUe6lC30@17:04).
@@ -217,6 +229,7 @@
 - Named once or twice: PySpark, NumPy, REST API (20260914 j9iAcY0npOY@22:36); Go as an alternative language (20260929 e3agq56TBLo@28:59); Databricks and visualization tools as nice to have (20260519 XKZqXfglyEs@24:42).
 - Level differences he states: basics only; pipelines, visualization, Git and Databricks were not dealbreakers in May 2026 (20260519 XKZqXfglyEs@24:42).
 - Changes over time: Git, CI/CD, data modeling and Snowflake are listed by Sept 2026.
+- **Published list** (row updated 9 Sep 2026): degree; Python or Java; SQL; cloud with its service names (AWS and S3); CI/CD; Git; data modeling; data warehouse (Snowflake); ETL/ELT; data structures; working with others; taking direction and criticism; extra credit: MATLAB, AI, pipelines.
 - Role-specific advice: Python preferred over Java in the US (20261110 BMvYdlN1TjU@15:26).
 - Citations: (20250814 fj4nlZu7u9k@34:37), (20260519 XKZqXfglyEs@24:42), (20260914 j9iAcY0npOY@22:36), (20260929 e3agq56TBLo@28:59), (20261110 BMvYdlN1TjU@15:26)
 
@@ -227,6 +240,8 @@
 - Named once or twice: Snowflake, Redshift, BigQuery (Snowflake alone should be fine) (20261213 mMdLm7ldThk@10:24).
 - Level differences he states: none.
 - Changes over time: the Dec 2026 list is shorter: degree, SQL, ETL, data pipelines, dashboards with BI tools, cross-functional, Snowflake/Redshift/BigQuery, explaining to non-technical customers and stakeholders. ETL moved from extra credit to core.
+- **Published list** (row updated 25 Nov 2026): the December 2026 list: degree; SQL, ETL, data pipelines; building dashboards with BI tools (Tableau or Looker); cross-functional work; Snowflake, Redshift, BigQuery; explaining complex topics to non-technical customers and stakeholders; nice to have: AI, Python, cloud.
+  - A second row with the same title (undated) still holds the earlier list given under "Named in most reviews", with ETL, ELT, R and data governance as extra credit.
 - Role-specific advice: building dashboards with BI tools is the main difference from a data engineer (20261213 mMdLm7ldThk@10:24). About 75% needed (20260121 rqDwgxl6QFo@29:07).
 - Citations: (20260106 YQDhWz7c6_E@06:55), (20260109 Ret2me1KTMk@08:28), (20260121 rqDwgxl6QFo@29:07), (20260224 4-Lcr2k9L60@23:10), (20261213 mMdLm7ldThk@10:24)
 
@@ -237,6 +252,9 @@
 - Named once or twice: QlikView (20250812 3PhrQcHS-xg@23:08); for Sweden: Swedish fluency, PowerShell, SSIS, SSRS, SSAS, QlikSense, cloud (20250703 Kt2VikJMNmI@05:51); for Canada as a bonus: R, SAP, French and English (20250813 oowiChnGtks@27:41); for BI engineer: Looker, dbt, shell scripting, dimensional models, Excel for data validation, Agile/Scrum/Kanban/Waterfall, with DAX and ETL nice to have (20251015 jogda1pFtwE@16:56).
 - Level differences he states: none.
 - Changes over time: none visible.
+- **Published list** (row "Business Intelligence Analyst", updated 4 Aug 2025): the items above, with ETL (data warehouse) and QlikView in the main list; bonus: Python, R, AI/NLP.
+  - Row "Canada - Business Intelligence Analyst" (undated): degree; SQL; AI; Tableau, Power BI, data visualization; MS Office and Excel (pivot tables, VLOOKUP); talking with customers and stakeholders and explaining complex topics; industry; bonus: Python, R, SAP, French and English.
+  - Row "Business Intelligence Engineer" (undated): degree; data visualization tools (Looker, Power BI); SQL, dbt, Python, R, shell scripting; dimensional models; explaining complex topics to non-technical people, in terms of what the data was used for and not how you got it; Excel for data validation; cross-functional work; Agile, Scrum or Kanban; nice to have: DAX, ETL.
 - Role-specific advice: Excel (pivot tables, VLOOKUP) was in every description (20250813 oowiChnGtks@27:41).
 - Citations: (20250703 Kt2VikJMNmI@05:51), (20250812 3PhrQcHS-xg@23:08), (20250813 oowiChnGtks@27:41), (20251015 jogda1pFtwE@16:56)
 
@@ -245,6 +263,7 @@
 - Named in both: SQL; Tableau; Power BI; Excel, Word, PowerPoint; cross-functional work from individual contributors up to managers; explaining complex topics to non-technical people; several projects or deadlines.
 - Named once: maybe Looker, solving problems using data (20241127 LS7r-zMpC9Q@05:26); Outlook, Jira, SAP, requirements gathering and documentation, Agile/Scrum/Waterfall, industry (20251219 XVzDz1IXE_g@16:26).
 - Changes over time: too few to say.
+- **Published list**: the sheet's one row with this title, "Business Analyst" (updated 7 Dec 2026), is given under "Business analyst" in 14-roles-product-project.md.
 - Citations: (20241127 LS7r-zMpC9Q@05:26), (20251219 XVzDz1IXE_g@16:26)
 
 ### Quantitative developer (≈6 reviews; 2025-02-05 to 2026-12-03)
@@ -254,6 +273,7 @@
 - Named once or twice: Polars, multi-threading, multiprocessing, Bash, Kafka, Redis, risk, statistics, asset pricing, optimization (20250205 R1Sy0BiLKjY@13:44); Java, SciPy, Matplotlib, SQL, reproducible analysis or pipelines, Airflow, Snowflake, Docker, MLOps, real-time or historical market / time series data, stakeholder management (20251217 uCP1w_Sr7TM@00:00).
 - Level differences he states: usually 3 to 5 years; entry level barely exists (20261021 0OJQsIYE58M@40:18). Most wanted a master's or higher in Feb 2025 (20250205 R1Sy0BiLKjY@13:44).
 - Changes over time: the Dec 2025 list was data-engineering heavy; the Oct to Dec 2026 list is degree, C++, Python, Linux, finance industry experience, financial markets and options, infrastructure, ML, communicating to non-technical people.
+- **Published list** (row dated 10/12, no year given): the same as the October to December 2026 list above.
 - Role-specific advice: most important is what you use the data for (20251217 uCP1w_Sr7TM@00:00). Mathematical work can stand in for financial industry experience (20261203 DenYnHD5AHo@00:19).
 - Citations: (20250205 R1Sy0BiLKjY@13:44), (20251217 uCP1w_Sr7TM@00:00), (20261021 0OJQsIYE58M@40:18), (20261028 tkz8r6qO1Q8@04:39), (20261203 DenYnHD5AHo@00:19)
 
@@ -262,6 +282,7 @@
 - Named in most reviews: degree; Python and/or C++; finance, markets, trading; works well with others; takes direction and criticism.
 - Named once or twice: R, MATLAB, mathematical modeling, probability theory, statistics (20250530 5xPDMeUNqJs@13:55); SQL, data sets, Snowflake, cloud, Docker, CI/CD, Agile (20260113 qs0UTUWCKns@16:13); Linux, finance theory, systematic trading, communicating to a non-technical audience (20260923 CCkrnY04XfM@27:17).
 - Level differences he states: an intern needs only about 30 to 40% of the quant developer list, except the degree, teamwork and direction/criticism (20260113 qs0UTUWCKns@16:13).
+- **Published list** (row "Quantitative Developer Intern", updated 4 Sep 2026): degree (CS, math or similar); Python, C++, C#; Linux; finance theory; quantitative, systematic trading; financial markets and the trading industry; communicating technical details to a non-technical audience; working with others; taking direction and criticism.
 - Role-specific advice: trader roles want a trader who codes some, not a master coder; clubs or personal trading count (20250530 5xPDMeUNqJs@13:55). Quant needs different qualifications from software engineering (20260626 EqsH_s5ZVvs@23:10).
 - Citations: (20250530 5xPDMeUNqJs@13:55), (20260113 qs0UTUWCKns@16:13), (20260923 CCkrnY04XfM@27:17)
 
@@ -275,6 +296,7 @@
 ### Data entry (2 reviews; both 2025-12-15)
 - Titles merged here: data entry; data entry specialist, remote.
 - Named in both: Microsoft Office (absolute must); no grammatical errors; scheduling; data organization; data entry experience; some industry software or knowledge (medical software, CRM); multitasking with deadlines.
+- **Published list** (undated row): the same items as above.
 - Role-specific advice: earlier he said data entry is a different, admin-like target from data analyst, built on Word and Excel (20250203 aRna14ZCeWU@10:00).
 - Citations: (20251215 3cd6_82i30g@00:00), (20251215 n_W_CBo_39E@00:00), (20250203 aRna14ZCeWU@10:00)
 
@@ -347,9 +369,9 @@
 - **Machine learning researcher (possibly internship):** education; Python or R; cloud; models, ML, LLM, RL; first-author publications at AI conferences (huge); bonus C, C++, Java; for an internship, teamwork and criticism (20250529 qivEKqVaxM8@21:00)
 - **AI program manager:** AI; PMP; Microsoft Project and Visio; Microsoft 365 and pivot tables; cross-functional; highly matrixed organization; stakeholders/customers/clients; how you succeeded; managing many projects or programs at once (20250530 5xPDMeUNqJs@24:42)
 - **AI researcher engineer:** JavaScript, Python or GenAI, NLP, LLM, PyTorch, TensorFlow, DSPy; list incomplete (20250603 nGXuc1bK5W8@11:34)
-- **HR data analyst:** degree; HRIS platforms (UKG Ready, ADP, Workday, Paycom); maybe a little ATS; data visualization; a little SQL; stakeholders and explaining HR topics; HR policy and law; Excel with VLOOKUP (critical); multiple projects and deadlines (20260108 VAHZGObR-qU@07:54)
-- **Quantitative research intern, London:** degree, master's, PhD; Python, C++; mathematics/quantitative; statistical analysis; numerical programming; machine learning; pandas, NumPy, R, MATLAB; communicating to technical and non-technical audiences (critical) (20260511 7vk6tKeRfCA@14:51)
-- **Quantitative researcher (not quant developer):** bachelor's with 2+ years, or MS/PhD; Python, pandas, NumPy, C++ (R and SQL optional with those); algorithmic trading; research; data analysis; quant finance concepts; communicating to a non-technical audience (critical); proactive problem solving with math; some ML; extra: market microstructure, forecasting (20260720 JxARz0sFv24@17:42)
+- **HR data analyst:** degree; HRIS platforms (UKG Ready, ADP, Workday, Paycom); maybe a little ATS; data visualization; a little SQL; stakeholders and explaining HR topics; HR policy and law; Excel with VLOOKUP (critical); multiple projects and deadlines (20260108 VAHZGObR-qU@07:54). **Published list** (row updated 29 Dec 2025): the same items without ATS; it names Tableau, Power BI and Looker, and Excel macros and pivot tables.
+- **Quantitative research intern, London:** degree, master's, PhD; Python, C++; mathematics/quantitative; statistical analysis; numerical programming; machine learning; pandas, NumPy, R, MATLAB; communicating to technical and non-technical audiences (critical) (20260511 7vk6tKeRfCA@14:51). **Published list** (row "Quant Research Intern", updated 11 Dec 2026): a newer, shorter list: degree; financial markets; quantitative; Python, SQL, data science libraries; problems you solved; communicating technical findings clearly to technical and non-technical audiences; working with others; taking direction and criticism.
+- **Quantitative researcher (not quant developer):** bachelor's with 2+ years, or MS/PhD; Python, pandas, NumPy, C++ (R and SQL optional with those); algorithmic trading; research; data analysis; quant finance concepts; communicating to a non-technical audience (critical); proactive problem solving with math; some ML; extra: market microstructure, forecasting (20260720 JxARz0sFv24@17:42). **Published list** (row updated 1 Jul 2026): the same items.
 - **AI engineer / forward deployed engineer:** the late-2026 AI engineer list plus dealing with customers (20261117 uWLLTeoRotk@14:33)
 
 ## Unclear

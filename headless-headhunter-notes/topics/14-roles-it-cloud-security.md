@@ -2,6 +2,7 @@
 - items read: 187 of 187; date range: 2024-07-24 to 2026-12-10
 - Review counts below are hand tallies (approximate). "Most / some / once or twice" is relative to the number of reviews of that role.
 - Ratios such as "1 in 50" mean interviews per applications.
+- "Published list" lines give the row for that job title in his public spreadsheet, "Qualification List and Episode Guide" (the "Keyword List" link on the Resume Resources page of headlessheadhunter.org), as read on 26 December 2026. The date is the row's "Last Updated" cell; some rows give only a day and month, and some have no date. The sheet says its lists are for the US market. Everything else in this chapter comes from what he said in the videos. Where a published row is newer than the last review of a role, treat the row as his current list, and check the live sheet for a newer version when you can.
 
 ## Roles
 
@@ -43,6 +44,7 @@
   - July to September 2025: DNS/DHCP/TCP-IP/VPN and Jira/ticketing are added (20250701 Jj4ntsCRlFI@22:21), then Active Directory and PowerShell (20250923 Ms2dePju5bw@00:00). PowerShell is a bonus from late October 2025 (20251028 ISogIin_EwA@15:35).
   - From 2026-08-04: "explaining tech to a non-tech audience", Slack and Zendesk are in nearly every list (20260804 l9bLeokMYSc@20:00). He had asked for explaining to non-technical people in 2024, but it is mostly missing from the lists between early 2025 and July 2026. By November 2026 he calls it the most common keyword (20261103 8GhrPRebENg@12:24); in December 2026 he says inability to do it is probably instant rejection (20261205 ihG9DWqBzcA@00:21).
   - In July 2026 he said his help desk keyword list dated from March 9 and might be slightly outdated (20260706 DYZ8oOcsV-I@15:11).
+- **Published list** (row "IT Support Specialist / Helpdesk", updated 8 Jul 2026): the items above, with explaining tech to a non-technical audience, Slack and Zendesk in the main list. Its industry examples are Azure, LAN/WAN and CRM, and its bonus line reads CompTIA A+, Microsoft Certified Desktop Support, PowerShell.
 - Role-specific advice in these items:
   - About 75% of the list is needed (20251211 wkwj4_fF69c@00:00; 20260331 1FF7rIMzAuI@00:00). Name only the environments that apply.
   - Postings range from helping people install programs to network security, so specialise a little (20250923 Ms2dePju5bw@00:00). Industry-dependent items (Azure and certs, LAN/WAN, CRM) may justify separate resumes (20250626 7C6u_OM8pOU@00:00).
@@ -96,6 +98,7 @@
   - From 2026-03-11: a new list with GitHub Actions, Python, PowerShell, Bash, Helm and Ansible, bonus AI and Databricks (20260311 hnmblkdPosM@20:50). SQL is gone; Docker is mostly gone (it returns in 20260812 -MrDeKPagIk@45:01).
   - June to August 2026: Chef and monitoring tools (Prometheus, Grafana, Datadog) are added (20260609 QYfhdYcQ0w4@18:31).
   - From 2026-10-02: degree, Jira and communicating technical details to non-technical audiences (called critical or huge) are added; GitHub Actions, Helm, Databricks and monitoring tools are no longer named (20261002 ROMypjOrr7w@00:00; 20261119 UmmEl-qfJNM@00:33).
+- **Published list** (row updated 18 Sep 2026): the list read out from 2 October 2026: degree; DevOps; cloud with its keywords; Linux; Jira; CI/CD pipelines; Kubernetes; infrastructure as code (Terraform, Ansible); communicating technical details to a non-technical audience cross-functionally; Bash, PowerShell, Python.
 - Role-specific advice in these items:
   - About 75% of the keywords is enough (20250310 ImC7HOerZCk@14:12; 20250704 laNsicrs1fQ@12:47; 20260420 h-kY284BUBA@27:31).
   - Name a cloud service or two, but do not overload (20260402 xMA3OMBw5iY@29:26).
@@ -114,6 +117,7 @@
 - Named once or twice: AI, dashboards (20241116 m9GprYtRB9A@04:38); monitoring, logging, caching, scaling, parallelization, SQL, network protocols, firewall management, security, troubleshooting (20250905 kZfKAFEA-2M@09:17); degree, SDLC, a back-end language (20260128 otsVp-6_YCs@18:29); possibly explaining complex topics to non-technical people, GitHub Actions, PowerShell, Bash, Helm, Ansible, Chef (20260728 VrolkOLOOKM@29:21).
 - Level differences he states: an intern needs only part of the full-time DevOps list: roughly 30–40% against the normal 75% (20250814 fj4nlZu7u9k@22:53), later about 40–50% (20260728 VrolkOLOOKM@29:21).
 - Changes over time: the share needed moved from 30–40% (August 2025) to 40–50% (July 2026, most recent).
+- **Published list** (row updated 14 Jan 2026): degree; basic knowledge of DevOps, meaning Git, CI/CD, cloud, Linux/Unix, SDLC, infrastructure as code, Terraform, Docker and a back-end language; working with others; taking direction and criticism.
 - Role-specific advice:
   - Tech stack keywords are more stringent than for general software engineering (20241116 m9GprYtRB9A@04:38).
   - Cloud should come first (20260128 otsVp-6_YCs@18:29).
@@ -135,6 +139,8 @@
   - February to March 2026: a fixed AWS list (SDLC, SQL, EC2, S3, RDS, Lambda, Git, CI/CD, scripting, DevOps, Agile) (20260206 DTxdaj3wa5s@28:30).
   - July 2026: CloudWatch, Kubernetes, Linux/Windows, Excel; explaining to non-technical stakeholders called critical (20260702 87zVoy10igo@19:15).
   - October to November 2026: certs, "cloud infrastructure", Ansible, Prometheus/Grafana; clearance and "DevOps" as nice to have; SQL and the non-technical communication item are not named (20261022 6VdDXgy6ajQ@27:47; 20261126 h3h8QiyzNX0@12:18).
+- **Published list** (row "Cloud Engineer", updated 14 Oct 2026): the October to November 2026 list: degree and certs; Azure or AWS with its keywords; cloud infrastructure; CI/CD; Agile; Ansible; infrastructure as code (Terraform); Python, Bash, PowerShell; monitoring platforms (Prometheus, Grafana); nice to have: clearance, DevOps.
+  - Row "Cloud Engineer / (Canada)" (undated): a different list: cloud with its service names; IAM; infrastructure as code (Pulumi, Terraform); Python, Bash, shell scripting; CI/CD; VPCs, DNS, security groups, routing, gateways, firewalls; Kubernetes, OpenShift, Docker, Datadog; the words DevOps and cloud engineer.
 - Role-specific advice in these items:
   - About 75% needed (20250829 ZKc_uwNvq50@23:11; 20260227 _sA8wls8R0A@00:00).
   - Pick one cloud and swap the service names to match the target (20260702 87zVoy10igo@19:15; 20261022 6VdDXgy6ajQ@27:47).
@@ -163,6 +169,7 @@
   - 2025 to April 2026: long, varying lists, with repeated warnings that he has little cyber experience.
   - May to August 2026: one stable analyst list: degree, industry, clearance, certs, Python, SIEM, threat detection, incident response, communicating risk; extra credit MITRE ATT&CK and cloud (20260513 QX1YxIj-MZM@00:00; 20260811 PxMjklAkvYs@09:54). It returns in expanded form with NIST/ISO/HIPAA, PowerShell, GRC and Archer in September 2026 (20260914 j9iAcY0npOY@34:51).
   - From 2026-08-27: a SOC list: degree, certs (usually), SIEM, network, systems, regulations, security, firewalls, troubleshooting, DNS, MITRE ATT&CK, non-technical communication, threat hunting; Python, Bash, CI/CD and cloud only nice to have (20260827 AmVrCu_HpAM@20:40; 20261022 6VdDXgy6ajQ@52:32).
+- **Published list**: two rows. "SOC Analyst / Cyber Security Analyst" (updated 10 Aug 2026) is the SOC list of 27 August 2026 above; the regulations it names are NIST, ISO, PCI-DSS, FERPA, GLBA, GDPR, HIPAA, FTC and privacy laws. "Cybersecurity Analyst" (updated 5 Aug 2026) is the expanded analyst list of September 2026: degree; industry and clearance (DoD, military, ISO, HIPAA); certifications (CompTIA Security+, CEH, CISSP, OSCP, GIAC); security regulations (NIST, ISO, HIPAA); Python; PowerShell; SIEM tools; threat detection; incident response; GRC; Archer; communicating security risks clearly to non-technical stakeholders; Jira; and a last line with MITRE ATT&CK, cloud and AI.
 - Role-specific advice in these items:
   - Share of the list needed: about 50% for cyber, versus the usual 75% (20251003 1QlA-yyF7GY@00:00); 30–45%, later in the same video "like 50%", because roles vary widely and the market is relatively good (20260330 tNt7xVOybvA@09:21); roughly 65–75% plus one or two particular things (20260428 QNrPoyZUGao@17:02); about 75% (20260513 QX1YxIj-MZM@00:00, most recent).
   - Communicating to non-technical people is called the most important item (20260923 CCkrnY04XfM@00:00).
@@ -183,6 +190,8 @@
   - Splunk, NIST CSF special publications, incident response, SDLC, encryption, risk assessment, threat modeling (20260522 PV8CmxcyWdA@12:19).
 - Level differences he states: none.
 - Changes over time: October and November 2026 share a stable list: degree, certs, clearance, cloud, IAM, NIST, SIEM, PowerShell/Bash/Python, risk/vulnerability, contingency planning, threat detection and monitoring, non-technical communication (20261005 eeSMNvLCp4g@15:25; 20261120 ChVzhx5307o@15:27).
+- **Published list** (row "Cyber Security Engineer", updated 25 Sep 2026): the same as the October to November 2026 list above. Its frameworks line names NIST, RMF, CJIS, SOC and SOX, plus an item spelled "IKSO" that is probably ISO; clearance appears both in the first line and under nice to have.
+  - Row "Penetration Tester" (dated 12/1, no year given): its own list: cybersecurity or penetration testing experience, with a sysadmin, infrastructure, network engineering, software development or security engineering background; blue team; writing exploits from scratch; BloodHound, Mimikatz, Metasploit, Cobalt Strike; Windows and Linux internals, DNS, SMB, LDAP, Kerberos; Kali, Linux, Burp Suite, Nessus; Python, PowerShell, Bash; bonus: OSCP, CEH or GPEN.
 - Role-specific advice: you do not need everything (20241121 HATIpq4GMXA@11:30); only about 50%, usually one per group, except the degree (20250825 mf8lG73OMkU@08:29). Python/PowerShell is in nearly every posting (same item). Certifications are very important (20241121 HATIpq4GMXA@11:30).
 - Citations: (20241121 HATIpq4GMXA@11:30), (20250106 Nr6LcLS5KXw@00:00), (20250825 mf8lG73OMkU@08:29), (20260522 PV8CmxcyWdA@12:19), (20261005 eeSMNvLCp4g@15:25), (20261120 ChVzhx5307o@15:27)
 
@@ -193,6 +202,7 @@
 - Named once or twice: Visio, Excel, PowerPoint (20251112 y_dQsxBZGLo@00:00; 20251022 M4jS5ivSxE8@59:25); Linux, Unix, SQL, Python, Git (20251022 M4jS5ivSxE8@59:25); Security+, maybe red teams, firewalls, security practices (20251205 z9Dw43AML6Y@00:00); a little Python (20260514 2mlX4dkrs_A@12:02).
 - Level differences he states: interns do not need to show leading (20251205 z9Dw43AML6Y@00:00). Master's/PhD interns may need somewhat more technical content. Full-time roles need firewalls, CISSP, Python, PowerShell, SOC, WAN, Active Directory, Windows, Linux and explaining to non-technical stakeholders (both 20251112 y_dQsxBZGLo@00:00).
 - Changes over time: in April 2025 he declined to give cyber keywords at all (20250430 ASWlOkzYGoI@06:00). In late 2025 the list is soft skills plus basics. From May 2026 the concrete basics list is fixed (20260514 2mlX4dkrs_A@12:02).
+- **Published list** (row updated 1 May 2026): the same as the basics list fixed from May 2026 above.
 - Role-specific advice:
   - Nothing beyond the short list is needed (20260514 2mlX4dkrs_A@12:02).
   - Not all items are required, but it must be blindingly obvious that you have done cybersecurity, plus a couple of keywords (20261119 UmmEl-qfJNM@07:27).
@@ -202,11 +212,12 @@
 
 ### GRC analyst (≈7 reviews; 2025-10-13 to 2026-10-21)
 - Titles merged here: GRC analyst, senior GRC analyst, GRC / cybersecurity analyst.
-- Named in most reviews: GRC; security compliance; SOC or ISO or HIPAA (any one); cloud and IT certifications; AI governance; cross-functional work; NIST; CIS; audit; Microsoft tools (Excel, SharePoint, Word); navigating documentation; speaking to non-technical teams and stakeholders (big).
+- Named in most reviews: GRC; security compliance; SOC or ISO or HIPAA (any one); cloud and its certification; AI governance; cross-functional work; NIST; CIS; audit; Microsoft tools (Excel, SharePoint, Word); navigating documentation; speaking to non-technical teams and stakeholders (big).
 - Named in some reviews: other certifications (CISA; CompTIA).
 - Named once or twice: SOX (in a ton of postings), PCI, security risks and trends, compliance assessments, developing documentation standards and guidelines (20251013 N_VIoawerbw@17:40); PowerPoint, influencing stakeholders (20260218 JurbJ5jJ0Oc@28:07); degree, industry, clearance as nice to have, Python, PowerShell, SIEM, threat detection, incident response, Archer, Jira, AI (20261021 0OJQsIYE58M@25:06).
 - Level differences he states: none explicit; the more senior review stressed audits, assessments and writing standards (20251013 N_VIoawerbw@17:40).
 - Changes over time: the list is stable from November 2025 to April 2026. The October 2026 review merges it with the cybersecurity analyst list (20261021 0OJQsIYE58M@25:06).
+- **Published list** (row dated 11/21, no year given): the same items as "Named in most reviews" above.
 - Role-specific advice: about 75% needed (20260216 bFisioYlqLU@00:00). The GRC market is relatively good, so 1 in 100 here is like 1 in 125 elsewhere (same item). Two candidates had no college degree (20260216 bFisioYlqLU@00:00; 20260218 JurbJ5jJ0Oc@28:07).
 - Citations: (20251013 N_VIoawerbw@17:40), (20251128 VsUL1xDl2cU@23:07), (20260216 bFisioYlqLU@00:00), (20260218 JurbJ5jJ0Oc@28:07), (20260402 xMA3OMBw5iY@23:12), (20261021 0OJQsIYE58M@25:06)
 
@@ -216,6 +227,7 @@
 - Named in some reviews / once or twice: nothing further; the rest is nice to have.
 - Level differences he states: none.
 - Changes over time: "DevSecOps" in the first two, "DevOps" in the December notes. The first two insist on CI/CD with security, not just CI/CD; the third note says only CI/CD.
+- **Published list** (row updated 12 Aug 2026): the same items as above, with DevSecOps and "CI/CD (security)"; nice to have: cloud, AI, a language (Python, Java).
 - Role-specific advice: the OWASP note conflicts: no need to spell it out (20260831 83WqdelQEzA@23:49) versus written out (20260909 8K-0CoFGuuQ@14:32). Market "very hot" (20261207 kW_VpDdDXDo@15:25).
 - Citations: (20260831 83WqdelQEzA@23:49), (20260909 8K-0CoFGuuQ@14:32), (20261207 kW_VpDdDXDo@15:25)
 
@@ -231,6 +243,7 @@
   - Degree, documentation, communicating complex topics to non-technical people (core), cybersecurity, deadlines (20261202 ty750ZCfWPs@13:14).
 - Level differences he states: none explicit; the level-three review used the standard list (20260309 dYdHs8sjQ-E@23:06).
 - Changes over time: December 2025 to March 2026 uses one fixed list with Python, API, CI/CD, IaC and ISO. The December 2026 list is shorter: degree, certs, Windows Server, Active Directory, Microsoft 365, Hyper-V, troubleshooting, documentation, non-technical communication, networking, cybersecurity (20261202 ty750ZCfWPs@13:14). Windows and Linux are "extra credit" there.
+- **Published list** (row updated 11 Nov 2026): the same as the December 2026 list above. It names the certificates (Microsoft, Security+, CCNA), spells out networking as TCP/IP, DNS, DHCP and VPN, and has meeting deadlines as an item.
 - Role-specific advice: 75% of the list is the break point to move forward (20260309 dYdHs8sjQ-E@23:06). Requirements change with the subdivision (network, phone, Windows, Linux) (20250815 fm2wxMBLn4Q@21:48), so type-specific keywords are needed (20241222 qeXjcKAKZtY@08:27). It shares many keywords with DevOps (20241222 qeXjcKAKZtY@00:01).
 - Citations: (20241222 qeXjcKAKZtY@00:01), (20250619 X_0hK67XziI@00:00), (20250815 fm2wxMBLn4Q@21:48), (20251218 wd-JeJa6VgE@23:09), (20260217 dN0I3smJSoU@30:32), (20260309 dYdHs8sjQ-E@23:06), (20261202 ty750ZCfWPs@13:14)
 
@@ -241,6 +254,7 @@
 - Named once or twice: Unix/Linux, shell scripting, IP services, network automation, degree (20250204 0Z8LUQyFH9M@21:07); BGP, OSPF, MPLS, IPv6 (20260304 BQfyBpdQep8@00:00); IPv4 (20261109 InDlcZ9wp-c@09:56); Juniper/Junos, troubleshooting, "network …" phrases, how you solve complex tech problems, degree (20261210 kzpTz3n88UE@12:55).
 - Level differences he states: none.
 - Changes over time: non-technical communication appears from November 2026, when he wants it even if postings do not list it (20261109 InDlcZ9wp-c@09:56), and is in the December list. The December list prefers Cisco, with Palo Alto or Juniper followed by product words, and adds a degree (20261210 kzpTz3n88UE@12:55).
+- **Published list** (row updated 4 Nov 2026): the December list in full: degree; Cisco (preferred), Palo Alto or Junos, each followed by a product word; troubleshooting; "network …" phrases; firewalls; explaining complex topics to non-technical people cross-functionally; how you solved complex technical problems; TCP/IP, DNS, DHCP, VLANs, routing, switching, VPN technologies, wireless. It names no certification and no WAN/LAN.
 - Role-specific advice:
   - Share needed: about 50% (20251009 -I4zV5Byl90@11:28); 75% (20260304 BQfyBpdQep8@00:00); 75% with at least the first group: routing, switching, firewalls, VLANs, VPNs etc. (20260324 Z1GePqTx_XA@13:55); 60–70% would be a win (20261109 InDlcZ9wp-c@09:56, most recent).
   - He says he has barely recruited this role (20250204 0Z8LUQyFH9M@21:07; 20261210 kzpTz3n88UE@12:55).
@@ -303,7 +317,7 @@
 ## Roles reviewed only once
 - **Carer / mental healthcare worker, UK** (sent together with desktop support): language fluency, basic tech, customer service, multitasking, stakeholders, Office/Excel/SharePoint, confidentiality, good practice in laws and regulations, empathy (20240811 dWgL-6ekR2c@00:01)
 - **MBA intern in IT:** managed projects, leadership, cross-functional communication, explaining complex topics, led a project from inception to end in a fast-paced multitasking environment, IT specifics (20241125 eaGxKnZT2JE@05:25)
-- **Site reliability engineer:** cloud (AWS most popular), data storage, DevOps, IaC (Terraform, Ansible, CDK), VPC, subnets, firewalls, VPNs, any primary language (Python, Java, C, Ruby), API (20250218 E1S3h8-huN8@27:35)
+- **Site reliability engineer:** cloud (AWS most popular), data storage, DevOps, IaC (Terraform, Ansible, CDK), VPC, subnets, firewalls, VPNs, any primary language (Python, Java, C, Ruby), API (20250218 E1S3h8-huN8@27:35). **Published list** (undated row): a different list: degree; cloud with its service names; collaborating with internal and external stakeholders; Datadog; infrastructure as code (Terraform, Helm); CI/CD; GitHub; Python, Go and Node.js; DevOps; Docker; Linux/Windows.
 - **"Administrator" (vague title):** he found only Microsoft Office, reception and customer service items; administrator types need tools (Excel, pivot tables, Canva, PowerPoint, PDF) (20250324 K3aQ9ZOPj8g@11:40)
 - **Cloud administrator** (also seeking sysadmin roles): bachelor's (important), the word "infrastructure" repeatedly, which cloud, SaaS, customer service, email infrastructure, SharePoint/365, certifications (very important, vary by company) (20250328 cgQe4CMRhCQ@12:17)
 - **IT consultant / cloud intern:** needs not known without a specific title; for an internship, working with others, e.g. teaching clients (20250331 lUA7XmcxmQc@23:12)
@@ -312,11 +326,18 @@
 - **Systems engineer, aerospace, military background:** degree, industry and relevant experience (most important), aircraft/aerospace work, teamwork, a little leadership, risk analysis, explaining complex topics to non-technical people, customer interaction; about 50% needed (20250425 rHLn1fdNJyc@24:47)
 - **Cloud solutions architect, Texas:** cloud/Azure (most certain), Power BI, Tableau dashboards, DevOps; he is unsure of the list and thinks it may really be an HRIS/Workday architect (20250611 jutCs_xE5dQ@20:07)
 - **Office administrator, Ireland:** Word, Excel, PowerPoint, Outlook; customer service by phone, email and in person; grammatical accuracy; invoice processing on a financial system; multitasking with how and result/reason (20250630 BPO4SPqSXZ0@23:38)
-- **Azure cloud architect:** degree; DevOps, CI/CD and GitHub Actions (at least 2 of 3); Azure (landing zones, core, Arc, Migrate); Microsoft 365; communicating complex ideas to non-technical stakeholders and customers; nice: PowerShell, infrastructure as code; some jobs: Bicep, ARM, Terraform (20260120 NG7CSdqXroQ@12:16)
-- **Electrical / systems engineer:** degree, AutoCAD, MATLAB, SCADA, BMS, product worked on, DFM/DFT principles, MS Project, Excel, Word, Outlook, schematics and layouts, analog circuit design (amplifiers, filters, noise issues), possibly PLC; based on electrical, not systems, postings (20260129 dgpH9UlsEuM@07:43)
-- **Desktop engineer:** Windows 10/11; Microsoft 365 stack (Entra ID, Intune, Exchange, Word, Excel, Outlook); troubleshooting; DNS, DHCP, TCP/IP and VPN (VPN most important of those); multitasking while meeting deadlines; customer service; clear documentation and ticket notes another engineer can act on; explaining complex technical details to non-technical people (critical) (20260616 Qh6o14vNBaU@17:42)
+- **Azure cloud architect:** degree; DevOps, CI/CD and GitHub Actions (at least 2 of 3); Azure (landing zones, core, Arc, Migrate); Microsoft 365; communicating complex ideas to non-technical stakeholders and customers; nice: PowerShell, infrastructure as code; some jobs: Bicep, ARM, Terraform (20260120 NG7CSdqXroQ@12:16). **Published list** (row "Cloud Architect (Azure)", updated 7 Jan 2026): the same items, plus Microsoft certifications.
+- **Electrical / systems engineer:** degree, AutoCAD, MATLAB, SCADA, BMS, product worked on, DFM/DFT principles, MS Project, Excel, Word, Outlook, schematics and layouts, analog circuit design (amplifiers, filters, noise issues), possibly PLC; based on electrical, not systems, postings (20260129 dgpH9UlsEuM@07:43). **Published list** (row "Electrical Engineer", updated 16 Jan 2026): the same items; its circuit examples also include power supplies.
+- **Desktop engineer:** Windows 10/11; Microsoft 365 stack (Entra ID, Intune, Exchange, Word, Excel, Outlook); troubleshooting; DNS, DHCP, TCP/IP and VPN (VPN most important of those); multitasking while meeting deadlines; customer service; clear documentation and ticket notes another engineer can act on; explaining complex technical details to non-technical people (critical) (20260616 Qh6o14vNBaU@17:42). **Published list** (row updated 1 Jun 2026): the same items.
 - **Network administrator:** high school diploma usually enough, or degree; Network+/CCNA/CCNP type certs; installing, configuring and maintaining switches, routers, servers, UPS systems, access points; troubleshooting; cloud, DNS, DHCP, HTTP, LAN, WAN, VPN; vulnerability, security and incident response; third-party vendors; about 70–75% coverage (20260902 O_UPlLyIgZ8@24:54)
-- **Platform engineer / technical lead:** degree; DevOps; "… infrastructure" and "… architecture" phrases everywhere; Python; Bash; Helm; Docker; CI/CD pipelines; Kubernetes; infrastructure as code; Terraform; Ansible; data lakehouses/platforms; AI (agent-creation tools and SDKs, not only tools you used); cloud; ownership and leading the process, not people; critical: communicating technical details to non-technical customers/stakeholders cross-functionally. The candidate was getting some jobs through keyword stuffing (20261208 1JCqK3IM360@00:31)
+- **Platform engineer / technical lead:** degree; DevOps; "… infrastructure" and "… architecture" phrases everywhere; Python; Bash; Helm; Docker; CI/CD pipelines; Kubernetes; infrastructure as code; Terraform; Ansible; data lakehouses/platforms; AI (agent-creation tools and SDKs, not only tools you used); cloud; ownership and leading the process, not people; critical: communicating technical details to non-technical customers/stakeholders cross-functionally. The candidate was getting some jobs through keyword stuffing (20261208 1JCqK3IM360@00:31). **Published list** (row "Platform Engineer", updated 16 Nov 2026): the same items.
+
+## Titles only in his published list
+
+His spreadsheet has rows for these job titles, and the notes hold no review of them. Each list is given as read on 26 December 2026.
+
+- **Cyber threat intelligence analyst** (row updated 16 Dec 2026): degree; certs; cyber threat analysis with actionable results; a vulnerability management platform (Rapid7, InsightVM, Tenable, Qualys); CVSS, EPSS, CISA KEV, vulnerability assessment, and "cyber …" phrases; analysing threat and vulnerability information and translating it for non-technical people, so that they understand the risk and can act on it.
+- **Network engineer intern** (row updated 21 Dec 2026): degree; certs; a basic understanding of networking fundamentals (TCP/IP, routing, switching, VLANs, LAN/WAN, DNS, DHCP); Python, Git, Linux; Microsoft Word, Excel, Outlook and PowerPoint; working with others; taking direction and criticism.
 
 ## Unclear
 - Garbled keywords: "CM" is noted as SIEM (20260714 CXr3SWRPMKg@24:00; 20261022 6VdDXgy6ajQ@52:32); "room sock and socks CM" may be SOC/SIEM (20261120 ChVzhx5307o@15:27); "AAC" (20250626 7C6u_OM8pOU@32:30); "Hibernate" listed for DevOps (20251218 wd-JeJa6VgE@14:15); "IA" for sysadmin (20260309 dYdHs8sjQ-E@23:06); "CISO or HIPAA" for GRC, where other lists say SOC or ISO (20260325 3b2Z5fRZzB4@11:47); "Batch" for cloud, where other lists say Bash (20261126 h3h8QiyzNX0@12:18); "CCDP" (20260324 Z1GePqTx_XA@13:55); "CISP" as a cert (20251003 1QlA-yyF7GY@00:00); "midter", maybe MITRE (20261021 0OJQsIYE58M@25:06); "CISART" (20260218 JurbJ5jJ0Oc@28:07); PCI marked unclear (20260915 HvnnOaj9fC0@20:39; 20260923 CCkrnY04XfM@00:00).

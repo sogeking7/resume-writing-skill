@@ -15,7 +15,7 @@ The second command deletes `plugins/resume-writing/skills/resume-writing` and wr
 What the scripts do:
 
 - `build_compact.py` copies nine guides without their "Said once or rarely" blocks and without two sections of the job-search guide, and applies the exact text replacements listed in `compact_replacements.py`. These replacements fix pointers to parts that are not in the compact edition. A replacement that does not match exactly once stops the build.
-- `condense_roles_lib.py` shortens the six role files: it drops the sections on patterns across roles, roles reviewed only once and unclear points, the merged titles and the items named only once or twice in each entry, and the earlier versions of each list.
+- `condense_roles_lib.py` shortens the six role files. It drops the list of roles at the top of each file, the sections on patterns across roles, roles reviewed only once and unclear points, the merged titles and the items named only once or twice in each entry, the earlier versions of each list, and one-line bullets that only say "none". Of the "Published list" lines (the rows of the author's spreadsheet), it keeps the first line when that line gives a list, and drops lines that only say the row repeats a list, that the sheet has no such row, or that the row is given in another file, together with the indented lines for older and country rows. The section "Titles only in his published list" is kept whole.
 - `make_compact_skill_md.py` derives the compact `SKILL.md` from the complete one with exact replacements.
 - `compare_editions.py` lists every line of the compact edition that is not a line of the same file in the complete edition, to check that nothing else changed:
 

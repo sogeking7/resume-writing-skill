@@ -2,6 +2,7 @@
 
 - basis: 193 note items from 166 videos; date range: 2024-06-28 to 2026-12-11
 - Counts are approximate. "Needs" are what he said the hiring team wants, as stated in that video. Reviewed people are described by situation only.
+- "Published list" lines give the row for that job title in his public spreadsheet, "Qualification List and Episode Guide" (the "Keyword List" link on the Resume Resources page of headlessheadhunter.org), as read on 26 December 2026. The date is the row's "Last Updated" cell; some rows give only a day and month, and some have no date. The sheet says its lists are for the US market. Everything else in this chapter comes from what he said in the videos. Where a published row is newer than the last review of a role, treat the row as his current list, and check the live sheet for a newer version when you can.
 
 ## Contents
 
@@ -45,6 +46,7 @@
   - From March 2026: "cross-functional" becomes *influencing* cross-functional people, and "proactively solving business problems" is added, called probably the most important item (Mar 2026) and the biggest (Apr 2026).
   - Visualization tools: core through May 2026; grouped with industry-dependent tools (Python, Tableau, AI, Power BI, cloud) in Jun 2026; not named, only "some additional tools", in Jul 2026.
   - Most recent (Dec 2026): SQL; industry; Power BI *or* Tableau; Microsoft 365 with advanced Excel; Jira; SAP; requirements gathering and documentation; influencing people from ICs to stakeholders; proactively solving business problems; explaining complex topics; multiple deadlines; Agile/Scrum/Waterfall; a couple of industry tools; AI if you have it.
+- **Published list** (row updated 7 Dec 2026, later than the last review in these notes): a new, shorter list: degree; industry; Microsoft Office, especially Excel and PowerPoint; SQL; Python; solved problems; influencing people cross-functionally, from individual contributors to stakeholders and managers, and proactively solving business problems; explaining complex topics to non-technical people; reports and dashboards. Nice to have: AI, Power BI, Agile. Jira, SAP, requirements gathering and documentation, Tableau, multiple deadlines, Scrum and Waterfall are not in it.
 - Role-specific advice in these items:
   - About 75% of the list is enough; Excel (VLOOKUP, pivot tables) belongs near the top; show the *how* of the communication items (Jun 2025).
   - MS Office is an absolute must (Sep 2025) and is asked for more often than Tableau/Power BI (Sep 2025).
@@ -63,6 +65,7 @@
 - Level differences he states: technical tools only need to be basic. One item asks for 75% of the list (Apr 2026); a later one says interns need all of it except the full set of basic tech, with Tableau specifically needed and more tech needed for tech companies (Apr 2026).
 - MBB variant: getting things done at companies; making a point with data, logic, facts and reasoning; explaining complex topics; working with other teams; talking with everyone from stakeholders to ICs; convincing people a problem exists and then solving it. He says he is not a McKinsey recruiter, so take it with a grain of salt (Nov 2024).
 - Changes over time: the 2024 consulting list is all about persuasion and teamwork; the 2026 lists add named tools, deadlines, and taking direction.
+- **Published list** (row updated 11 Mar 2026): the same items as "Named in most" and "Named in some" above, with Microsoft Windows named beside Office.
 
 ### Project manager (≈31 reviews; 2024-12-13 to 2026-03-20)
 - Titles merged here: project manager (including power generation, public health, finance, project-controls and career-changer versions); product/project manager; agile project manager; sustainability project manager (Germany). Coordinator, technical, senior, creative, digital, marketing and OSP versions are separate.
@@ -83,6 +86,7 @@
   - The "how matters very much" emphasis appears by Mar 2025 and becomes the opening item from about April/May 2025.
   - Jira, Confluence and MS Project join from August 2025.
   - By February 2026 he asks for one or two common industry tools and two or three common PM tools, and says his list may be slightly out of date, last updated before October (Feb 2026).
+- **Published list** (row updated 4 Sep 2026, later than the last review in these notes): high school or college degree; PMP or Six Sigma; industry, each with its own keywords; Microsoft Office (Word, Excel, Outlook); Agile or Scrum; explaining complex topics to stakeholders, and managing stakeholders; problems you solved with people; the details of each project (sometimes the budget, the number of people, the goal, the volume of projects); running several projects at once and meeting deadlines; cross-functional or global work. Jira, Confluence and MS Project are not in it.
 - Role-specific advice in these items:
   - Three ideal bullet types: technical project details; scale (projects, members, multitasking); using resources to solve problems (Feb 2025).
   - PMP and CSM together are best (Apr 2025). They are nice to have, not a dealbreaker (Jan 2026), and a big bonus in the US specifically (Mar 2026).
@@ -103,6 +107,7 @@
 - 2024 only: cross-functional communication, clients, several projects at once, under budget and ahead of schedule (Dec 2024).
 - 2026 only: a degree (any subject, but required); solving problems with people, tools and tech; Agile and its tools (essential); influencing stakeholders; collaborating with technical teams (Mar 2026).
 - Changes over time: degree and Agile are explicit only in the later item.
+- **Published list**: the sheet has no technical project manager row. Its row "Technical Product Manager" (updated 23 Feb 2025) contains the items he read out for this role in March 2026: degree; CSM or PMP; Agile; how you solved problems with people, tools and tech; Agile project management tools (Jira, Asana); close collaboration with technical teams and stakeholders, and influence over them; triage; multitasking; industry keywords such as DevOps and SDLC.
 
 ### Creative project manager (≈2 reviews; 2025-08-05 to 2025-10-06)
 - Named in both: the standard project manager list (how and why, stakeholders, Agile, team size, cross-functional/matrixed, influence), Jira, Confluence, MS Project, Office, Adobe. PMP and CSM are listed in both, but are less common for this role (Oct 2025).
@@ -127,6 +132,7 @@
 - Changes over time:
   - May to October 2025: a stable tool-heavy list. Organizational skills and industry join it from September 2025.
   - 2026: shorter list. Degree *or high school diploma*, project coordination experience, multitasking with deadlines, proactive problem solving, industry, communicating at all levels (CEO to janitor), and MS Office only. Most recent: Jul 2026.
+- **Published list** (row "Project Coordinator", dated 5/8, no year given): the same as the 2026 list above.
 - Role-specific advice in these items:
   - Not all tools are needed; one sentence such as "used Microsoft Office (Excel, Outlook, …)" is enough (May 2025). Usually only one of Microsoft Office or Google Workspace is wanted (Oct 2025).
   - Say how you use the tools, and put keywords in the experience section (Jun 2025).
@@ -142,6 +148,7 @@
 - Named once or twice: NPI for an NPI role (Apr 2025); education (Apr 2025; degree in Nov 2026); Waterfall, Jira, Confluence, Asana, deadlines across short- and long-term priorities (Sep 2025).
 - Level differences he states: see senior program manager.
 - Changes over time: near-identical list through 2025. Most recent (Nov 2026): degree (show you graduated); industry; communicating to all levels (C-suite, customers), influencing, explaining complex topics; the program/product life cycle, how you were integral to it and how you improved it by leading cross-functionally; stakeholder and customer management; nice to have: Agile, Jira, Git, Power BI, MS Project, Trello or Asana. PMP and Visio are not named there.
+- **Published list** (row updated 2 Nov 2026): the same as the November 2026 list above. Its tool lines also name Confluence, and they are not labelled nice to have.
 - Role-specific advice: his keywords are US ones; someone in Canada should check them locally (May 2025). Over $130K was judged doable for an aviation-background candidate (May 2025).
 
 ### Senior program manager (≈2 reviews; 2025-02-04 to 2025-03-04)
@@ -157,6 +164,8 @@
 - Named once or twice: budget and on-time delivery (Feb 2025); partner/vendor relationships, contracts, SLAs and negotiation, cross-regional teams, Salesforce, Git, GitHub, Excel, Office, Slack, Scrum (Jul 2025); degree, number of people led, full life cycle, influencing stakeholders *and why*, speaking to technical and non-technical people, Confluence, Smartsheet (May 2026).
 - Role-specific advice: match IT knowledge to the company (SaaS work for SaaS firms, scaling architecture for heavy IT firms); some want coding, some do not. Most important is a story of succeeding on multiple projects, including how you got things done with or without direct reports (Mar 2025). Only "a bit" of tech knowledge is asked for in the latest item (May 2026).
 - Changes over time: degree appears only in 2026.
+- **Published list** (row updated 1 May 2026): the May 2026 list: degree; the projects you managed, with the number of projects and of people you led, from 0 to 1 across the project life cycle; how you influenced stakeholders and the business reason for it; managing and speaking to technical and non-technical people; technical knowledge such as AI/ML; tools (Jira, Confluence, Smartsheet, MS Project or similar); Agile; cross-functional work; certs.
+  - A row with no job title (undated) has the items of his July 2025 list for this role: industry (SaaS, IT, healthcare, APIs); managing complex partner or vendor relationships and contracts; influencing and driving collaboration among cross-functional and cross-regional teams; SLAs and negotiation with vendors; Salesforce, Jira, G Suite, Excel, Office, Slack, GitHub; Agile, Scrum; multitasking.
 
 ### Product manager (≈16 reviews; 2024-11-25 to 2026-12-11)
 - Titles merged here: product manager; new-grad product manager (one also targeting forward deployed engineer roles); international-student product manager.
@@ -170,12 +179,15 @@
   - Nov 2025 to Feb 2026: a data-tool-heavy list (BI, Tableau, Google Analytics, Databricks, SQL, FullStory, A/B testing, Figma), requirements extraction, zero to one, faster teams, result.
   - April 2026: tools shrink to "some, not all"; influencing people at all levels, data-driven change, Agile/Scrum and proactive problem solving take the lead.
   - Aug to Dec 2026 (most recent): degree, industry, presentation and communication, multiple projects and deadlines, MS Office, cross-functional/matrix work shipping 0 to 1, communicating product goals and translating them into the product, stakeholder management.
+- **Published list** (row dated 7/31, no year given): the same as the August to December 2026 list above.
 - Role-specific advice: use the words "cross-functional", "matrix" and "stakeholder management"; take direction from the C-suite and tell technical people what to do (Aug 2026). One or two basic industry tools suffice (Jan 2026, Feb 2026). Figma was actually needed for one candidate (Feb 2026).
 
 ### Product management intern (≈3 reviews; 2025-12-22 to 2026-10-02)
 - Named in most reviews: degree; communicating to technical and non-technical audiences (must have, Dec 2025); Microsoft Office (most common keyword, Oct 2026); working well with others and taking direction and criticism; industry; cross-functional work (nice to have in the latest item).
 - Named once or twice: Agile/Scrum, data-driven decisions, deadlines, previous logistics, startup or product experience (Dec 2025); product tech such as cloud or AI, fast-moving environment, leadership, which is where he wants numbers (May 2026); influencing people with data to solve problems, AI as nice to have (Oct 2026).
 - Changes over time: teamwork and taking direction/criticism appear in the two 2026 items.
+- **Published list** (row "Product Management Intern", updated 18 Sep 2026): the list he read out in October 2026: degree; MS Office (Excel, PowerPoint, Word, Outlook); communicating with technical and non-technical people (stakeholders and customers); influencing people with data to solve problems; taking direction and criticism and working with others; nice to have: cross-functional work, AI.
+  - Row "Product Manager Intern" (updated 6 May 2026): the May 2026 list: degree; cross-functional work; explaining complex technical topics to non-technical people; product tech (cloud, AI); industry; a fast-moving environment; leadership; working with others; taking direction and criticism.
 
 ### Senior product manager / director / head of product (≈4 reviews; 2025-04-09 to 2025-08-19)
 - Titles merged here: senior product manager / director of product; director of product management; product director; head of product.
@@ -198,6 +210,7 @@
 - Named once or twice: FigJam; Notion, Jira, Confluence as a bonus; how you succeeded in design (Dec 2024); typography (Jun 2025, Aug 2026); maybe illustration, branding, motion, animation, and Microsoft Office (Jun 2025); B2C, a little AI or coding such as JavaScript (Dec 2025); layout, balance, proportions, translating insights into product decisions, some AI tools, multiple projects with all deadlines met (Aug 2026).
 - Level differences he states: none.
 - Changes over time: AI is mentioned from Dec 2025. The most recent item lists the portfolio and does not list a degree or Adobe.
+- **Published list** (row dated 8/3, no year given): a portfolio; SaaS or B2B products; UX design; Figma; designing a product end to end, from user research to implementation (0 to 1); communicating across functions; turning research insights into product decisions; visual basics (typography, layout, balance, proportion); managing and communicating with stakeholders and customers; AI tools; handling several projects and meeting deadlines. It has no degree, Sketch or Adobe item.
 - Role-specific advice: about 65% of the list is needed, not 75% (Sep 2025). Without Figma he probably cannot move you forward at all (Dec 2025); it is in almost every description (Aug 2026).
 
 ### UX researcher / UX strategist (≈3 reviews; 2024-09-15 to 2025-05-19)
@@ -211,6 +224,7 @@
 - Named in both: UI/UX design for web and mobile; Figma, Sketch, Adobe Illustrator, InVision, Adobe Creative Suite; user research and usability testing; JavaScript, HTML, CSS; multiple projects and deadlines; explaining data to non-technical stakeholders (to improve customer experience, Jan 2026); bonus AI.
 - Named once: email/product design, bonus Agile/waterfall (Oct 2025).
 - Changes over time: none visible.
+- **Published list** (undated row): the same items as above; its tool line also names Adobe XD.
 
 ### Graphic designer (≈6 reviews; 2024-12-27 to 2026-03-11)
 - Titles merged here: graphic designer; senior graphic designer.
@@ -219,6 +233,7 @@
 - Named once or twice: social platforms and trends, bonus UX/UI, HTML and print/digital/TV media (Dec 2024); color correction, editing, stakeholders, printing process (Apr 2025); After Effects, PDF (May 2025); fine art, film studies (Aug 2025); Acrobat, brand consistency (Mar 2026).
 - Level differences he states: the senior list is the same as the regular one (Sep 2025).
 - Changes over time: social media platforms only in the 2024 item; brand consistency and visual hierarchy wording in the latest.
+- **Published list** (row updated 20 Jan 2026): the items above, with Acrobat and Figma beside the Adobe tools, brand consistency, and sports, entertainment and lifestyle as industry examples. Its bonus line also names JavaScript, HTML, CSS, UI/UX, fine art and film studies.
 - Role-specific advice: 75% needed (Mar 2026). The field is crowded: expect about 75 applications per interview rather than 50 (Dec 2024); he counted only about 690 matching US positions on LinkedIn for a remote/hybrid seeker (Aug 2025).
 
 ### Mechanical design engineer (≈5 reviews; 2025-07-22 to 2026-04-03)
@@ -227,6 +242,8 @@
 - Named once or twice: BOM, GD&T ("huge"), ISOs, CNC machining, injection molding, sheet metal (on the fence), Office, stress/strain/thermal/fatigue, customers (Jul 2025); hardware design and prototyping, drafting standards, production processes (Oct 2025).
 - Level differences he states: none.
 - Changes over time: from a long technical keyword list (July 2025) to field + product type + two or three tools (from Dec 2025, Dec 2025).
+- **Published list** (row dated 11/26, no year given): the same as "Named in most reviews" above, plus a driver's license.
+  - Row "Product Design Engineer" (undated): the long technical list of July 2025: degree; BOM, FEA, CFD, GD&T, ISO; 3D printing, CNC machining, injection molding, sheet metal; CAD (3D, SolidWorks); Microsoft Word, Excel, PowerPoint; stress/strain, thermal, fatigue; cross-functional work; customers.
 - Role-specific advice: CAD/SolidWorks is an absolute must (Jul 2025). He had no successes in the Netherlands yet as of Apr 2026.
 
 ### FPGA design engineer (≈2 reviews; 2025-04-22 to 2026-06-22)
@@ -238,9 +255,10 @@
 ### Electrical design engineer (≈2 reviews; 2026-03-13 to 2026-05-25)
 - Titles merged here: electrical design engineer; digital design / electrical engineer about to graduate.
 - Named in both: FPGA, PCB, Siemens.
-- Named once: Microsoft Office, AutoCAD, wiring harnessing, electromechanical circuits, schematic tools, microcontrollers, MATLAB, Expedition, Cadence, KiCad (Mar 2026); degree, explaining complex topics to non-technical people, C++, security clearance as a bonus (May 2026).
+- Named once: Microsoft Office, AutoCAD, wiring harnessing, electromechanical circuits, schematic tools, microcontrollers, MATLAB, Xpedition (Siemens), Cadence, KiCad (Mar 2026); degree, explaining complex topics to non-technical people, C++, security clearance as a bonus (May 2026).
 - Level differences he states: 75% required for the general role (Mar 2026); about 50% of the technical acronyms for the new graduate, in a very hot market (May 2026).
 - Changes over time: none visible.
+- **Published list** (row dated 12/1, no year given): degree; industry; Microsoft Office; AutoCAD or OrCAD; wiring and harnesses; electromechanical assembly; circuits; schematic tools; FPGA; microcontrollers; PCB; SI/PI; MATLAB; Siemens Xpedition, Cadence, KiCad. Bonus: SPI, I2C, UART/serial, JTAG, PCIe.
 
 ### Project engineer (≈2 reviews; 2025-06-17 to 2025-10-27)
 - Named in both: degree; Microsoft Office (most common keyword); construction/engineering specifics.
@@ -252,6 +270,7 @@
 - Named once: empathy, serving all client levels (Sep 2026).
 - Role-specific advice: only about 100 such US jobs are posted a week (Sep 2026).
 - Changes over time: none visible.
+- **Published list** (row updated 28 Aug 2026): the same items as above; travel is listed without a note.
 
 ## Cross-role patterns
 
@@ -281,23 +300,23 @@
 ## Roles reviewed only once
 
 - **Associate product manager, tech, fresh grad**: GPA (some postings), education and industry close to the job; explaining complex topics to clients, stakeholders and non-technical people; cross-functional work from marketing to engineering; the words "stakeholders", "clients", "customers" (key); writing and speaking clearly. (Dec 2024)
-- **Technical product manager**: how many products, their size, whom you dealt with (technical team, stakeholders, customers), how you solved problems with people, tools and tech. Keywords, not all required: multitasking, B2B, SaaS, Jira, Scrum, API, AI, development life cycle, roadmaps, planning, agile, backlog management. (Mar 2025)
-- **Product owner**: Agile up front (almost every job), Jira (most), industry qualifications, Confluence, product delivery/ownership or technical product experience, cross-functional ("huge"), influencing internal and external stakeholders, multitasking. He has never recruited this role. (Aug 2025)
-- **Product marketing manager**: degree; B2B SaaS or tech; meeting deadlines and holding teams to them; cross-functional or matrix ("huge"); multiple projects, with the number; Salesforce, HubSpot, CRM, some AI; success with impact and purpose; a product managed from beginning to end; using data; explaining tech to technical and non-technical audiences. (Nov 2025)
-- **Scrum master**: education; previous scrum master experience; certifications; Jira; multiple projects at once; MS Office (Outlook, Teams, SharePoint, PowerPoint); agile everywhere; how you guided teams and the results; project details; industry. (Jun 2025)
+- **Technical product manager**: how many products, their size, whom you dealt with (technical team, stakeholders, customers), how you solved problems with people, tools and tech. Keywords, not all required: multitasking, B2B, SaaS, Jira, Scrum, API, AI, development life cycle, roadmaps, planning, agile, backlog management. (Mar 2025). **Published list** (row updated 23 Feb 2025): a different list, given under "Technical project manager" above; B2B, SaaS, API, AI, roadmaps, planning and backlog management are not in it.
+- **Product owner**: Agile up front (almost every job), Jira (most), industry qualifications, Confluence, product delivery/ownership or technical product experience, cross-functional ("huge"), influencing internal and external stakeholders, multitasking. He has never recruited this role. (Aug 2025). **Published list** (undated row): the same items, plus a line of technical keywords: Spark, Databricks, React, Python, SPAs, microservices and API integrations.
+- **Product marketing manager**: degree; B2B SaaS or tech; meeting deadlines and holding teams to them; cross-functional or matrix ("huge"); multiple projects, with the number; Salesforce, HubSpot, CRM, some AI; success with impact and purpose; a product managed from beginning to end; using data; explaining tech to technical and non-technical audiences. (Nov 2025). **Published list** (row dated 11/3, no year given): the same items.
+- **Scrum master**: education; previous scrum master experience; certifications; Jira; multiple projects at once; MS Office (Outlook, Teams, SharePoint, PowerPoint); agile everywhere; how you guided teams and the results; project details; industry. (Jun 2025). **Published list** (undated row): the same items.
 - **Digital project manager**: how and why; WordPress (beneficial); PMP and CSM (big pluses); customers, stakeholders, Agile, Scrum, industry; budget, timeline, multiple projects; resources; influence. (May 2025)
 - **OSP project manager (one specific ad)**: project management in telecom/construction or similar; stakeholders; multiple projects; Excel, ESRI, IQGeo, GIS; how you grew a team. PMs in general should give how, reason and result, and say how they led ("led a team of N where we did X and Y"). (Sep 2025)
 - **Customer success specialist (nonprofit to private sector; also program manager)**: articulating complex ideas, cross-functional work, multitasking, projects, industry, Excel, Word, PowerPoint, B2B SaaS or CRM, and most important how you solve problems. For the program side: PMP (a bonus here), industry, Microsoft Project, Word, cross-functional, stakeholders, customers/clients, managing projects. (Jul 2025)
 - **Customer service (also video production)**: multitasking, deadlines, organizing; customer service, including the word "customer"; Microsoft Office; teamwork; dealing with customers in person, by phone or email; education depends on the job. (Oct 2024)
-- **Product UI/UX design intern**: degree, portfolio, working well with others, taking direction and criticism, Figma, Adobe Creative Suite, Google Workspace, A/B testing, wireframing, research, AI, UI/UX; most, not all. (Jun 2026)
+- **Product UI/UX design intern**: degree, portfolio, working well with others, taking direction and criticism, Figma, Adobe Creative Suite, Google Workspace, A/B testing, wireframing, research, AI, UI/UX; most, not all. (Jun 2026). **Published list** (row "Product (UI/UX) Design Intern", updated 29 May 2026): the same items.
 - **Sound designer (technical/senior, video games)**: Pro Tools (most important); Unreal/Unity; maybe Reaper; a degree for many; other items by position (one wanted MMA knowledge). Only about 35 US jobs with those titles on LinkedIn. (Mar 2025)
 - **Localization specialist / editor / project manager**: languages, writing, grammar, syntax, proofreading, fact-checking, BA, research; editors add editing, PMs add project management. (Apr 2025)
-- **Architectural designer**: degree in architecture or related; Photoshop, InDesign; 3D/2D; on or planning the path to a license; Microsoft Office; AutoCAD, Bluebeam, Revit; multitasking; communication; BIM tools (ACC, Procore); driver's license; bonus Rhino, Dynamo. (Nov 2025)
+- **Architectural designer**: degree in architecture or related; Photoshop, InDesign; 3D/2D; on or planning the path to a license; Microsoft Office; AutoCAD, Bluebeam, Revit; multitasking; communication; BIM tools (ACC, Procore); driver's license; bonus Rhino, Dynamo. (Nov 2025). **Published list** (row dated 11/19, no year given): the same items, except that it has no 3D/2D item.
 - **Interior designer, Canada**: degree; NCIDQ; Revit, Photoshop, InDesign, AutoCAD, MS Office (critical); multitasking while meeting all deadlines; the industry (building codes, healthcare, etc.); accurately interpreting sketches, drawings, programs and design documentation; communicating design ideas to non-technical people. Only about 17 such roles are posted a week. (Jun 2026)
 - **Design verification and validation engineer**: BA or MA; ISO (which standard decides your field); verification, validation, hardware, software, cross-functional, stakeholders; SolidWorks, CAD, AutoCAD, Microsoft Office and Project; Python (less important); SDLC; industry terms vary. (Apr 2025)
 - **ASIC design intern (master's)**: degree, work experience, teamwork, taking criticism, RTL, Python, FPGA, Linux, Word, Excel, PowerPoint, ASIC, DFT, maybe one or two others. (Jan 2026)
 - **Product integration engineer**: degree; industry (the heavy lifter); process development and integration; R&D; about two of Python, MATLAB, SolidWorks, CAD; communicating technical details to non-technical people; product requirements from stakeholders; Word, Excel, PowerPoint; Minitab. (Jul 2026)
-- **Manufacturing / production supervisor (same job, either title works)**: degree; manufacturing; type of product; supervisory and leadership experience (critical), with number of direct reports, how you supervised and solved people issues and conflicts, which should fill most bullets; communicating with all levels, janitor to CEO; Microsoft Office; basic math; ISO and IATF; SAP and ERP; bonus for night shift/coverage. A 1 in 15 ratio is deceptive here because the market is very hot. (Mar 2026)
+- **Manufacturing / production supervisor (same job, either title works)**: degree; manufacturing; type of product; supervisory and leadership experience (critical), with number of direct reports, how you supervised and solved people issues and conflicts, which should fill most bullets; communicating with all levels, janitor to CEO; Microsoft Office; basic math; ISO and IATF; SAP and ERP; bonus for night shift/coverage. A 1 in 15 ratio is deceptive here because the market is very hot. (Mar 2026). **Published list** (row updated 20 Feb 2026): the same items; it gives the standards as ISO 9001 or IATF 16949.
 - **Curriculum designer**: no needs given; he found no postings with that title. (May 2025)
 - **Operations associate (maybe project manager)**: he cannot say; title too vague. (Jan 2026)
 

@@ -22,6 +22,7 @@ Kinds of video: 557 episodes that review several resumes, 33 reviews of a single
 - [INDEX.md](INDEX.md): all 804 videos, oldest first, with a link to the video and to its notes. [index.csv](index.csv) is the same list as a table.
 - `videos/<year>/<date>_<video id>.md`: the notes on one video. Every file has the same layout: summary; resumes reviewed (role, what the role needs, verdict, problems, fixes); rules and advice with the time in the video; terms; numbers.
 - `topics/`: the same knowledge organised by topic. Start here.
+- `documents/`: notes on the four documents he publishes on his own site, each compared with the videos: [his written guide](documents/written-guide.md) (August 2026), [his template and example resume](documents/template-and-example-resume.md), and [his spreadsheet of requirement lists](documents/qualification-spreadsheet.md), with an index of its 147 rows.
 - A skill built from these notes, `resume-writing.skill`, is delivered separately. It holds condensed, checked guides for writing and reviewing resumes with this method.
 
 ### The topic chapters
@@ -41,7 +42,7 @@ Kinds of video: 557 episodes that review several resumes, 33 reviews of a single
 | `11-role-specific-rules.md` | Rules that apply to particular kinds of role |
 | `12-numbers.md` | Every figure he gives, with its versions over time |
 | `13-terms.md` | Glossary of his expressions |
-| `14-roles-*.md` (6 files) | What he says each job title requires, with the list as it changed over time |
+| `14-roles-*.md` (6 files) | What he says each job title requires, with the list as it changed over time, and the row for that title in his published spreadsheet |
 | `15-worked-examples-part-01.md` to `-10.md` | Casebook in date order: before and after rewrites grouped by lesson, sentences he approved, how he graded, the most frequent problems |
 | `16-changes-by-period.md` | Changes of position and contradictions, period by period |
 | `18-digest-core-rules.md` | The core rules across all periods, each with its versions |
@@ -52,6 +53,7 @@ Kinds of video: 557 episodes that review several resumes, 33 reviews of a single
 - A rule has a heading (`### R12. ...`), then what he says, his reason, how often it appears ("Support"), the conditions and exceptions he states, and how the rule changed ("Versions over time", ending in "Most recent").
 - His advice changed over two and a half years. Where two statements differ, the later one is his current position. The chapters keep the older versions because his older videos are still online.
 - A reference looks like `(20260115 abcdEFGHijk@12:34)`: upload date, video id, minutes and seconds. To open it: `https://www.youtube.com/watch?v=abcdEFGHijk&t=754s` (the time in seconds). Chapters 13, 16, 18 and 19 give some references without a date or without a time.
+- In the role chapters, a "Published list" line gives the row for that job title in his public spreadsheet, with the row's own date, and says how it compares with the lists from the videos. It has no video reference, because it comes from the sheet.
 - "Batch" means a group of consecutive videos (usually 5 to 20) that were summarised together before the topic chapters were written. There are 76 such groups.
 - Counts such as "≈165 items" are rough tallies. They show how often he repeated a point, not an exact number.
 
@@ -59,7 +61,8 @@ Kinds of video: 557 episodes that review several resumes, 33 reviews of a single
 
 1. Every video's transcript (YouTube's automatic captions) was read in full and turned into a notes file. Frames were taken from a sample of videos to record what is on screen: his template, his example resume, and the list of qualifications he shows for each role.
 2. The notes were gathered by topic and consolidated twice, first into briefs and then into the chapters in `topics/`.
-3. Checks that were run:
+3. On 26 December 2026 the notes were compared with the documents on his site (his written guide, template, example resume and spreadsheet). The results are in `documents/`, and each row of his spreadsheet was added to the role chapters as a "Published list" line. His spreadsheet's episode guide was used to check coverage: it links no public video that these notes miss.
+4. Checks that were run:
    - Each of the 801 notes files was checked against its transcript: 18,931 of the 18,934 supporting passages that the note-takers recorded were found in the transcript of the video they were attributed to.
    - Every reference in the topic chapters was checked by program: the video exists, the date is the video's upload date, and the time lies inside the video. About 87% of the times are the exact start of a transcript paragraph; the rest point to the right video at an approximate place (the start of a review).
    - A few wrong references found by these checks were corrected by hand against the transcript.

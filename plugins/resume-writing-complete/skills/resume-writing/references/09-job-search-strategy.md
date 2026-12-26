@@ -132,6 +132,8 @@ His grades for the same group. The wording changes from video to video, so use t
 | 1 interview per 100 applications | about D minus (June 2026); "terrible" (October 2025); "not the worst" (August 2026) |
 | 1 interview per 150 applications or more | failing |
 
+His written guide (August 2026) is stricter at the bottom of this scale: 75 is a D, and 100 or more is an F.
+
 - **Aim for 1 interview per 7 applications. 50 is only the pass mark.** [R2]
   - Why: he says this is the average of people who follow his method completely. The notes give no explanation of how he measured it.
   - Applies to: US citizens and green card holders who apply on site in the US (December 2026). It assumes that the person is among the first 100 applicants and can find at least 50 jobs a week.
@@ -284,6 +286,7 @@ On career gaps: a gap under 2 years does not really matter. For a five-year gap 
 - Do not apply to everything (September 2025). Check whether a degree and a number of years are required (January 2025). [Section 2]
 - Reading a posting: "strongly encouraged" means required (July 2024). A requirement stated twice suggests a past problem with it (July 2024). A posting that accepts anything is either entry level or probably wrong and will change (December 2025). An easy-apply role that stays open with few applicants probably signals a hot market (January 2026). [Section 2]
 - "Pipelining" means collecting resumes for roles expected soon. People confuse it with fake jobs (August 2024). [Section 2]
+- His written guide (August 2026) says ghost jobs do not exist: in his account the articles about them lead back to sites that sell job-search help. Scams are real, and a job that asks you to pay is one.
 - Being bilingual or trilingual is a big advantage where a role needs it (April 2025). [Section 2]
 - Start applying before deciding on graduate study (December 2025). Study something enjoyable with some career prospects, with as little debt as possible (September 2026). [Section 2]
 
@@ -314,6 +317,7 @@ On career gaps: a gap under 2 years does not really matter. For a five-year gap 
   - LinkedIn (classic search): open "all filters", change to "most recent", show results. He warned in October 2026 that the classic search might disappear. In the AI search, type the title plus "jobs with under 100 applicants"; he likes that search less.
   - Indeed (classic search): use the "date" button.
   - Craigslist: mostly scams, but it has small-company and entry-level jobs found nowhere else. He put real postings at about 10% (June 2025) or 5% (February 2026).
+  - Remote roles: set the search location to "United States", not your own city, or fewer jobs appear (July 2025; written guide, August 2026).
   - Search with the full title. The full words and the abbreviation return different numbers of jobs.
   - The board or the company's site: no difference in most cases, both reach the same ATS (June 2026). Earlier (May 2025) he preferred the company site.
 

@@ -25,6 +25,10 @@ GUIDE = {
         ('## 12. Checklist', '## 10. Checklist'),
         ('use parts 3 and 10 first', 'use parts 3 and 9 first'),
     ],
+    '08-special-situations.md': [
+        ('for one of the short explanations in parts 2, 7, 12 and 14)',
+         'for one of the short explanations in parts 7 and 12, or one of the three lines that `04-summary-and-skills-sections.md` allows)'),
+    ],
     'review-method.md': [
         ('Sources: the casebook of his reviews from 17 August to 25 December 2026 (`more/casebook-2026-aug-oct.md`, `more/casebook-2026-oct-dec.md`, sections 3 and 4), the numbers chapter (`full/12-numbers.md`, groups 1.1 to 1.3, 1.13, 1.14, 1.17 to 1.19 and 1.47) and the rare points on his reviews in `full/01-mindset-and-hiring-process.md`.',
          'Sources: the casebook of his reviews from 17 August to 25 December 2026, the numbers chapter, and the rare points on his reviews in the chapter on mindset and the hiring process. These are in the complete edition of the skill, not in this one.'),
@@ -34,7 +38,7 @@ GUIDE = {
 }
 ROLES = {
     'roles-engineering-science-health.md': [
-        ('- **Roles reviewed only once:** Engineering and technical; IT, solutions and business roles in this file; Science and environment; Health and pharma\n', ''),
+        (' A shorter list for PLC engineers is under "Roles reviewed only once" in roles-software.md.', ''),
     ],
     'roles-it-cloud-security.md': [
         ('(standard from August 2026; see changes).', '(standard from August 2026).'),

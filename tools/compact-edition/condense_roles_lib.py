@@ -1,17 +1,33 @@
 # Imported by build_compact.py. condense(text) returns the compact version of one role file.
 # It removes whole blocks only (no rewording):
-#   - H2 sections: Cross-role patterns, Roles reviewed only once, Unclear
+#   - H2 sections: Contents, Cross-role patterns, Roles reviewed only once, Unclear
 #   - per entry: "Titles merged here", "Named once ..." bullets
 #   - per entry: earlier versions inside a multi-item "Changes over time" bullet
 #       (whole bullet when the entry has its own "Most recent list" bullet; otherwise all but the last item)
+#   - per entry: one-line "Level differences he states: none" and "Changes over time: none visible" bullets
+#   - per entry: the sub-bullets of a "Published list" bullet (older and country rows of his spreadsheet), and the
+#       whole bullet when the published row repeats a list already in the entry ("the same ...", "the items above ...")
+#       or is a remark about the sheet ("the sheet ...")
+#   - the header bullet that explains "Published list" (SKILL.md explains it)
 import sys, re, os
 FILES = ['roles-software.md', 'roles-data-ai.md', 'roles-it-cloud-security.md', 'roles-product-project.md',
          'roles-business-other.md', 'roles-engineering-science-health.md']
-DROP_H2 = ('Cross-role patterns', 'Roles reviewed only once', 'Unclear')
-NOTE = ('- Compact edition: each entry keeps the role\'s latest list. Left out here, and kept in the complete edition: '
-        'the titles merged into each entry, items he named only once or twice, earlier versions of each list, '
-        'patterns across roles, roles he reviewed only once, and unclear points. '
-        'A single numbered item under "Changes over time" is the last of a longer list.')
+DROP_H2 = ('Contents', 'Cross-role patterns', 'Roles reviewed only once', 'Unclear')
+NOTE = ('- Compact edition: each entry keeps the role\'s latest list. '
+        'A single sub-item under "Changes over time" is the last of a longer list.')
+
+PUB_NOTE_START = '- "Published list" lines give the row for that job title in his public spreadsheet'
+EMPTY_LINES = ('- Level differences he states: none', '- Level differences he states: none explicit',
+               '- Changes over time: none visible')
+PUB = '- **Published list**'
+PUB_DROP = ('the same', 'the items above', 'the sheet')
+
+def pub_text(line):
+    """Text of a Published-list bullet after its label and the "(row ...)" part."""
+    body = line[len(PUB):]
+    if body.startswith(':'): return body[1:].strip()
+    k = body.find('): ')
+    return body[k + 3:].strip() if k >= 0 else body.strip()
 
 def label_of(line):
     m = re.match(r'- (?:\*\*)?([^:*]{2,80}?)(?:\*\*)?:', line)
@@ -37,6 +53,14 @@ def condense_entry(name, body, log):
     out = []
     for b, lab in zip(blocks, labels):
         if lab.startswith('Titles merged') or lab.startswith('Named once'):
+            continue
+        solid = [x for x in b if x.strip()]
+        if len(solid) == 1 and solid[0].rstrip().rstrip('.') in EMPTY_LINES:
+            continue
+        if b[0].startswith(PUB):
+            if pub_text(b[0]).startswith(PUB_DROP):
+                log.append(('PUB-DROPPED', name, 0, '')); continue
+            out.append([b[0]] + ([''] if b[-1].strip() == '' else []))
             continue
         if lab.startswith('Changes over time'):
             idx = [i for i, ln in enumerate(b) if re.match(r'  (\d+\.|-) ', ln)]
@@ -70,7 +94,7 @@ def condense(text):
             i += 1; continue
         if skipping:
             i += 1; continue
-        if h2 == 'Contents' and ln.strip() in ('- Cross-role patterns', '- Roles reviewed only once', '- Unclear'):
+        if h2 is None and ln.startswith(PUB_NOTE_START):
             i += 1; continue
         if ln.startswith('### '):
             j = i + 1; body = []

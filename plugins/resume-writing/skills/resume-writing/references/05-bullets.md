@@ -1,7 +1,7 @@
 # Writing the bullets: qualifications, the reason it mattered, numbers and wording
 
 This file covers the bullets under jobs, internships and projects: how to build one, how many to write, which words and numbers to use. Read it whenever you write, rewrite or review a bullet.
-Source: chapter 05-experience-bullets-impact-metrics of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 05-experience-bullets-impact-metrics of the notes library (not in this edition). It reflects his position as of December 2026 unless a line says otherwise.
 Examples in this file were written for this guide to illustrate his rules. They are not quotations. The facts in them are invented: never put an example's fact or number on a real resume.
 
 **Tags:** `[R12]` is rule 12 of the chapter. `[2 Numbers]`, `[3 User counts]` and `[4 Sales]` point to its sections on rare points, changes over time and role differences.
@@ -12,7 +12,7 @@ Examples in this file were written for this guide to illustrate his rules. They 
 - **Bob:** his name for the reader: a recruiter or hiring manager who is not technical and has about 20 seconds.
 - **Stack:** the set of languages and tools used to build something.
 
-Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
+Compact edition: the points he made only once or rarely are left out of this file.
 
 ## Contents
 

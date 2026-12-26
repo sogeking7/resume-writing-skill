@@ -37,7 +37,7 @@ Only Markdown text: the skill's instructions, eight topic guides, a review metho
 ## Limits
 
 - It is one recruiter's method for the United States job market. The skill reports it as he teaches it and has not tested it. It promises no interviews and no job.
-- The notes come from the videos' automatic captions and stop on 25 December 2026. He revises his role lists every few months, so check a list against current job postings.
+- The notes come from the videos' automatic captions, compared with the guide and requirement lists he publishes, and stop on 25 December 2026. He revises his role lists every few months, so check a list against current job postings.
 - This is the compact edition, sized for the plugin directory. The complete edition, with the full chapters, the history of each role list and notes on every video, is in the repository linked below.
 
 ## Support

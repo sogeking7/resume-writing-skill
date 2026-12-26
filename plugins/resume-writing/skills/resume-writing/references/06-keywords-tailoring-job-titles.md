@@ -2,7 +2,7 @@
 
 This file covers how to choose the target title, how to build the list of requirements from job postings, how much of that list a resume must show, how to word each keyword, and how to write job titles. Read it before writing or reviewing any resume, and whenever a person asks about keywords, tailoring or changing a title.
 
-Source: chapter 06-keywords-tailoring-job-titles of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 06-keywords-tailoring-job-titles of the notes library (not in this edition). It reflects his position as of December 2026 unless a line says otherwise.
 
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
@@ -15,7 +15,7 @@ Terms used here:
 - **Hot dog**: anything on the resume that the target job did not ask for. The requested items are the **hamburger**.
 - **Bob**: his name for the non-technical reader.
 
-Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
+Compact edition: the points he made only once or rarely are left out of this file.
 
 ## Contents
 
@@ -303,7 +303,7 @@ Pairs he names. The left side does not prove the right side:
 - **Salesforce and SharePoint**: repeat the platform name many times; Salesforce goes in the first bullet. This is an exception to one mention per job. [S4 Salesforce / SharePoint, R17]
 - **Data analyst**: "data visualization" plus the tool; Excel with VLOOKUP and pivot tables; SQL; Office. Drop ETL/ELT and KPIs (key performance indicators) (2026). [S4 Data analyst]
 - **Data roles in general**: SQL, Python, machine learning, cloud, and communication with stakeholders. Data engineers add ETL, and data lake if they have it. [S4 Data roles generally]
-- **Business analyst**: show the industry; Power BI or Tableau. **Financial analyst**: Office before SQL or Python. [S4 Business analyst, Financial analyst]
+- **Business analyst**: show the industry; Power BI or Tableau. His published list of 7 December 2026 names reports and dashboards, keeps Power BI only as nice to have and does not name Tableau (`roles/roles-product-project.md`). **Financial analyst**: Office before SQL or Python. [S4 Business analyst, Financial analyst]
 - **Accountant**: Excel with pivot tables, VLOOKUP and advanced functions. [S4 Accountants]
 - **Recruiter**: name the ATS, LinkedIn Recruiter and the job titles filled. **HR**: write HRIS (human resources information system), not ATS, unless the job is recruiting. [S4 HR]
 - **Project, product and program managers**: "agile" for technical project managers; Office programs for project and product managers; program managers stress management and stakeholders over SQL. [S4 Product, project and program managers]

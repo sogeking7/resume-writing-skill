@@ -9,10 +9,10 @@ This repository is not affiliated with the channel and is not endorsed by it. Th
 | Path | What it is |
 |---|---|
 | [`plugins/resume-writing/`](plugins/resume-writing/) | The skill as a Claude plugin, compact edition: [`SKILL.md`](plugins/resume-writing/skills/resume-writing/SKILL.md) and 15 reference files, under 500 KiB of text |
-| [`plugins/resume-writing-complete/`](plugins/resume-writing-complete/) | The same skill, complete edition: [`SKILL.md`](plugins/resume-writing-complete/skills/resume-writing/SKILL.md) and 35 reference files, about 1.9 MB of text |
+| [`plugins/resume-writing-complete/`](plugins/resume-writing-complete/) | The same skill, complete edition: [`SKILL.md`](plugins/resume-writing-complete/skills/resume-writing/SKILL.md) and 36 reference files, about 1.9 MB of text |
 | [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) | The catalog file that lets Claude install either plugin straight from this repository |
 | [`resume-writing.skill`](resume-writing.skill) | The complete edition packaged as one file, for installing without a plugin |
-| [`headless-headhunter-notes/`](headless-headhunter-notes/) | The notes library: a notes file for each of 801 videos, 32 topic chapters and an index. Start with its [README](headless-headhunter-notes/README.md) |
+| [`headless-headhunter-notes/`](headless-headhunter-notes/) | The notes library: a notes file for each of 801 videos, 32 topic chapters, notes on the four documents he publishes on his site, and an index. Start with its [README](headless-headhunter-notes/README.md) |
 | [`headless-headhunter-notes.zip`](headless-headhunter-notes.zip) | The same notes library as one download |
 | [`tools/compact-edition/`](tools/compact-edition/) | The scripts that build the compact edition from the complete one |
 
@@ -29,8 +29,8 @@ The skill tells Claude how to write, rewrite and review a resume with this recru
 **Complete edition** (`resume-writing-complete`) adds:
 
 - 3 more guides (the hiring process; interviews, salary, AI tools and scams; every figure he gives) and the rare points in all guides.
-- The earlier versions of each role's list, the roles he reviewed only once, and the rules that apply only to particular kinds of role.
-- 11 full topic chapters, a glossary, a list of points he made rarely, and two casebooks of recent reviews.
+- The earlier versions of each role's list, every row of his published spreadsheet of requirement lists (the compact edition keeps only the rows that add something), the roles he reviewed only once, and the rules that apply only to particular kinds of role.
+- 11 full topic chapters, a glossary, a list of points he made rarely, two casebooks of recent reviews, and a comparison of his written guide, template and example resume with the videos.
 
 The compact edition exists because the plugin directory accepts at most 500 KiB of text from publishers that are not verified organisations. It is built from the complete edition by the scripts in [`tools/compact-edition/`](tools/compact-edition/), which remove whole files and whole blocks. Apart from pointers to the removed parts, nothing in it is reworded.
 
@@ -74,7 +74,7 @@ claude plugin install resume-writing --marketplace sogeking7/resume-writing-skil
 
 ## How it was made
 
-The notes and the skill were written with Claude, an AI assistant, from the videos' automatic captions. Each notes file was checked against the transcript of its video, and every reference in the topic chapters was checked by program against the video's id, date and length. The details are in the [notes library README](headless-headhunter-notes/README.md).
+The notes and the skill were written with Claude, an AI assistant, from the videos' automatic captions. Each notes file was checked against the transcript of its video, and every reference in the topic chapters was checked by program against the video's id, date and length. On 26 December 2026 the notes were also compared with the guide, template, example resume and spreadsheet that the author publishes on his site; where they differ from the videos, both versions are given with their dates. The details are in the [notes library README](headless-headhunter-notes/README.md).
 
 ## Limits
 

@@ -2,13 +2,13 @@
 
 This file covers whether a resume should have a summary, profile, objective or skills section, what the few allowed top lines should say, and how to move listed skills into bullets.
 Read it when a resume has any of these sections, when the person asks whether to add one, or when the person is relocating, changing industry or working on a visa.
-Source: chapter 04-summary-and-skills-sections of the notes library (in the complete edition of the skill, not in this one). It reflects his position as of December 2026 unless a line says otherwise.
+Source: chapter 04-summary-and-skills-sections of the notes library (not in this edition). It reflects his position as of December 2026 unless a line says otherwise.
 
 Examples in this file were written for this guide to illustrate his rules. They are not quotations.
 
 Tags such as `[R4]` name the source rule in the chapter. `[S2]`, `[S3]`, `[S4]` and `[S5]` mean the chapter's sections 2 (rare points), 3 (contradictions), 4 (role, seniority, country) and 5 (unclear notes).
 
-Compact edition: the points he made only once or rarely are left out of this file. They are in the complete edition of the skill.
+Compact edition: the points he made only once or rarely are left out of this file.
 
 ## Contents
 
